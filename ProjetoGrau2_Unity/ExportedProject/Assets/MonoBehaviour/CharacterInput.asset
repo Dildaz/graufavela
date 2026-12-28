@@ -1,0 +1,1436 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 330670497, guid: a7c8ed169960a6d09f38393641221f85, type: 3}
+  m_Name: CharacterInput
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: Gameplay
+    m_Id: 82625206-f5a8-40ef-9a75-31930b243a7d
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Horizontal
+      m_Type: 2
+      m_ExpectedControlType: Axis
+      m_Id: 3f8891d3-1ddf-4c95-932b-78931d46f70a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Vertical
+      m_Type: 2
+      m_ExpectedControlType: Axis
+      m_Id: 2b8eaacd-e265-46c9-9c9b-a76a7ceda54a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mouse X
+      m_Type: 2
+      m_ExpectedControlType: Axis
+      m_Id: 8b8886fa-b298-4789-bfff-9551be33a5d4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mouse Y
+      m_Type: 2
+      m_ExpectedControlType: Axis
+      m_Id: 46cf35fd-8ad5-4550-b147-a37c20766c6c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Turn
+      m_Type: 2
+      m_ExpectedControlType: Axis
+      m_Id: 404c050d-80dc-4dbb-b190-fcf926db8845
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mouse ScrollWheel
+      m_Type: 0
+      m_ExpectedControlType: Axis
+      m_Id: 433b27f5-b792-44ab-ba79-e7c8c080da4f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Fire1
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2e6b07e4-7c76-4280-9981-37e59afe0402
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Fire2
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: f2ba4b0d-c10c-49cd-95af-6f4f2b1c210f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Fire3
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 53c36a64-d7ca-4e68-89cf-9fc4d8b84ae8
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Jump
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: bf80cade-3908-4c91-8b5d-2b41f96d6ee1
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Reload
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 4d03000e-a711-421b-8fe6-4a0c58afd51b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Change Speeds
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ae11e709-a63b-42d8-9dfa-68bfb80d37d6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Crouch
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9ba9e0c9-d352-41bb-a6e3-1769ca8da76f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Action
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 6f3b3740-4829-4925-aa23-b5e6844041e7
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SecondaryUse
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 8474fdb0-3416-4b95-ac64-1ab0541a41f1
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Grenade
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ff7ac812-620b-46b4-a78b-cf611a295392
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip First Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 7fcc99d0-a3de-42bd-8bbe-717ff751504b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Second Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: c8e3713f-eac7-4e33-a81e-843fdb931eaf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Third Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ee802b6b-d993-4c47-aa22-27e3f71c5c8e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Fourth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 2c9a5d00-bee6-4416-be3c-7e1a6cd7c412
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Fifth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 56845ae8-bb74-45f2-a80c-391bb16bed9d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Sixth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 51d83d8d-a733-453c-86d3-0a474d3d777e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Seventh Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 23ee03c4-9ab8-4a17-b944-ba0bc53e0b72
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Eighth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: f68cb13f-9ba8-4c96-8b16-5b0c7313b909
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Ninth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 88d392b6-b0fe-4b7e-9591-532912e1d09e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Next Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9beb1755-6e71-4107-b0bc-fecc75a3c194
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Tenth Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: f5755a65-4080-4788-a1b6-4011019f6b39
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Equip Previous Item
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: fe256b77-67cf-44b6-897d-213e36f3d258
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Toggle Item Equip
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: e92f7d6f-c721-46ea-8a1c-22ac013591d4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Drop
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 5ae366a7-308d-4635-9ba9-3a80de5ffa80
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Toggle Perspective
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: a32e9336-e933-435c-86d9-db27aa17c1a2
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Lean
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 9ddaf0ab-de61-48f8-b16f-9d9cfd2067bb
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Open Panel
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ecf3f50f-4040-4702-bed5-6d18596238eb
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Close Panel
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 4bb0aa2b-32fc-4cee-881f-0089e59284fa
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Next
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: c09ec6d6-e353-4bde-a861-c6956be8627e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Previous
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 3f2b06ce-1d78-43cd-ae3f-a8e880489a7d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: OnScreenFire
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: a35290ce-87fd-4cf8-95b7-a42dadd6e5bf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 1D Axis
+      m_Id: a55b02be-dade-411a-8533-073dd5343be1
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Horizontal
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: d71c05a1-8cdc-43a8-b52b-84943cad0259
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 146e9e98-c0d2-4977-aa21-b47b87786624
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 903e86a5-3b35-4f11-946e-40fd51d63020
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Horizontal
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 6ff54434-5f0c-440f-90d8-64c52c535461
+      m_Path: '<Gamepad>/leftStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: fc679ac2-79f7-44b2-8a32-aea25b7f1374
+      m_Path: '<Gamepad>/leftStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 6031892f-c09c-4326-827a-73e02f7add34
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Horizontal
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 78858add-f26c-4ae1-8f15-931db9746514
+      m_Path: '<Gamepad>/dpad/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: f9da4ad1-dfbd-4a26-9e1c-9e7aba85a6ff
+      m_Path: '<Gamepad>/dpad/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: dd767494-3e68-4bce-b4f5-0ad6b1aa8049
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Horizontal
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 50e2afd1-0f6c-4160-8495-9b70c5e8456f
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: eafa9336-4039-4dbd-b827-d32de5e83d5c
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Horizontal
+      m_Flags: 8
+    - m_Name:
+      m_Id: 462b80bd-8263-4afc-a8d6-1f58decd5905
+      m_Path: '<Touchscreen>/position/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mobile
+      m_Action: Horizontal
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: 6fbb2722-7bf8-481a-8596-dd669d8b8ae0
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Turn
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 87877978-a091-4102-97bf-0f1108487eac
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Keyboard;Gamepad
+      m_Action: Turn
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 289d65c5-3364-40b3-9cda-786f57c56df2
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Keyboard;Gamepad
+      m_Action: Turn
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 2e56c60c-f1ce-498f-8598-30335516e06c
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Vertical
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: d3703c26-109f-4bc5-ba1d-581017b1116f
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 077fe0ad-24c2-480f-84eb-daaba92c0479
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 3c01b9fd-8b5d-4f74-a452-ddb7f37e40f4
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Vertical
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: e0dd1723-cfc5-4682-a73b-616990ad9c22
+      m_Path: '<Gamepad>/leftStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 3b0b3977-7dfb-40bd-bdea-cc8ce2db8ebb
+      m_Path: '<Gamepad>/leftStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 89c76c60-e34c-421a-a781-800103f19e6b
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Vertical
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 09c48eb9-0f6b-43df-8170-af1c8da32d8d
+      m_Path: '<Gamepad>/dpad/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 0f95d810-9ad6-4ee5-9ed4-4656185efe90
+      m_Path: '<Gamepad>/dpad/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: c3bea196-f353-4c79-ad5b-c95b8f17b653
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Vertical
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 2fe1a75c-a4f4-4cb6-91c7-2f1aca669726
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 128742f0-e7f2-4ff0-9b66-2a8501fd6e66
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Vertical
+      m_Flags: 8
+    - m_Name:
+      m_Id: da332127-9d02-4f16-88a3-4e0ee697b935
+      m_Path: '<Touchscreen>/position/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mobile
+      m_Action: Vertical
+      m_Flags: 0
+    - m_Name:
+      m_Id: a33b125b-e60e-43c0-94d9-3279d2cd6331
+      m_Path: '<Mouse>/delta/x'
+      m_Interactions:
+      m_Processors: Scale(factor=0.05)
+      m_Groups: Keyboard
+      m_Action: Mouse X
+      m_Flags: 0
+    - m_Name:
+      m_Id: cf580763-581e-49b4-8cde-3dd7e08844cb
+      m_Path: '<Touchscreen>/delta/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mobile
+      m_Action: Mouse X
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: e9ff0f20-1c67-4229-9600-7e6378a051b2
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Mouse X
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 953f3b44-3bb8-4dd7-a3ed-68b901148ced
+      m_Path: '<Gamepad>/rightStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Mouse X
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 54b79591-aebb-45e6-a569-84a47341ca6a
+      m_Path: '<Gamepad>/rightStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Mouse X
+      m_Flags: 8
+    - m_Name:
+      m_Id: 6ca55954-ea77-4fbd-8266-bf1e6d3d6ea5
+      m_Path: '<Mouse>/delta/y'
+      m_Interactions:
+      m_Processors: Scale(factor=0.05)
+      m_Groups: Keyboard
+      m_Action: Mouse Y
+      m_Flags: 0
+    - m_Name:
+      m_Id: b7bbac5e-92c2-4720-8223-9ec025f79b6c
+      m_Path: '<Touchscreen>/delta/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mobile
+      m_Action: Mouse Y
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: c24a03ee-9cfb-4b7f-817d-304fc53bab9f
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors: AxisDeadzone
+      m_Groups:
+      m_Action: Mouse Y
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 7c33a15a-d113-40fb-8f46-8294c1f815d6
+      m_Path: '<Gamepad>/rightStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Mouse Y
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 50db0401-7b30-4537-af80-d4483ca1db94
+      m_Path: '<Gamepad>/rightStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Mouse Y
+      m_Flags: 8
+    - m_Name:
+      m_Id: db143643-6d82-450c-be04-b33673c1b8b8
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Jump
+      m_Flags: 0
+    - m_Name:
+      m_Id: ab1e61dc-440a-4f70-9398-dd9175d90c92
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Jump
+      m_Flags: 0
+    - m_Name:
+      m_Id: 49347fd0-0f0e-4701-bd45-84d5c09c64ea
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Reload
+      m_Flags: 0
+    - m_Name:
+      m_Id: e39d5778-51a7-46bd-a2d2-f172d9d99b8c
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Reload
+      m_Flags: 0
+    - m_Name:
+      m_Id: 776a00b4-1507-49a3-a1ef-fc08df5e5bfd
+      m_Path: '<Keyboard>/c'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Crouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7e9e3080-148a-4d77-b06a-7c8f544c966a
+      m_Path: '<Gamepad>/rightStickPress'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Crouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9b0f3571-4929-459d-a573-5904b6ae58d1
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Action
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3028a679-d1a2-464e-a15d-66d59721846f
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Action
+      m_Flags: 0
+    - m_Name:
+      m_Id: 45c6b01e-e953-4655-9374-bd36499caf3f
+      m_Path: '<Keyboard>/b'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: SecondaryUse
+      m_Flags: 0
+    - m_Name:
+      m_Id: 05fa65dc-9422-4d97-9781-439a03612fab
+      m_Path: '<Gamepad>/leftShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: SecondaryUse
+      m_Flags: 0
+    - m_Name:
+      m_Id: bd644c75-e3d6-4012-bbb3-4094f6e14826
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Grenade
+      m_Flags: 0
+    - m_Name:
+      m_Id: 308e4639-3b57-4152-aeec-e3419ce8d658
+      m_Path: '<Gamepad>/rightShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Grenade
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2d9c249c-55dd-4d80-9fec-5becaa8b2695
+      m_Path: '<Keyboard>/2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Second Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: faf9f914-df1f-491b-bbf0-418f52f9babd
+      m_Path: '<Keyboard>/3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Third Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: a16e9ac1-7831-424b-b4bb-5d7cb1017107
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Next Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: 88422f24-573e-41db-9a51-c3b6731b9031
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Equip Next Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3b288d5b-5b4a-4ff5-96bd-da053644e38a
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Previous Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: fb2cc340-9be2-4584-860a-44f33ea2fb3a
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Toggle Item Equip
+      m_Flags: 0
+    - m_Name:
+      m_Id: 873c835c-00bf-4652-bbe3-13f1c6844b01
+      m_Path: '<Keyboard>/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Drop
+      m_Flags: 0
+    - m_Name:
+      m_Id: d6d47a48-8699-43ce-a976-82b55436d58f
+      m_Path: '<Keyboard>/v'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Toggle Perspective
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3665d24d-7c33-4861-a580-a8a4e75e9e64
+      m_Path: '<Gamepad>/leftStickPress'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Toggle Perspective
+      m_Flags: 0
+    - m_Name:
+      m_Id: 57e69768-186c-4ef6-a07c-ec8ef8cb4f60
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Mouse ScrollWheel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2bba14a8-9cbe-4b3f-a3e9-ff0c39e89a33
+      m_Path: '<Keyboard>/1'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip First Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: eced5cd7-87d8-4781-ad67-1b85f91f8060
+      m_Path: '<Keyboard>/4'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Fourth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: dfc2fd42-00c6-448d-9c6f-d1c9f869d5e7
+      m_Path: '<Keyboard>/5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Fifth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: c496234f-96d8-4d75-b424-122f220ddb85
+      m_Path: '<Keyboard>/6'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Sixth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: b70b3f2a-f8a7-4d0b-975e-ea359353619d
+      m_Path: '<Keyboard>/7'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Seventh Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2e4cd7bc-6a90-4e95-bf7b-2f6e7456e9b0
+      m_Path: '<Keyboard>/8'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Eighth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: 155f75c7-7749-4067-8b28-fa726ec41709
+      m_Path: '<Keyboard>/9'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Ninth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: bb6c8e1b-f5ec-409d-9421-56a510ef72cc
+      m_Path: '<Keyboard>/0'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Equip Tenth Item
+      m_Flags: 0
+    - m_Name:
+      m_Id: d583c7bb-d42c-47ad-8b56-07fc11c45153
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Fire1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 79f5173a-0664-4f29-a170-e12f2780a58a
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Fire1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5e627bca-3f7b-4a32-a486-ad2c5df04ef2
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Fire1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9d7d5b32-7105-4eb7-b7e2-e8c2f9e6e448
+      m_Path: '<Touchscreen>/touch1/tap'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mobile
+      m_Action: Fire1
+      m_Flags: 0
+    - m_Name:
+      m_Id: ed73351c-9b2c-4035-8cad-fc2caa9b9b93
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Fire2
+      m_Flags: 0
+    - m_Name:
+      m_Id: f429cf98-73e4-43a7-96b4-21988ff8f1a9
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Gamepad
+      m_Action: Fire2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0b0ccb50-9064-4a27-80e7-4219a56d17ac
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Fire3
+      m_Flags: 0
+    - m_Name:
+      m_Id: 643aabd0-3384-4fb2-9ebc-907a61bbd719
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Change Speeds
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: 1c29f6d2-4d3f-4660-a902-df9be863008e
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Lean
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 0e86a7b0-4a1d-40fd-aa2d-5381260bf527
+      m_Path: '<Keyboard>/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Lean
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 06e32736-bf7d-4b66-8111-cdbe422d8821
+      m_Path: '<Keyboard>/z'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Lean
+      m_Flags: 8
+    - m_Name:
+      m_Id: 133752d0-f910-4520-ba45-592fb599f6ec
+      m_Path: '<Keyboard>/i'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Open Panel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 152ae6bf-088e-4b90-a7b8-adf4da6a4b5d
+      m_Path: '<Gamepad>/start'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Open Panel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5528d75f-484e-4c4c-9711-28bad0a512ad
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Close Panel
+      m_Flags: 0
+    - m_Name:
+      m_Id: ef669c9b-520d-4cfa-9d97-78acf6da308b
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Close Panel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3491cc89-4350-46e2-9d5e-88b90337dcdc
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Next
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2fce1f70-8fe2-4fd4-914d-5f4dfab5f867
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Next
+      m_Flags: 0
+    - m_Name:
+      m_Id: e9d315d5-f652-4a5a-9e79-50d25167043e
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Previous
+      m_Flags: 0
+    - m_Name:
+      m_Id: 007db4b2-dd60-4baf-ade1-e7574a527adb
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Previous
+      m_Flags: 0
+    - m_Name:
+      m_Id: df7cb427-7775-4584-be83-2c65f466d1d9
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard;Gamepad
+      m_Action: OnScreenFire
+      m_Flags: 0
+  - m_Name: UI
+    m_Id: fe2698be-1995-441e-9bb0-e9a32ba0f524
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: TrackedDeviceOrientation
+      m_Type: 2
+      m_ExpectedControlType: Quaternion
+      m_Id: e00b285b-2d0e-44ad-acf6-f6d7d17a8641
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TrackedDevicePosition
+      m_Type: 2
+      m_ExpectedControlType: Vector3
+      m_Id: 7f08dbb8-bbc9-43fb-a9f7-a9b718154899
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RightClick
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: 27f7bb34-9e9f-4bc8-acb4-2fd738ae1422
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MiddleClick
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: b0bb90bd-d645-43ac-8a82-5c101aba8cfc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ScrollWheel
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: ff1366a6-3e9e-4804-8086-a8829f7bf758
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Click
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: d8769cb6-5714-4dd8-82c8-1e4b3749d112
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Point
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 7d0dcbbb-c998-444e-8497-93f5b883ecd3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Cancel
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 6423d408-e2aa-4add-aecd-b2234406bd22
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Submit
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: dfc8041a-02b4-44ed-a688-d2f11d9a6ef1
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Navigate
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 09a456b2-56e6-48e7-b0f1-551758090963
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: Gamepad
+      m_Id: 541722a9-e699-4c2f-bbfb-24ce4c4d0350
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: up
+      m_Id: e0316274-a95d-40bf-836d-5bb57ad78b79
+      m_Path: '<Gamepad>/leftStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: up
+      m_Id: 814bf6d9-b844-4447-bd81-f2ecd7af9317
+      m_Path: '<Gamepad>/rightStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 38d7a0a4-fb7a-45f1-bfb1-4a6f1652d61e
+      m_Path: '<Gamepad>/leftStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 69aefef0-3db8-4bb2-8200-833f8ed8bac1
+      m_Path: '<Gamepad>/rightStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 9e62102f-52cd-46ba-893e-f9479228f5de
+      m_Path: '<Gamepad>/leftStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 7d3758e0-4348-4c4e-841a-b5e33825047d
+      m_Path: '<Gamepad>/rightStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: f321a057-89c5-46f5-9322-8bfe4bbb2b99
+      m_Path: '<Gamepad>/leftStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: e8d0c80c-f86f-498a-9179-f715eaa363e2
+      m_Path: '<Gamepad>/rightStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name:
+      m_Id: 526d88f4-a994-4259-aa1b-402c64c31fe6
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Gamepad
+      m_Action: Navigate
+      m_Flags: 0
+    - m_Name: Joystick
+      m_Id: 856ed720-bef2-47ee-9ab8-1a959f2cad26
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 218f3e32-6672-49d8-9c96-8d7fd8929edf
+      m_Path: '<Joystick>/stick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Joystick
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 9519e038-82de-4c9e-9ae4-b55fcc5ecbcf
+      m_Path: '<Joystick>/stick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Joystick
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 4d32357f-e9c8-40b6-94d0-0679f70c81ca
+      m_Path: '<Joystick>/stick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Joystick
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: d82847ad-3ed9-46a0-b400-e634a1ace96a
+      m_Path: '<Joystick>/stick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Joystick
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: Keyboard
+      m_Id: 6b8b8b17-7d11-4918-96b6-f9daad25115d
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 46c0b439-6c94-4d71-85ec-3bdb59431ed1
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: up
+      m_Id: d837a82e-53b6-4d4b-bb6d-551b8b75e11a
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: c69c16a8-cd8f-4334-9ba0-c2df66f1f8c3
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 4379eda2-93cf-4aec-9e41-8a91d9213581
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: d08df731-b304-4a03-885e-8742764f866c
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: f559ec8d-261e-4871-b8a8-1fcf91ba108f
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 2c369738-30f5-4a19-a8c3-9bcd65fc7aef
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 89c9aeb6-c844-4d98-84d3-9be6cf8361c8
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name:
+      m_Id: 37ae6a58-62c3-4f09-aa0a-2584223cd5f8
+      m_Path: '*/{Submit}'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name:
+      m_Id: d498fad5-fe92-4cb7-8a3b-a7087f650b7a
+      m_Path: '*/{Cancel}'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Cancel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3c5b9120-ec5d-4a78-8b48-ea694d345235
+      m_Path: '<Mouse>/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: ad3e84f0-d04b-4814-892e-8d1309574ad7
+      m_Path: '<Pen>/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9057791c-38bf-44a2-ac57-7b3f360c8bc7
+      m_Path: '<Touchscreen>/touch*/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch;Keyboard
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6b267b95-4b34-450a-9479-af20e30ec52a
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2378e123-6d42-4ec4-8bbc-d5d797e8d304
+      m_Path: '<Pen>/tip'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5be873b6-8b0f-4e37-b399-6f5f48f00d71
+      m_Path: '<Touchscreen>/touch*/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch;Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 58f184e5-62d8-45fb-8990-5ce6667372f7
+      m_Path: '<XRController>/trigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR;Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: ad4a69ce-a7b7-4f57-b83d-102c47c5024f
+      m_Path: '<Mouse>/scroll'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: ScrollWheel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 400f6ecd-efaa-405e-98bb-28cd9388549c
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: MiddleClick
+      m_Flags: 0
+    - m_Name:
+      m_Id: 813db114-eaa8-40a0-b077-8c6f3577dc5a
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;Keyboard
+      m_Action: RightClick
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3822bd7d-fd1f-48e9-896e-34b85062a99f
+      m_Path: '<XRController>/devicePosition'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR;Keyboard
+      m_Action: TrackedDevicePosition
+      m_Flags: 0
+    - m_Name:
+      m_Id: 54183e35-807c-465c-b883-557a445a62a3
+      m_Path: '<XRController>/deviceRotation'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR;Keyboard
+      m_Action: TrackedDeviceOrientation
+      m_Flags: 0
+  m_ControlSchemes:
+  - m_Name: Keyboard
+    m_BindingGroup: Keyboard
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 1
+    - m_ControlPath: '<Mouse>'
+      m_Flags: 1
+  - m_Name: Gamepad
+    m_BindingGroup: Gamepad
+    m_DeviceRequirements:
+    - m_ControlPath: '<Gamepad>'
+      m_Flags: 1
+  - m_Name: Mobile
+    m_BindingGroup: Mobile
+    m_DeviceRequirements:
+    - m_ControlPath: '<Touchscreen>'
+      m_Flags: 1
+  m_IsProjectWide: 0

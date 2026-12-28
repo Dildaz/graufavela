@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d684fa961c5651dc7669cbaae9f18136, type: 3}
+  m_Name: TitanSoOCano
+  m_EditorClassIdentifier:
+  exterior:
+    idleClip: {fileID: 8300000, guid: 0dd8dca142a508140aeec4ec5e4b3a42, type: 3}
+    idle_lowOffClip: {fileID: 8300000, guid: a91718acbc4f1ac43aea412f91c3339a, type: 3}
+    idle_lowOnClip: {fileID: 8300000, guid: 8d632e488e3f54d4a98ff0d52421acd6, type: 3}
+    lowOffClip: {fileID: 8300000, guid: ad3cc51d5b647fc4cadf1a0bfd09a65f, type: 3}
+    lowOnClip: {fileID: 8300000, guid: 30d90d08faadebd4d9bdd39fd43a6648, type: 3}
+    low_medOffClip: {fileID: 8300000, guid: e39a1d955df47f44b8fe2622e00ef49a, type: 3}
+    low_medOnClip: {fileID: 8300000, guid: f01c27a189fbe24478aff0ad6062115a, type: 3}
+    medOffClip: {fileID: 8300000, guid: 6676e96f2501d1340a4e9ded3d82130f, type: 3}
+    medOnClip: {fileID: 8300000, guid: ba2a7b3ccee1c71458905706c54350e3, type: 3}
+    med_highOffClip: {fileID: 8300000, guid: b0c72984111d4524a896723989d51431, type: 3}
+    med_highOnClip: {fileID: 8300000, guid: f55dd2b77fca5ca428bea07c852c2f46, type: 3}
+    highOffClip: {fileID: 8300000, guid: 45628a3cdac951f4b90bc03f41bd1d71, type: 3}
+    highOnClip: {fileID: 8300000, guid: 60f4203f811916946a4797f8d126154e, type: 3}
+    very_highOffClip: {fileID: 8300000, guid: 9d11f13e67f986c4bb48eb0c7ad4979f, type: 3}
+    very_highOnClip: {fileID: 8300000, guid: e65cfebda7e780c499726eecb7707ee8, type: 3}
+    maxRPMClip: {fileID: 8300000, guid: 405c10d75225f3449bc133c8fd0cf007, type: 3}
+    aggressivnessOnClip: {fileID: 8300000, guid: 76af3d9061af8ea4db90cdb154ab566f, type: 3}
+    aggressivnessOffClip: {fileID: 8300000, guid: 555d0c99bdb26ed45950254db315c34a, type: 3}
+    partida: {fileID: 8300000, guid: 39bfb38e454d5ad4394018ade2a2797f, type: 3}
+    desligamento: {fileID: 8300000, guid: e705714dc068c864989f83af4ef4fec9, type: 3}
+  helmet:
+    idleClip: {fileID: 8300000, guid: 484cd5d0ff1d9124f91fd40d7eeda38c, type: 3}
+    idle_lowOffClip: {fileID: 8300000, guid: b81d9250321f78248aaa86073556df87, type: 3}
+    idle_lowOnClip: {fileID: 8300000, guid: c30f00d31c8d08e46b5f661819ec495e, type: 3}
+    lowOffClip: {fileID: 8300000, guid: 680c6ac7d2ae2f24aac6ee30c1745c83, type: 3}
+    lowOnClip: {fileID: 8300000, guid: fae1d0f44e1e2e94287beb57bbff109e, type: 3}
+    low_medOffClip: {fileID: 8300000, guid: a22ac3d125cf61640818de649f64ac15, type: 3}
+    low_medOnClip: {fileID: 8300000, guid: a48eab4f5d8f27f4684e1537bc3052ae, type: 3}
+    medOffClip: {fileID: 8300000, guid: 1d73b5c26c7cd8943ad07f52c423e7c8, type: 3}
+    medOnClip: {fileID: 8300000, guid: 09e637d118fd10a46a969dfe89c15de5, type: 3}
+    med_highOffClip: {fileID: 8300000, guid: 1c5bf7b17b7e7a8469018488ed9e8660, type: 3}
+    med_highOnClip: {fileID: 8300000, guid: 85dffdb2aed553f49bb6a9ff2cab0c49, type: 3}
+    highOffClip: {fileID: 8300000, guid: 681697d229b01a34883f82127925f67d, type: 3}
+    highOnClip: {fileID: 8300000, guid: 35ef8545cb248ae47890bb02dd4ef1ee, type: 3}
+    very_highOffClip: {fileID: 8300000, guid: cfac9ef46d638074996be1a29605e350, type: 3}
+    very_highOnClip: {fileID: 8300000, guid: df814c8f249af6642bf1a6071179d1aa, type: 3}
+    maxRPMClip: {fileID: 8300000, guid: 151cbf06f33f32e47a96dfab14d9e98e, type: 3}
+    aggressivnessOnClip: {fileID: 8300000, guid: 159def6811d421a4ebc1f024ad4f45f9, type: 3}
+    aggressivnessOffClip: {fileID: 8300000, guid: f5ba69ec85b151a49a213cd6e5db429f, type: 3}
+    partida: {fileID: 8300000, guid: 1d6421095f2af7949800381f67dfa4d8, type: 3}
+    desligamento: {fileID: 8300000, guid: 5161072e3458fe44eaff0790a8f2970b, type: 3}
+  somenteExterior: 0
+  mixerDeSaida: {fileID: 24300000, guid: 7d62545971db7ea48ac9e3e37a9f292b, type: 2}
+  distanciaMinima: 4
+  transicaoSuaveNoCorte: 0
+  alinharTomEntreFaixas: 1
+  frequenciaPorGiro:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 22
+      inSlope: 60.66579
+      outSlope: 60.66579
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.12631579
+      value: 28.298388
+      inSlope: 38.587944
+      outSlope: 38.587944
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.205
+      value: 30.842169
+      inSlope: 48.571316
+      outSlope: 48.571316
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.293
+      value: 39.7745
+      inSlope: 90.81815
+      outSlope: 90.81815
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.39
+      value: 47.719856
+      inSlope: 69.791504
+      outSlope: 69.791504
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.509
+      value: 54.889652
+      inSlope: 59.167984
+      outSlope: 59.167984
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.67
+      value: 64.230225
+      inSlope: 58.99933
+      outSlope: 58.99933
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.822
+      value: 73.34976
+      inSlope: 39.21388
+      outSlope: 39.21388
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.967
+      value: 77.58988
+      inSlope: 36.143238
+      outSlope: 36.143238
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 79
+      inSlope: 45.231438
+      outSlope: 45.231438
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  frequenciasNativas:
+  - 30.842169
+  - 39.7745
+  - 47.719856
+  - 54.889652
+  - 64.230225
+  - 73.34976
+  - 77.58988
+  continuidadeExterior: 1
+  continuidadeHelmet: 0
+  proporcaoCadenciaDaLenta: 1
+  frequenciaNativaDaLenta: 28.298388
