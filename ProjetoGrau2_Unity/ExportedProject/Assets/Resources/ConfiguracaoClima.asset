@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d90797f4247e7fe4261dda2eec24d9e5, type: 3}
+  m_Name: ConfiguracaoClima
+  m_EditorClassIdentifier:
+  ClimaInicial: 1
+  HoraInicial: 10
+  CicloAutomatico: 1
+  SegundosPorDia: 1200
+  DuracaoDaTransicao: 3
+  CeuLimpo: {fileID: 2100000, guid: dd223626558534d40a4d638f7c215fb4, type: 2}
+  CeuDoDia: {fileID: 2100000, guid: 11198336bb7712b40b250761f15d45d4, type: 2}
+  CeuDoAmanhecer: {fileID: 2100000, guid: aa1623bbd25bf0845a2c2a4f5468fe0b, type: 2}
+  CeuDaNoite: {fileID: 2100000, guid: 37fd214ff69480e489fb9808acd30d1f, type: 2}
+  ShaderDoCeu: {fileID: 4800000, guid: 2d91d1652010dba4887af827ca5b7f97, type: 3}
+  ShaderDaChuva: {fileID: 4800000, guid: 82a8d2f50c41d924dafcd0b92b53a979, type: 3}
+  ShaderLensFlare: {fileID: 4800000, guid: cdef136987f110941be724ec6d2f367f, type: 3}
+  LuaRealista: {fileID: 2800000, guid: 06c1dbefa6cc2b942a70a8b4a7f12630, type: 3}
+  NuvensRealistas: {fileID: 2800000, guid: df6029556e239294d8de37fb7c1b92b5, type: 3}
+  FaseInicialDaLua: 0.743
+  DiasPorCicloDaLua: 29.53
+  VelocidadeDasNuvens: 0.1
+  EscalaDasNuvens: 0.71
+  SomDeChuvaLeve: {fileID: 8300000, guid: c90d92fdc1872de488fea546b9376d7f, type: 3}
+  SomDeChuvaForte: {fileID: 8300000, guid: 7a19ef470a84b044283ef90119dd9e45, type: 3}
+  SomDeTrovao: {fileID: 8300000, guid: f13d82edefd0b154faf9d313dd557a85, type: 3}
+  ParticulasNoBaixo: 300
+  ParticulasNoMedio: 550
+  ParticulasNoAlto: 850
+  AreaDaChuva: 24
+  AlturaDaChuva: 15
+  VolumeDaChuva: 0.55
+  NeblinaLimpa: 0.00035
+  NeblinaChuvaLeve: 0.0035
+  NeblinaChuvaForte: 0.006
+  CorDaNeblinaLimpa: {r: 0.69, g: 0.77, b: 0.84, a: 1}
+  CorDaNeblinaChuva: {r: 0.39, g: 0.43, b: 0.48, a: 1}

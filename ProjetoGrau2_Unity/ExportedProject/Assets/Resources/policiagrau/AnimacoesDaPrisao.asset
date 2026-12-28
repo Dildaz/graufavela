@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 542af88ad42be770df2ec4aabe057d71, type: 3}
+  m_Name: AnimacoesDaPrisao
+  m_EditorClassIdentifier:
+  MaosParaCima: {fileID: 7400000, guid: 1c7c432797425b24e9267222b1f772e6, type: 2}
+  MaosNaCabeca: {fileID: 7400000, guid: 1c783d2a1f373b8419cfac78a6ce9911, type: 2}
+  Ajoelhar: {fileID: 7400000, guid: 8178798d2c388434d9413f28e27402c0, type: 2}
+  AjoelhadoParado: {fileID: 7400000, guid: 40b6ea5828e7b06448c6b45e361bf6d0, type: 2}
+  Levantar: {fileID: 7400000, guid: e18f913ca25f63549afcdd316454315c, type: 2}
+  Sentar: {fileID: 7400000, guid: 1ad3e559e10555f4e831ce0f44dc0bae, type: 2}
+  SentadoParado: {fileID: 7400000, guid: 167b92a52c84efb4793b3f9798e64b4d, type: 2}
+  PolicialAgachado: {fileID: 7400000, guid: d0e89010a3a345c449ccf1de9ca13f4c, type: 2}
+  SentadoNaBorda: {fileID: 7400000, guid: 382a5b7442319eb408b7045ffe55bc82, type: 2}
+  Boneco: {fileID: 1709254077376921, guid: 2332f089c0920f14588f19f4202bc229, type: 2}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edeed5e4666929d37c37ed70f37dd359, type: 3}
+  m_Name: cavalo
+  m_EditorClassIdentifier:
+  Entradas:
+  - Original: {fileID: 4300000, guid: 61745d947bd103047a4398843d55f5b8, type: 2}
+    L1: {fileID: 4300000, guid: 1cd337fa4aeac8843a84f0bd6a75e927, type: 2}
+    L2: {fileID: 4300000, guid: e83b1bf94ba11e24f82ae20f1f500a80, type: 2}
+  - Original: {fileID: 4300000, guid: ae8e636913bfcaa408f2683394410836, type: 2}
+    L1: {fileID: 4300000, guid: ff2e827140f5bad4e8ecac8621ea5cab, type: 2}
+    L2: {fileID: 4300000, guid: 65b5f8cad3711f24684539f0b9dbdcbb, type: 2}
+  - Original: {fileID: 4300000, guid: 7b4ea67c99cebc3429fadbcd4b3ee8eb, type: 2}
+    L1: {fileID: 4300000, guid: 7b603ac121ddce241b88c30e16e6754b, type: 2}
+    L2: {fileID: 4300000, guid: 91b4f23fafe45b340a852a8876374a9c, type: 2}

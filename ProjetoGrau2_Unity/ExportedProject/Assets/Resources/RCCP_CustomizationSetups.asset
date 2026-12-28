@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eff64842a2fc160bdf742172fb0039db, type: 3}
+  m_Name: RCCP_CustomizationSetups
+  m_EditorClassIdentifier:
+  customization: {fileID: 1709254077376921, guid: dbad1224cf42ae7419025511d620d8e0, type: 2}
+  decals: {fileID: 1709254077376921, guid: b9d646682b299904697ca4e483bb655e, type: 2}
+  neons: {fileID: 1709254077376921, guid: 226f0d9c9b04bbb419fa9380d2e255f5, type: 2}
+  paints: {fileID: 1709254077376921, guid: e1a5d64adbb6e7a479c9c74907f91ad1, type: 2}
+  sirens: {fileID: 1709254077376921, guid: bc7d83347af1b1247aa3168d3c5d7198, type: 2}
+  spoilers: {fileID: 1709254077376921, guid: 2b8bc568a7b4f6d40b3a44ecefc9ca29, type: 2}
+  upgrades: {fileID: 1709254077376921, guid: d2d1116ba6ee0a74ab60046a7ac75940, type: 2}
+  wheels: {fileID: 1709254077376921, guid: af58b08451051b84c9fcf4a614ef99ec, type: 2}

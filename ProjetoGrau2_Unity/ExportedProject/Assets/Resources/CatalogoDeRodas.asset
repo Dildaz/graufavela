@@ -1,0 +1,445 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3d6beca048308028928d4690cc816c4, type: 3}
+  m_Name: CatalogoDeRodas
+  m_EditorClassIdentifier:
+  Medidas:
+  - Nome: 195/65R16
+    Largura: 195
+    Perfil: 65
+    Aro: 16
+    Pneu: {fileID: 4300000, guid: 15225ee8ce82366419ae4232a93411dd, type: 2}
+    Raio: 0.3295
+    MeiaLargura: 0.10056147
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: f68eed72182f4c5449aba4225cc4e4de, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: 049968d8bd14d36479ad63cc07a6ecad, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: 8d037aa0a4e1f1343a173c473a5224ba, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: b1de7dd4976c14342bf3aa063d2b825b, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: f6fdf7430e64376429b1bfdc0f565079, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: f0129bab126caa747bb19896f6fefd2c, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: f5fa66005c700a742a9883be94df6209, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: 38b683dd4c3ba2249a09f084d8a18089, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: 5750462d681f3a8449f15559602c919b, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: 8ccbfc0d205044a41aafe90246376942, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: 9e256314f457a4d4b97357426a644173, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: 67af39e668c99a0478b20ba75b0c1609, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: 941192d2d0bac5d47bf529a3854053d7, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: 7814d02ed5aec3146be7eacb953f09c2, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: 35dd5724a9cece9479a2544c483c5f36, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: dd3d21b8b7f5cb34faf26f934332cddd, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: db91292b741ee5246a6421432a02faeb, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: 7e960f03178c3c74caa11bff410f2c64, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: 7437d352491bd2b4fbe88fddcb77c01a, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: c38afed36b0c6a048894288d3d354fd1, type: 2}
+      EscalaDoDisco: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+  - Nome: 245/45R17
+    Largura: 245
+    Perfil: 45
+    Aro: 17
+    Pneu: {fileID: 4300000, guid: 7ce0ab94df3747946b5570a164119ac0, type: 2}
+    Raio: 0.32600003
+    MeiaLargura: 0.10056147
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: a26cc671e0e21044d86d3001847f4842, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: dc57359fc9a5e824aa0e26f0bd83d80b, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: 9545bc4772899e143958036920267cc9, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: 3610f941aab4d424a8591b0c22cd99de, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: 3aa6a264c8a05fa48b55009d0297e82c, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: 95e500a1779d7da46a7ec866a0b6edc0, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: 6b314f768563aff4fb5c82f43de92a4b, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: 24b9821e2d8b7534f8127d9955b2a788, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: 99289999ac1a9cb4597815c70d364124, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: cc5d24eba6f03f648a1e7335e3e46bd9, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: 046000fc35594f0419475aae9b1b8b4f, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: 217cbcada3919434f910c3ffe8de894d, type: 2}
+      EscalaDoDisco: {x: 0.85858005, y: 0.85858005, z: 0.85858005}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: affa7ed6ed8ed884e9ee380588bf1a84, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: fb5f4eebb63aec44d9f5731707f3490e, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: ffe82a85250a1bd4f8a06145340a8ecc, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: 8070fb9771da55547b7313a1cbea12be, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: be83b01340bd23a48a9420a7741e453e, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: 76910855e1e987b47859349251c578c5, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: d722075d67966384fa261af1d3acebba, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: 725f287d1a10a704f810c0b4ffef6ff0, type: 2}
+      EscalaDoDisco: {x: 0.95, y: 0.95, z: 0.95}
+  - Nome: 225/40R18
+    Largura: 225
+    Perfil: 40
+    Aro: 18
+    Pneu: {fileID: 4300000, guid: f90e5ce670bf35444888c334761759da, type: 2}
+    Raio: 0.31659675
+    MeiaLargura: 0.11534609
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: 3a2eab94efcb8c14783713f550f66600, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: 95f893d1a35608c48b84a53dbac7aec2, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: abeb6475cc5c716499d6b13599c6da1c, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: aa3f5f14f18066948bea472acc010739, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: 3cb4ffb22bb1a9e469b65c3953c5a8e0, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: 72bff9b4a895f9c46acc15f40022e3b4, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: a16675f1a8ad1bf4ca82f5d56bea06a6, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: 748e5882a33d6484d867780f526b8726, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: bc9c61051ee540546820648b09d76d2a, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: 188ce0fd3c1a9d94cbdb9c06f1d327af, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: fcca3e93a64e1524883b113b3856253a, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: 87e3764342572984789ff3ffbae071bb, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: e9b6afa4af7f4744287ee270b52b0f64, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: 006022b8e57d4a64188f1bc0d474eee5, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: dce7a47a78cc78547bb6c179fb79a08b, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: cdd3c6446d9b4054baca54fda8f6b892, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: d0891c315b467c643a19189553e0def1, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: c08e026c5fe3d8c4ba208fa1d5527e37, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: b5027ec661d951943849025899deca09, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: 9a642df3416181e4e83fd8eaadac4f91, type: 2}
+      EscalaDoDisco: {x: 0.9, y: 0.9, z: 0.9}
+  - Nome: 275/35R19
+    Largura: 275
+    Perfil: 35
+    Aro: 19
+    Pneu: {fileID: 4300000, guid: 0ab8a267939b95a47b8a4670d4ad483a, type: 2}
+    Raio: 0.3375001
+    MeiaLargura: 0.1375
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: b320c979ee441ce4d9c2c5ddcf82b512, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: 96219b02000b3da46a08cc5f7fe90191, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: 78f881edd4f611c4bb813a22496a57f9, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: 65411c18578a1854c924ddbe66be1e18, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: b665daeeea5bd204387869090acddc8c, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: 535dca6baa87c5e47a293783c5c234da, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: c1aabc85817ad494eaba18821f453a82, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: bd2e352126509404b96f8e819bf974a0, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: 9c57baf72fae3aa4586a2c9abba93480, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: 0295fe175ab2af24d93f35a97f9c3030, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: 69f4ea120f2b9514fb2ccf7c651c09b5, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: fb7ab0934a80ddb4a8c94d45d72c7b6e, type: 2}
+      EscalaDoDisco: {x: 0.85858005, y: 0.85858005, z: 0.85858005}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: 46de2f73b55270746aac30d07f687652, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: ab8c8fe31e9eb31448f28ee2173ff749, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: 120bdbe4c00ae8f439a3c96630008e3d, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: 5e7d295bf8898944a97ea3ff744a7b1b, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: 151f162fb5f891c47b03e9327876049b, type: 2}
+      EscalaDoDisco: {x: 0.85858, y: 0.85858, z: 0.85858}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: 1b4a32e1459cd544d987896f93f2af74, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: 08254eb4380e9794c96ac283b1869ff9, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: 909e1c42c6af77f449c5beb95f9165a8, type: 2}
+      EscalaDoDisco: {x: 0.95, y: 0.95, z: 0.95}
+  - Nome: 275/30R20
+    Largura: 275
+    Perfil: 30
+    Aro: 20
+    Pneu: {fileID: 4300000, guid: 12861fe4f197ddc468ffcf09e0046630, type: 2}
+    Raio: 0.33750004
+    MeiaLargura: 0.1375
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: 65005fa921a6b4c49a724c33fbf510ba, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: aa6328d077e1aa64b80a3e42b17b3d6a, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: c20aaf76cc12324489ea7374016b4b3f, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: 68fc0fa6ea3dad04bbf79833c61a6ca7, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: c9e65c9d1c9f11240b2e1d63d90922a8, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: 9520e4b79deb3924488ab2bb5d745853, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: d4b60a1b815c5e040923ae69ff58641f, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: af2ef4a284c8d6b43973a7f8720e6730, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: 9ce0d65944d62d945a8231f58755659d, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: ba683061db2cc94468e02a7a1d968e80, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: 868a66e6bc73a4b4c8236e6f40249919, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: 6540a7733a158f7448ae04e1e9cc6ec0, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: 1f6df6bd1ae874d46a1445565932ee7b, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: 592cd438a2d8da34a86db06bf26d7c85, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: 7284fad09dead804fb9fb0b63d55eb06, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: d91a9b428c17ff949af206dc29c95afb, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: b5008defd49e84248a3122afe0a0544e, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: 6bd9f3ba373b1024bb928390abdc25ad, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: 5370a1463eec1e14bba199585356678b, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: 9ee595d4cd9aa13479458d51ea9800f4, type: 2}
+      EscalaDoDisco: {x: 1.05, y: 1.05, z: 1.05}
+  - Nome: 345/25R20
+    Largura: 345
+    Perfil: 25
+    Aro: 20
+    Pneu: {fileID: 4300000, guid: b2a0c6a073a35a149a72baf059f2d08c, type: 2}
+    Raio: 0.3400001
+    MeiaLargura: 0.17250001
+    SinalDaFace: 1
+    Modelos:
+    - Nome: Wheel01
+      Malha: {fileID: 4300000, guid: 8917fe95fdd4c124b88e5f90329cccf6, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel02
+      Malha: {fileID: 4300000, guid: 5a97ff8738903d346aa3de87b142c06f, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel03
+      Malha: {fileID: 4300000, guid: 676bcb4d5e1803047a7fdffbbe8681fc, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel04
+      Malha: {fileID: 4300000, guid: 30601d59c601b024ea0c175e4ccd49cb, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel05
+      Malha: {fileID: 4300000, guid: fdfd6d05d08b79146b24bc17bbdb10ab, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel06
+      Malha: {fileID: 4300000, guid: 0a1a8c35f6dd50342859ee78e3744588, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel07
+      Malha: {fileID: 4300000, guid: 94d08f675818ca340b3092bd0f14832d, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel08
+      Malha: {fileID: 4300000, guid: 812cedd8b89e812459b1b0249c5015fe, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel09
+      Malha: {fileID: 4300000, guid: 1c83606c110e5f747bafafed6700dea8, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel10
+      Malha: {fileID: 4300000, guid: cae56a57976fef042b013069e557f53e, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel11
+      Malha: {fileID: 4300000, guid: 0cc636a2601f4e84b8fa32ad73377001, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel12
+      Malha: {fileID: 4300000, guid: 0e7f9e4371b8df248bbaa68c3a11bde3, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel13
+      Malha: {fileID: 4300000, guid: 925babea6655ec542b75b163c9f96059, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel14
+      Malha: {fileID: 4300000, guid: 60f4e72a40e70274098bff28a6721d49, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel15
+      Malha: {fileID: 4300000, guid: cb27996aabb86bb48a4e9e3e87acbe7d, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel16
+      Malha: {fileID: 4300000, guid: 6e08f95fda56ee1448c7695b354cad8b, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel17
+      Malha: {fileID: 4300000, guid: 8ec99284641828c44b0e6a1a52667580, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel18
+      Malha: {fileID: 4300000, guid: b379bc6cf63652844b49e5db51264ea4, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel19
+      Malha: {fileID: 4300000, guid: ca26289df81e6334096646d2a32f0886, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+    - Nome: Wheel20
+      Malha: {fileID: 4300000, guid: 3204e182d5b20bd488c56bc658f8985e, type: 2}
+      EscalaDoDisco: {x: 1, y: 1, z: 1}
+  MaterialDoAro: {fileID: 2100000, guid: 36e3913c1bc4812429afe0a1de63f126, type: 2}
+  MateriaisDoPneu:
+  - {fileID: 2100000, guid: a93941684eae0724eaa4903701e2129e, type: 2}
+  - {fileID: 2100000, guid: ec16bcb2c7fd7e146b9adb516771ae05, type: 2}
+  - {fileID: 2100000, guid: 5002e53a12a50d9448939fbc2c1b6c23, type: 2}
+  - {fileID: 2100000, guid: 8bbad0cd58f47904a87aa6d542aeb6b0, type: 2}
+  - {fileID: 2100000, guid: 458b5e912b4df9540aa7c42ce2917558, type: 2}
+  - {fileID: 2100000, guid: c159c4adc1ff2a34c9c530a8fa48d549, type: 2}
+  - {fileID: 2100000, guid: 9aca37c49a753ba4e864fbde01f64b85, type: 2}
+  Disco: {fileID: 4300000, guid: a23245bdf66db8943a64d422617c5405, type: 2}
+  MaterialDoDisco: {fileID: 2100000, guid: de9f3455c18fbf64d926d6cd96166070, type: 2}
+  Pinca: {fileID: 4300000, guid: 5962a8ba4f1c24840886842745cf5e69, type: 2}
+  MaterialDaPinca: {fileID: 2100000, guid: 9402d7f3c08441b439762f44e23b200f, type: 2}
+  MaterialDaPincaSecundario: {fileID: 2100000, guid: b845b90521d75b240914d26df3c97734, type: 2}
+  CentroDaPinca: {x: 4.6590343E-05, y: 0.051562004, z: 0.13463429}
+  TrocarRodasDoTrafego: 0

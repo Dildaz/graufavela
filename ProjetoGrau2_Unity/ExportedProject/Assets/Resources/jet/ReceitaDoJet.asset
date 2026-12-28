@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be5234ce9dc97a23a9461de29ceddbe6, type: 3}
+  m_Name: ReceitaDoJet
+  m_EditorClassIdentifier:
+  Modelo: {fileID: 1709254077376921, guid: 80cb8f8357cb3514e9548adf973f2e84, type: 2}
+  ModeloDoJet: {fileID: 1709254077376921, guid: 42c4b0c578a999345952d1dd90035561, type: 2}
+  MotorMarcha: {fileID: 8300000, guid: 3cfc4586153142b4eb0c4a123ff94bd7, type: 3}
+  MotorBaixo: {fileID: 8300000, guid: 80002fa1a175a9f4f858d4482c05e63d, type: 3}
+  MotorMedio: {fileID: 8300000, guid: 3a82281ca9a94d34c89f128c2c55c5e8, type: 3}
+  MotorAlto: {fileID: 8300000, guid: 427c5739c7e44cf4eba6fb545689bc18, type: 3}
+  MotorDesligar: {fileID: 8300000, guid: 375319b8ae634e44f80f9193b1479332, type: 3}
+  AguaCorrendo: {fileID: 8300000, guid: 254090ade85862940aae388101bb35f7, type: 3}
+  Respingos:
+  - {fileID: 8300000, guid: 7fff5f1fcb69954468b059e8eba73ef0, type: 3}
+  - {fileID: 8300000, guid: 60f98c8e10f76764ba235496c3656756, type: 3}
+  - {fileID: 8300000, guid: a257ff0eafb21fe4885a413a0e969df4, type: 3}
+  Mergulho: {fileID: 8300000, guid: 51da862e6e670d646a5a16f4d7c4b745, type: 3}
+  Rampa: {fileID: 8300000, guid: 54dc9c177377fd045a5d641d73eceecb, type: 3}
+  Basculante: {fileID: 8300000, guid: 21eeb418a886ee04c9b3d8a1faa69413, type: 3}
+  Guincho: {fileID: 8300000, guid: 5226d83491ec2c74c96b7da497f44b86, type: 3}

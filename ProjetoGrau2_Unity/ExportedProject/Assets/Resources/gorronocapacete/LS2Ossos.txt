@@ -1,0 +1,12 @@
+# Gorro de Natal POR CIMA DO CAPACETE LS2: dados do gerador (Tools/GorroDeNatal/gerar_cap.py), na RAIZ do modelo com o
+# capacete no lugar do arquivo (centro em 0 1.79 0): direita cima frente, em metros. J = as juntas da ponta;
+# PEGA = onde a mao pega na barra; ELIPSOIDE = o casco com o gorro (centro e os 3 raios); RAIOS = o raio de cada ponto
+J -0.00351 1.89298 -0.08402
+J 0.04845 1.89270 -0.17685
+J 0.09375 1.78200 -0.12916
+J 0.09030 1.70170 -0.12887
+J 0.08930 1.67765 -0.12739
+PEGA 0.06851 1.91710 0.04843
+ELIPSOIDE 0.00060 1.78230 0.00715 0.12626 0.13889 0.14793
+RAIOS 0.0360 0.0260 0.0180 0.0335
+TRAVA Queixeira

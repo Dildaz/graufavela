@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7cba2c54f483dba2d425aa13c738c29, type: 3}
+  m_Name: KitDoEventoNatal
+  m_EditorClassIdentifier:
+  Figuras:
+  - {fileID: 4900000, guid: 81090c748656c704294a7874cf1858a0, type: 3}
+  - {fileID: 4900000, guid: 6c768caae344c9c41a403cf2842de3ea, type: 3}
+  - {fileID: 4900000, guid: e7d7a5cbb03708a4baed7c13fc73c19d, type: 3}
+  - {fileID: 4900000, guid: 29c79ae7f54d57c4fb8bcaefb616121f, type: 3}
+  - {fileID: 4900000, guid: 45dcffdb3dd5fa94d923e909f7e585e4, type: 3}
+  Fogos: {fileID: 2100000, guid: 06150eeb3ea8bf24b9faa1ffb8307c73, type: 2}
+  Treno: {fileID: 2100000, guid: 0ad1842f055aa7641b514079d78a9545, type: 2}
+  Paraquedas: {fileID: 2100000, guid: 8bd95134044d7f34c826362236dd7267, type: 2}
+  MalhaDoTreno: {fileID: 4300000, guid: 6b1ef34493d09d24d903d2a0607ceb28, type: 2}
+  MalhaDaCaixa: {fileID: 4300000, guid: f1b5f9af1650f2c4eb612b02ebd80fda, type: 2}
+  MalhaDaTampa: {fileID: 4300000, guid: 38042bc1e777783459a6d71bc8153622, type: 2}
+  MalhaDaCalca: {fileID: 4300000, guid: 70990180fe8b0ad4bad3e70e514b1861, type: 2}
+  EstourosGrandes:
+  - {fileID: 8300000, guid: 0f5474d3bfe66e94ea78f558d9b7dff6, type: 3}
+  - {fileID: 8300000, guid: 5bdbf56141e733e4ba88897d41e79ebc, type: 3}
+  - {fileID: 8300000, guid: 89dba9e8a91bc5147b4c1957a46772e4, type: 3}
+  - {fileID: 8300000, guid: a8f9b25eef2ada544b1ac6c687935e24, type: 3}
+  Estouros:
+  - {fileID: 8300000, guid: 8b14e431990075e4bbb1c0568033ee7c, type: 3}
+  - {fileID: 8300000, guid: 755a0509a860f8b4c8c3dbfafb72856c, type: 3}
+  - {fileID: 8300000, guid: 62ccd740d9864c64cb007c7d7f4719fe, type: 3}
+  Subidas:
+  - {fileID: 8300000, guid: 86b243a86a26850439b5732d2f8018ee, type: 3}
+  - {fileID: 8300000, guid: 649a193eba806fd4eba2871ac5832c72, type: 3}
+  Chiado: {fileID: 8300000, guid: edf4d74432d91a94283814a9d726a2c6, type: 3}
+  Sinos: {fileID: 8300000, guid: b3aad65c5f476344d8caaf07b987f46e, type: 3}
+  VozDoNoel: {fileID: 8300000, guid: 735139625e75b7a488981b1e90c52f74, type: 3}
+  PanoNoVento: {fileID: 8300000, guid: 2ba06a68a5c1f0944ada67821502e345, type: 3}
+  ParaquedasAbre: {fileID: 8300000, guid: ba84c374e92d62846a1c868ed42344cb, type: 3}
+  Pouso: {fileID: 8300000, guid: 25afcec92bc4d9d49baab3dd66feb696, type: 3}

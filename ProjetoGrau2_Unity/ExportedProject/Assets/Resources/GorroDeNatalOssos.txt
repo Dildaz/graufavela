@@ -1,0 +1,12 @@
+# Gorro de Natal NA CABECA: dados do gerador (Tools/GorroDeNatal/gerar_cap.py Cabeca, 08/12/2026: a forma rente, baixa e caida),
+# na RAIZ do modelo: direita cima frente, em metros. J = as juntas da ponta (a dobra, 3 juntas e o centro do pompom);
+# PEGA = onde a mao pega na barra; ELIPSOIDE = a cabeca com o gorro (centro e os 3 raios: direita, cima, frente);
+# RAIOS = o raio de cada ponto da ponta contra o corpo
+J 0.01002 1.92213 -0.02492
+J 0.08061 1.92080 -0.09827
+J 0.09985 1.83918 -0.09925
+J 0.10842 1.78680 -0.10842
+J 0.11205 1.76323 -0.11205
+PEGA 0.05985 1.82598 0.10125
+ELIPSOIDE -0.00000 1.79000 -0.00470 0.10407 0.11946 0.12128
+RAIOS 0.0360 0.0290 0.0220 0.0335

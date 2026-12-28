@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76b9e0c718b3a067aab8cc78b2397677, type: 3}
+  m_Name: RCCP_GroundMaterials
+  m_EditorClassIdentifier:
+  frictions:
+  - groundMaterial: {fileID: 13400000, guid: af840e64c23e16e4981fdeff1b8abb65, type: 2}
+    forwardStiffness: 1.25
+    sidewaysStiffness: 1.25
+    slip: 0.3
+    damp: 0.5
+    volume: 1
+    groundParticles: {fileID: 1709254077376921, guid: 4ea91a2b14029b24abb82a7c709998aa, type: 2}
+    groundSound: {fileID: 8300000, guid: 32dae492bb3d73540a9d3d93b70988cb, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: ca6c5ba032a7e6d49b074074dabc20c2, type: 2}
+  - groundMaterial: {fileID: 13400000, guid: 227373a422e14c140b6b5e30cbfe6c4f, type: 2}
+    forwardStiffness: 1
+    sidewaysStiffness: 1
+    slip: 0.15
+    damp: 2
+    volume: 1
+    groundParticles: {fileID: 1709254077376921, guid: c854be79d91bd4f4e8fc0614775b9c2d, type: 2}
+    groundSound: {fileID: 8300000, guid: d315a5a1a00b47241b87d4f09531162f, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: dcab64be8eed0364a8280385047814fd, type: 2}
+  - groundMaterial: {fileID: 13400000, guid: 9a8c889609fe1f94688cae56e50a69c9, type: 2}
+    forwardStiffness: 0.8
+    sidewaysStiffness: 0.8
+    slip: 0.05
+    damp: 5
+    volume: 1
+    groundParticles: {fileID: 1709254077376921, guid: ba704a069ad1b874897f422e637a798d, type: 2}
+    groundSound: {fileID: 8300000, guid: 2b0613d79eb0a834ab83cb5215e9b3d9, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: 2bb06b62e80484a48b6760a30bfa5d97, type: 2}
+  terrainFrictions:
+  - groundMaterial: {fileID: 13400000, guid: c5fa3e6ec2067b74383bbac30a3193e8, type: 2}
+    splatmapIndexes:
+    - index: 2
+    - index: 1
+    - index: 1
+    - index: 0
+    - index: 2
+  - groundMaterial: {fileID: 13400000, guid: e64b49940e4dfc048998ff9e339ec1df, type: 2}
+    splatmapIndexes:
+    - index: 2
+    - index: 1
+    - index: 1
+    - index: 0
+    - index: 2

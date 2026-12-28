@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1d34cbcad909227d83b51fe253cfdc9, type: 3}
+  m_Name: RTC_AssetPaths
+  m_EditorClassIdentifier:
+  demoVehicles:
+  - {fileID: 1709254077376921, guid: 9f36631c0e66ab547b46b54b0778e77c, type: 2}
+  - {fileID: 1709254077376921, guid: 5e11ef25fd48c4d40bc2316b76f66456, type: 2}
+  - {fileID: 1709254077376921, guid: 56c3d8b9604b1f744b05df06afba895f, type: 2}
+  - {fileID: 1709254077376921, guid: 1d76f83681a69554a9a1742d8d591c2d, type: 2}
+  - {fileID: 1709254077376921, guid: 26342a49fdd29454ea59edef4816ceaf, type: 2}
+  - {fileID: 1709254077376921, guid: e0cb2ccc8dbd3c442aec1966425d1425, type: 2}
+  trafficLight: {fileID: 1709254077376921, guid: 6498b9e5185f97b489a65b09117ea0cc, type: 2}

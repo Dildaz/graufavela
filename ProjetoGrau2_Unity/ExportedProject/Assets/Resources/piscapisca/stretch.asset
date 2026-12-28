@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57dd48f60515a80215a3857d005e9194, type: 3}
+  m_Name: stretch
+  m_EditorClassIdentifier:
+  Material: {fileID: 2100000, guid: 815a5bca2166ddd4598b6eeee06ba74f, type: 2}
+  Pecas:
+  - Pai:
+    Malha: {fileID: 4300000, guid: 103449f8f98f44641a0fbaf206dfbaf1, type: 2}
+    Lampadas: 799
+  - Pai: stretch_modelo/chassic_dummy/boot_dummy
+    Malha: {fileID: 4300000, guid: a45c267aa79fafb42b25c3e8144a7445, type: 2}
+    Lampadas: 38
+  - Pai: stretch_modelo/chassic_dummy/door_lf_dummy
+    Malha: {fileID: 4300000, guid: e5d9138aa9d9c134c9b8721c25793f47, type: 2}
+    Lampadas: 88
+  - Pai: stretch_modelo/chassic_dummy/door_rf_dummy
+    Malha: {fileID: 4300000, guid: b775365dbd291d7429a6e06d7068a33d, type: 2}
+    Lampadas: 88
+  Lampadas: 1013

@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: RTC_TrafficSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0713e92f2d6fc9de2c7130c2449ae18a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  carController: {fileID: 0}
+  trafficVehicles:
+  - trafficVehicle: {fileID: 114969106005120503, guid: 1d76f83681a69554a9a1742d8d591c2d, type: 2}
+    amount: 16
+  - trafficVehicle: {fileID: 114969106005120503, guid: 26342a49fdd29454ea59edef4816ceaf, type: 2}
+    amount: 16
+  - trafficVehicle: {fileID: 114634108722742392, guid: 5e11ef25fd48c4d40bc2316b76f66456, type: 2}
+    amount: 16
+  - trafficVehicle: {fileID: 114969106005120503, guid: 9f36631c0e66ab547b46b54b0778e77c, type: 2}
+    amount: 8
+  - trafficVehicle: {fileID: 114969106005120503, guid: e0cb2ccc8dbd3c442aec1966425d1425, type: 2}
+    amount: 10
+  - trafficVehicle: {fileID: 114946936116752871, guid: 56c3d8b9604b1f744b05df06afba895f, type: 2}
+    amount: 6
+  maximumActiveVehicles: 20
+  maximumPooledVehicles: 32
+  radius: 300
+  closeRadius: 150
+  autoCalculateCloseRadius: 1
+  ignoreCloseRadiusOnEnable: 1
+  mainCamera: {fileID: 0}
+  checkMainCameraRuntime: 0
+  followType: 0
+  dontSpawnBehindCamera: 0
+  disableVehiclesBehindCamera: 0
+  distanceToDisable: 50
+  minimumSpawnDistance: 90
+  spawnSearchAttempts: 24
+  maximumSpawnSlope: 32
+  maximumGroundHeightDifference: 2
+  spawnViewportPadding: 0.12
+  spawnGroundClearance: 0.08
+  spawnGroundMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  spawnObstacleMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  spawnedTrafficVehicles: []
+  checkTrafficPerSecond: 1
+  isNight: 0
+  waypointsInRadius: []

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d335113a6ebbb2c0065d1612bd2c0af, type: 3}
+  m_Name: CatalogoDaOficina
+  m_EditorClassIdentifier:
+  Caixas:
+  - Nome: Grave 1 (dutada)
+    Modelo: {fileID: 1709254077376921, guid: c6e0715221f48194486a7e74ef775673, type: 2}
+    Litros: 118
+    Duto: 1
+  - Nome: Grave 2
+    Modelo: {fileID: 1709254077376921, guid: 98b518e687537c448b6c5a36d6e0f34c, type: 2}
+    Litros: 116
+    Duto: 0
+  - Nome: Grave 3 (compacta)
+    Modelo: {fileID: 1709254077376921, guid: 443a11b393f6af440898e3c1b382d476, type: 2}
+    Litros: 91
+    Duto: 0
+  - Nome: Paredão
+    Modelo: {fileID: 1709254077376921, guid: 24b707ccb13209143be8f4ec9b6a0a0c, type: 2}
+    Litros: 398
+    Duto: 0
+  CaixaDeCorneta: {fileID: 1709254077376921, guid: 824fbf7d9ab64934cbe7a65b7eb9b3c1, type: 2}
+  LitrosDaCaixaDeCorneta: 50
+  AltoFalantes:
+  - Nome: Modelo 1
+    Modelo: {fileID: 1709254077376921, guid: de9e177564eae054d866480f295aeff5, type: 2}
+  - Nome: Modelo 2
+    Modelo: {fileID: 1709254077376921, guid: ab1c57a66e05c8746a22261dd568b0c1, type: 2}
+  - Nome: Modelo 3
+    Modelo: {fileID: 1709254077376921, guid: 37ea04cbd89e6fa48a1b673ce8b9dfdd, type: 2}
+  Corneta: {fileID: 1709254077376921, guid: a5802e1f0493e7d47a86321de44361f8, type: 2}
+  ConjuntoDeCornetas: {fileID: 1709254077376921, guid: c67fbb8f09bd49343aac5d72cc3a0db9, type: 2}
+  Tweeter: {fileID: 1709254077376921, guid: 21fa909720226024aba55df7a7aa887c, type: 2}
+  TexturasDoFalante:
+  - Nome: JL Audio preto
+    Imagem: {fileID: 2800000, guid: 544e4b10b64e01d4f8905e1eaa0f9379, type: 3}
+  - Nome: Pioneer
+    Imagem: {fileID: 2800000, guid: c877de14639efd54dbb886186c973bc3, type: 3}
+  - Nome: Hammer
+    Imagem: {fileID: 2800000, guid: 6444c2ce4eddbeb4c8c2d138e7986fe7, type: 3}
+  - Nome: Rockford
+    Imagem: {fileID: 2800000, guid: 598c25557f029644ba378674a1266edf, type: 3}
+  - Nome: Bravox branco
+    Imagem: {fileID: 2800000, guid: 7baac723d9cedd54599e7009341b9793, type: 3}
+  - Nome: JL Audio branco
+    Imagem: {fileID: 2800000, guid: df905e185fbf2e340a0bd1d65dc89c62, type: 3}
+  - Nome: Audiophonic
+    Imagem: {fileID: 2800000, guid: c5292966543301a41b19c77daebe4482, type: 3}
+  TexturasDaCorneta:
+  - Nome: Escura
+    Imagem: {fileID: 2800000, guid: 4446c1a32fa50a34f9a35308beceaa8c, type: 3}
+  - Nome: Clara
+    Imagem: {fileID: 2800000, guid: 1c906e7f4f15e6441977d3e101a5825b, type: 3}
+  TexturasDoTweeter:
+  - Nome: Prata redondo
+    Imagem: {fileID: 2800000, guid: 39fa43dc2b5bf544a9a852639d0c559c, type: 3}
+  - Nome: Preto quadrado
+    Imagem: {fileID: 2800000, guid: 88ae116c7dce6e94eaec71daf84bb59a, type: 3}
+  TexturaDaCaixa: {fileID: 2800000, guid: fa485cb9b05968a40b115101565cefd1, type: 3}

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ed34e2981c371708b697bccf45d83e9, type: 3}
+  m_Name: KitDeFogos
+  m_EditorClassIdentifier:
+  Modelos:
+  - {fileID: 4300000, guid: c3da4e105de803f489865f8770ae5b5c, type: 2}
+  - {fileID: 4300000, guid: 14591f73ce45ba142845c39ddb1137d0, type: 2}
+  - {fileID: 4300000, guid: 2a346fce7c865f042a42c74f61d7d3f7, type: 2}
+  - {fileID: 4300000, guid: bc9ce7a88f86371498d57a54db475dc6, type: 2}
+  - {fileID: 4300000, guid: 3cc66b32b2abafa47809fda8840928f7, type: 2}
+  - {fileID: 4300000, guid: fa98fdb81e145ef41a8c47e1181f998b, type: 2}
+  - {fileID: 4300000, guid: e90d9231a7d89bb468b16dd9faa63cc8, type: 2}
+  - {fileID: 4300000, guid: 6b21519529fcb9e4bab79684bca4cbeb, type: 2}
+  - {fileID: 4300000, guid: 30181f3b976d07042b4e86589301a4b6, type: 2}
+  - {fileID: 4300000, guid: 4f149d619ff3d7e4da2ff8c4c4c82e55, type: 2}
+  - {fileID: 4300000, guid: d7f5e2dd79514f447806f2b9695a22dc, type: 2}
+  - {fileID: 4300000, guid: 2d4674ba8a09c494c86274855c29b9e9, type: 2}
+  - {fileID: 4300000, guid: 953cccb5e5527e842a7f019aafee03a6, type: 2}
+  - {fileID: 4300000, guid: 76755587312318a459b5d9a65c1f9dee, type: 2}
+  - {fileID: 4300000, guid: 0abda789876e0114cab0d312635dda7b, type: 2}
+  MaterialDosModelos: {fileID: 2100000, guid: 852748d72d947fe4dafaa2f6c0afe149, type: 2}
+  Fogo: {fileID: 2100000, guid: fc1b4a7737f79a843b17570ba28505d2, type: 2}
+  Pavio: {fileID: 8300000, guid: 3f845d5bc67ab714d937200cc6c8a1b8, type: 3}
+  Fonte: {fileID: 8300000, guid: 9dfd37b08cd64d845857d9db497fcf67, type: 3}
+  Estrelinha: {fileID: 8300000, guid: 139ecc47ee3ca2f4fbd5f583e8dc032f, type: 3}
+  Apito: {fileID: 8300000, guid: d669a36f015e72e46948c3d7e0ee628b, type: 3}
+  BombaB4: {fileID: 8300000, guid: 8ab49e3984d8c264f97740c699d3b9e4, type: 3}
+  Tubo: {fileID: 8300000, guid: f425543a6df66a545b2e5d5e5f567639, type: 3}
+  Vela: {fileID: 8300000, guid: 52faa502444e38646bbb77955b53db5b, type: 3}
+  Estalinho: {fileID: 8300000, guid: ea5e944812532414798e9eae831a96b7, type: 3}
+  Isqueiro: {fileID: 8300000, guid: 28cae6eb57c1c594a88424f96df4752f, type: 3}
+  Crepita: {fileID: 8300000, guid: 18b3e47168f11374ba2471303aa5919c, type: 3}
+  Chiado: {fileID: 8300000, guid: edf4d74432d91a94283814a9d726a2c6, type: 3}
+  Estouros:
+  - {fileID: 8300000, guid: 8b14e431990075e4bbb1c0568033ee7c, type: 3}
+  - {fileID: 8300000, guid: 755a0509a860f8b4c8c3dbfafb72856c, type: 3}
+  - {fileID: 8300000, guid: 62ccd740d9864c64cb007c7d7f4719fe, type: 3}
+  EstourosGrandes:
+  - {fileID: 8300000, guid: 0f5474d3bfe66e94ea78f558d9b7dff6, type: 3}
+  - {fileID: 8300000, guid: 5bdbf56141e733e4ba88897d41e79ebc, type: 3}
+  - {fileID: 8300000, guid: 89dba9e8a91bc5147b4c1957a46772e4, type: 3}
+  - {fileID: 8300000, guid: a8f9b25eef2ada544b1ac6c687935e24, type: 3}
+  Subidas:
+  - {fileID: 8300000, guid: 86b243a86a26850439b5732d2f8018ee, type: 3}
+  - {fileID: 8300000, guid: 649a193eba806fd4eba2871ac5832c72, type: 3}

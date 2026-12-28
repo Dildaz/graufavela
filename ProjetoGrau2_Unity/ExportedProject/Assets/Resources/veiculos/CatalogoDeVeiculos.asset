@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36771f233e375f5b5c6b341cca28cc32, type: 3}
+  m_Name: CatalogoDeVeiculos
+  m_EditorClassIdentifier:
+  m_Veiculos:
+  - Id: Titan
+    Nome: TITANIC
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 0
+    Secreto: 0
+  - Id: Titan2025
+    Nome: TITANIC 2025
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 0
+    Secreto: 0
+  - Id: PP110
+    Nome: PP110
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 350000
+    Secreto: 0
+  - Id: XRE
+    Nome: XR3
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 600000
+    Secreto: 0
+  - Id: TR250
+    Nome: TR250
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 750000
+    Secreto: 0
+  - Id: SA300
+    Nome: SA300
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 900000
+    Secreto: 0
+  - Id: XT66
+    Nome: TX660
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1250000
+    Secreto: 0
+  - Id: IBEX450
+    Nome: IX450
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1300000
+    Secreto: 1
+  - Id: MSV4
+    Nome: MS-V4
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 3000000
+    Secreto: 1
+  - Id: R1250
+    Nome: BM1250
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 2500000
+    Secreto: 0
+  - Id: sabre
+    Nome: GOFE
+    Tipo: CARRO
+    Posicao: {x: 362.1573, y: 3.8, z: 468.91837}
+    Rotacao: {x: 0, y: 1, z: -7.847894E-08, w: 0}
+    PrecoEmCentavos: 900000
+    Secreto: 0
+  - Id: monsterb
+    Nome: SILVEIRA
+    Tipo: CARRO
+    Posicao: {x: 362.1573, y: 4.9091387, z: 468.91837}
+    Rotacao: {x: 0, y: 1, z: -7.847894E-08, w: 0}
+    PrecoEmCentavos: 1800000
+    Secreto: 0
+  - Id: SW4PG
+    Nome: HW4
+    Tipo: CARRO
+    Posicao: {x: 362.1573, y: 3.633029, z: 468.91837}
+    Rotacao: {x: 0, y: 1, z: -7.847894E-08, w: 0}
+    PrecoEmCentavos: 2500000
+    Secreto: 0
+  - Id: stretch
+    Nome: CARREIRA
+    Tipo: CARRO
+    Posicao: {x: 362.1573, y: 3.6237643, z: 468.91837}
+    Rotacao: {x: 0, y: 1, z: -7.847894E-08, w: 0}
+    PrecoEmCentavos: 50000000
+    Secreto: 0
+  - Id: s1000rr
+    Nome: RS1000
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 3200000
+    Secreto: 1
+  - Id: Tiger
+    Nome: TG660
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1500000
+    Secreto: 0
+  - Id: T800
+    Nome: T800
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1800000
+    Secreto: 0
+  - Id: MT07
+    Nome: NT-07
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1400000
+    Secreto: 1
+  - Id: AfricaTwin
+    Nome: AT1100
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 2000000
+    Secreto: 1
+  - Id: ZJ6
+    Nome: ZJ6
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1200000
+    Secreto: 1
+  - Id: XJ6Roubada
+    Nome: ZJ6
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1200000
+    Secreto: 1
+  - Id: Roubada_XRE
+    Nome: XR3 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 600000
+    Secreto: 1
+  - Id: Roubada_R1250
+    Nome: BM1250 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 2500000
+    Secreto: 1
+  - Id: Roubada_s1000rr
+    Nome: RS1000 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 3200000
+    Secreto: 1
+  - Id: Roubada_Tiger
+    Nome: TG660 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1500000
+    Secreto: 1
+  - Id: Roubada_Titan
+    Nome: TITANIC ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 0
+    Secreto: 1
+  - Id: Roubada_Titan2025
+    Nome: TITANIC 2025 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 0
+    Secreto: 1
+  - Id: Roubada_MT07
+    Nome: NT-07 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1400000
+    Secreto: 1
+  - Id: Roubada_AfricaTwin
+    Nome: AT1100 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 2000000
+    Secreto: 1
+  - Id: Roubada_IBEX450
+    Nome: IX450 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1300000
+    Secreto: 1
+  - Id: Roubada_MSV4
+    Nome: MS-V4 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 3000000
+    Secreto: 1
+  - Id: Roubada_SA300
+    Nome: SA300 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 900000
+    Secreto: 1
+  - Id: Roubada_PP110
+    Nome: PP110 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 350000
+    Secreto: 1
+  - Id: Roubada_XT66
+    Nome: TX660 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1250000
+    Secreto: 1
+  - Id: Roubada_T800
+    Nome: T800 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 1800000
+    Secreto: 1
+  - Id: Roubada_TR250
+    Nome: TR250 ROUBADA
+    Tipo: MOTO
+    Posicao: {x: 354.2, y: 4.31, z: 473.3}
+    Rotacao: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+    PrecoEmCentavos: 750000
+    Secreto: 1
+  m_Padrao: Titan

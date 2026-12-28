@@ -3,15 +3,12 @@ workflows:
     name: Projeto Grau 2 - Favela (iOS App Store)
     max_build_duration: 120
     instance_type: mac_mini_m2
-    integrations:
-      app_store_connect: codemagic
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: grau.favela
       groups:
-        # In Codemagic Team/App Environment Variables, create group "unity" with:
-        # UNITY_SERIAL, UNITY_EMAIL, UNITY_PASSWORD
+        # Already uploaded via Codemagic API on graufavela (6b32a70d093b6bc76da73b2f):
+        # - app_store_credentials: APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_KEY_IDENTIFIER, APP_STORE_CONNECT_PRIVATE_KEY
+        - app_store_credentials
+        # In Codemagic, ensure group "unity" has: UNITY_SERIAL, UNITY_EMAIL, UNITY_PASSWORD
         - unity
       vars:
         UNITY_PROJECT_PATH: "ProjetoGrau2_Unity/ExportedProject"
@@ -59,16 +56,20 @@ workflows:
             pod install --repo-update
           fi
 
-      - name: Configure Xcode Code Signing
+      - name: Fetch iOS Distribution Certificate & Provisioning Profile
+        script: |
+          set -e
+          keychain initialize
+          app-store-connect fetch-signing-files "$IOS_BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+          keychain add-certificates
+
+      - name: Configure Xcode Code Signing & Build iOS IPA
         script: |
           set -e
           cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
           xcode-project use-profiles
-
-      - name: Build iOS IPA
-        script: |
-          set -e
-          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
           if [ -d "Unity-iPhone.xcworkspace" ]; then
             xcode-project build-ipa \
               --workspace "Unity-iPhone.xcworkspace" \
@@ -90,6 +91,8 @@ workflows:
           script: |
             "$UNITY_BIN" -batchmode -quit -nographics -returnlicense -logFile - || true
       app_store_connect:
-        auth: integration
+        api_key: $APP_STORE_CONNECT_PRIVATE_KEY
+        key_id: $APP_STORE_CONNECT_KEY_IDENTIFIER
+        issuer_id: $APP_STORE_CONNECT_ISSUER_ID
         submit_to_testflight: true
         submit_to_app_store: false

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81980b21ebd0fb844dda5efbd963590c, type: 3}
+  m_Name: ReceitaDaMissao
+  m_EditorClassIdentifier:
+  Corte: {fileID: 8300000, guid: f4bc8b4adaaf66a47a4c23ed8a5efecd, type: 3}
+  CorteForte: {fileID: 8300000, guid: f7d88ce0165475f4fa330d377b6adec8, type: 3}
+  Inicio: {fileID: 8300000, guid: c77466c62ccdf694587177b64fb3fcea, type: 3}
+  Conclusao: {fileID: 8300000, guid: 73c88cc4a9c6e384da6aabeb563453b1, type: 3}
+  Ambiente: {fileID: 8300000, guid: 4bdbe59f609dafe40907d0b769dfe304, type: 3}
+  Maquina: {fileID: 8300000, guid: 6dc2ebda2ea61ac488a3c1a90abb4a21, type: 3}
+  Solda: {fileID: 8300000, guid: 3b291ef6b3cb2a74781ce17ea3243878, type: 3}
+  Faisca: {fileID: 8300000, guid: 43fe944a5a020454db077008402f8fb5, type: 3}
+  Metal: {fileID: 8300000, guid: ed09c14861167c446bba8238d4ede44b, type: 3}
+  Ferramentas:
+  - {fileID: 8300000, guid: 5e23880f7cda426478a62b645c61e23f, type: 3}
+  - {fileID: 8300000, guid: 6a0412c872273884ab17c12393ebdac4, type: 3}
+  - {fileID: 8300000, guid: 90b386d6a36be914e8ef3bc9df07d1df, type: 3}
+  - {fileID: 8300000, guid: 35d7d7bedc9fa5343a7815beaf72d70a, type: 3}
+  Caixa: {fileID: 8300000, guid: 3ae70e2da5eac744fbf3c33e988b3e15, type: 3}
+  Ar: {fileID: 8300000, guid: e262c4512d7533d4ab596b9b1a96eb84, type: 3}
+  Partida: {fileID: 8300000, guid: a04ddae64eff4fa408cf91f6214e5991, type: 3}
+  MotorLigado: {fileID: 8300000, guid: 0d8bb856a3ccbea41895b015ab6092be, type: 3}
+  Rangido: {fileID: 8300000, guid: f7408dbdf6c04594f9796f551b668d8d, type: 3}
+  Dinheiro: {fileID: 8300000, guid: 325c87ee9ab60ec4ca4c6d2191976bae, type: 3}
+  Concluiu: {fileID: 8300000, guid: 832e4af7908f4c8409c181c9766e9583, type: 3}
+  Riso: {fileID: 8300000, guid: 446fa247f739c10428e0f8cad953c1a3, type: 3}
+  Uau: {fileID: 8300000, guid: 165e9d7cd6b09fb419bb354a381918a3, type: 3}
+  Canto: {fileID: 21300000, guid: 08abac77d4a71dd45a0a9623ba180107, type: 2}

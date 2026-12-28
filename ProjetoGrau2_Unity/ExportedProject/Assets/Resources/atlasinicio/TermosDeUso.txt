@@ -1,0 +1,47 @@
+Bem-vindo ao <b>{JOGO}</b>. Ao tocar em <b>LI E ACEITO</b>, você concorda com estes Termos de Uso. Se não concordar, não use o aplicativo.
+
+<b>1. O aplicativo</b>
+O {JOGO} é um jogo de simulação de motos e carros, disponibilizado por {DESENVOLVEDOR}. O jogo é uma obra de ficção: personagens, missões e situações, inclusive as que mostram roubo de veículos, caixas eletrônicos ou fuga da polícia, são inventadas, não têm relação com fatos reais e não são incentivo a nenhuma conduta fora do jogo. O aplicativo é oferecido "no estado em que se encontra" e pode receber atualizações, correções e mudanças de conteúdo a qualquer momento.
+
+<b>2. Idade</b>
+Se você tiver menos de 18 anos, use o aplicativo com a autorização e o acompanhamento dos seus pais ou responsáveis.
+
+<b>3. Seu progresso fica no seu aparelho</b>
+O dinheiro do jogo, os veículos, as modificações da oficina e as configurações ficam salvos apenas no seu aparelho. O jogo não tem conta de usuário: desinstalar o aplicativo ou apagar os dados dele apaga o progresso, e não há como recuperá-lo.
+
+<b>4. Dinheiro e itens virtuais</b>
+O dinheiro, os veículos e os aluguéis do jogo são virtuais. Eles não têm valor real, não podem ser trocados por dinheiro de verdade, transferidos ou reembolsados, e podem ser ajustados em atualizações do jogo. O aluguel de um veículo por anúncio vale até você escolher outro veículo.
+
+<b>5. Anúncios</b>
+O aplicativo é gratuito e exibe anúncios fornecidos pelo Google AdMob, inclusive anúncios que você escolhe assistir em troca de recompensas no jogo. A recompensa só é entregue quando o anúncio é assistido até o fim. O AdMob pode usar o identificador de publicidade do seu aparelho e informações técnicas (como modelo do aparelho, idioma e endereço IP) para exibir e medir anúncios, conforme a política de privacidade do Google. Quando a lei exigir, pediremos o seu consentimento antes. No iPhone, você escolhe se permite o rastreamento; no Android, você pode redefinir ou desativar o identificador de publicidade nas configurações do aparelho.
+
+As escolhas de privacidade dos anúncios são apresentadas na abertura quando necessário. Para rever suas escolhas depois, use <b>PRIVACIDADE DOS ANÚNCIOS</b> em <b>CONFIGURAÇÕES</b>, quando essa opção estiver disponível.
+
+<b>6. Redes sociais</b>
+O jogo pode oferecer recompensas virtuais para quem visitar e seguir perfis em redes sociais, como o Instagram. Isso é opcional. O aplicativo apenas abre o link do perfil: ele não acessa a sua conta, não publica nada em seu nome e não recebe seus dados da rede social. Essas promoções não são patrocinadas, endossadas ou administradas pelo Instagram ou pela Meta. O uso dessas redes segue os termos delas.
+
+<b>7. Imagens que você escolhe</b>
+Na oficina você pode aplicar imagens da sua galeria nos veículos. Essas imagens ficam apenas no seu aparelho e não são enviadas para nenhum servidor. Use somente imagens que você tenha o direito de usar.
+
+<b>8. Conduta</b>
+Não é permitido modificar, copiar, descompilar ou redistribuir o aplicativo, nem usar programas de trapaça ou meios de obter vantagens ou recompensas de forma indevida.
+
+<b>9. Propriedade intelectual</b>
+O aplicativo, sua marca, textos, imagens, sons e demais conteúdos pertencem a {DESENVOLVEDOR} ou aos seus licenciantes e são protegidos por lei. Estes termos dão a você apenas o direito pessoal, não exclusivo e intransferível de usar o jogo.
+
+<b>10. Responsabilidade</b>
+Na máxima extensão permitida pela lei, {DESENVOLVEDOR} não se responsabiliza por perda de progresso, falhas do aparelho ou da conexão, conteúdo de anunciantes ou de sites externos, nem por danos indiretos decorrentes do uso do aplicativo. O jogo é uma simulação: não reproduza no trânsito real as manobras do jogo.
+
+<b>11. Privacidade</b>
+Tratamos dados conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Fora o que é descrito nos itens 5, 6 e 7, o aplicativo não coleta dados pessoais.{PRIVACIDADE}
+
+<b>12. Mudanças nestes termos</b>
+Estes termos podem ser atualizados. Quando houver mudança importante, o aplicativo pedirá que você leia e aceite a nova versão.
+
+<b>13. Lei aplicável</b>
+Estes termos seguem as leis da República Federativa do Brasil.
+
+<b>14. Contato</b>
+{CONTATO}
+
+Última atualização: {DATA}.

@@ -1,0 +1,666 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c62cfde54036f119c1d3f8b8c7df4a3, type: 3}
+  m_Name: CatalogoDeIconesDoMapa
+  m_EditorClassIdentifier:
+  m_Icones:
+  - Categoria: 0
+    Nome: Oficina
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: ee4116faf8b85a044bca3502c7db5f1b, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 1, g: 0.54901963, b: 0.101960786, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 1
+    Nome: Dinamômetro
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 0c6c75dc2da7ac9429d37d547d752eee, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.7490196, g: 0.35686275, b: 0.015686275, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 20
+    NoMinimapa: 0
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 2
+    Nome: Garagem
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 9b322f416209fea49af404a19afe64ac, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.22352941, g: 0.28627452, b: 0.67058825, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 3
+    Nome: Delegacia
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 76130192cdf48d9448903ca6ac011cf5, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.050980393, g: 0.2784314, b: 0.6313726, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 4
+    Nome: Pátio da polícia
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: a8083ded3beaafe4ab543b3d73884faf, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.21568628, g: 0.2784314, b: 0.30980393, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 20
+    NoMinimapa: 0
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 5
+    Nome: Autoescola
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 4b4e0cce290e0f749959ba133f5b0df7, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0.6745098, b: 0.75686276, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 6
+    Nome: Cavalo
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 886d5c6124da8594a91e948c781ae53c, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.5529412, g: 0.43137255, b: 0.3882353, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 20
+    NoMinimapa: 0
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 20
+    Nome: Entregador de frutas
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 6efbba621f3c4ac46adf99738ed0902d, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.4862745, g: 0.7019608, b: 0.25882354, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 1
+  - Categoria: 21
+    Nome: Lenhador
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 40bf72748f44a424d8b27c1922714e1a, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.42745098, g: 0.29803923, b: 0.25490198, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 1
+  - Categoria: 22
+    Nome: Eletricista
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 4cf4b353d6e5bbb4eba3e96df2258620, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9843137, g: 0.7529412, b: 0.1764706, a: 1}
+    CorDoDesenho: {r: 0.12941177, g: 0.12941177, b: 0.12941177, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 1
+  - Categoria: 23
+    Nome: Encomendas
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 9a4b08a41b9b0e747b05fe2e1cbea9d7, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.7176471, g: 0.4745098, b: 0.24705882, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 1
+  - Categoria: 24
+    Nome: Restaurante (EntregaJá)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: cf715b791f944654fba7358d1b7b8123, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9019608, g: 0.1882353, b: 0.15686275, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 25
+    Nome: Transportadora (carreto)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 519857513c9180d4d868045e29d62389, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.18039216, g: 0.41960785, b: 0.8784314, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 40
+    Nome: Entrega (frutas, delivery, encomendas, carreto)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 9149120aa29b7934f995ecec191a566f, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0.78431374, b: 0.3254902, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 41
+    Nome: Coleta / retirada
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 22e9ec86d0496294f99b40ce6d372b54, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 1, g: 0.42745098, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 42
+    Nome: Voltar à base / devolver
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 1295bb63848289a4c816d2249e76ef8f, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.32941177, g: 0.43137255, b: 0.47843137, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 43
+    Nome: Poste do chamado
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 6d0e142d2a303f042b32782d1659d64c, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9843137, g: 0.7529412, b: 0.1764706, a: 1}
+    CorDoDesenho: {r: 0.12941177, g: 0.12941177, b: 0.12941177, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 44
+    Nome: Depósito de lenha
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: c990e9aec84e8654395e9efdbef867fd, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.42745098, g: 0.29803923, b: 0.25490198, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 45
+    Nome: Ponto da aula
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 1e71da53ff747cf4987e2b8dce6e5534, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0.6745098, b: 0.75686276, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 46
+    Nome: Destino marcado (GPS)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: c72c5b11a3cde9749bc5c775963cef57, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.6, g: 0.32156864, b: 1, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 60
+    Nome: Minha moto
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: f036e6fbcfe03c64ca9bf0a2b9757231, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.11764706, g: 0.53333336, b: 0.8980392, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 61
+    Nome: Meu carro
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: e3fbfaa75f69a8846bb7899d98c7c0b2, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.36862746, g: 0.20784314, b: 0.69411767, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 62
+    Nome: Veículo do trabalho
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: b8aa529b78891fe4a8da9a30f0d280d8, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0.5372549, b: 0.48235294, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 80
+    Nome: Viatura (perseguição)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: e2609e19dd89e1546ade721facdcdb76, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.8352941, g: 0, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 1
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 81
+    Nome: Helicóptero da polícia
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 9fb8c7629c7d08b47aff13caae18b3e6, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.8352941, g: 0, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 1
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 100
+    Nome: Personalizado 1
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 1fa81ab73c093b34392b8c74dc53b3b7, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9137255, g: 0.11764706, b: 0.3882353, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 101
+    Nome: Personalizado 2
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 1fa81ab73c093b34392b8c74dc53b3b7, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.5568628, g: 0.14117648, b: 0.6666667, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 102
+    Nome: Personalizado 3
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 1fa81ab73c093b34392b8c74dc53b3b7, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0.5372549, b: 0.48235294, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 82
+    Nome: Blitz policial
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: e2609e19dd89e1546ade721facdcdb76, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.050980393, g: 0.2784314, b: 0.6313726, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 1
+    CorDoPiscar: {r: 0.8352941, g: 0, b: 0, a: 1}
+    ApagarFechado: 0
+  - Categoria: 7
+    Nome: Banco Itu
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 38279bcf90fb29349b7bc260d29cf6a8, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9607843, g: 0.4862745, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 8
+    Nome: Mercado negro (MotocaLoko)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 7c5273d8892c01e4d88b561f7678812e, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0, g: 0, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 9
+    Nome: Desmanche
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: e03f88a0eda98f34db6584940a003419, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.12941177, g: 0.12941177, b: 0.12941177, a: 1}
+    CorDoDesenho: {r: 1, g: 0.7019608, b: 0, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 10
+    Nome: Sua casa
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: d93b30922a9819d41b9d5f5158bc9c47, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.18039216, g: 0.49019608, b: 0.19607843, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 11
+    Nome: Mansão à venda
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 3529312b301ae9141befa34f03fa43d8, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.827451, g: 0.18431373, b: 0.18431373, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 24
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 12
+    Nome: Guarda-roupa
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 8abf33c11bdd0ed45b697f4880595574, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.41568628, g: 0.105882354, b: 0.6039216, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 20
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 0
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 26
+    Nome: Lava-rápido
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 05b6d6ef166c87647a6b612afae30db8, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.007843138, g: 0.53333336, b: 0.81960785, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 13
+    Nome: Pátio do leilão
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 829017196a6e9d94e98905ae5755a61a, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9019608, g: 0.58431375, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 47
+    Nome: Comprador do Rolo
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: c0a625da32e2e2049ba53011f8043ada, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.05490196, g: 0.07450981, b: 0.08235294, a: 1}
+    CorDoDesenho: {r: 0.13333334, g: 0.7882353, b: 0.5058824, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 14
+    Nome: Posto de gasolina
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 6ce4ca9c60dfe9449b822e97705cfc52, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.9019608, g: 0.31764707, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 48
+    Nome: Corrida de jet ski (largada)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 89e009ac181673e47b66e74b8d9af076, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.007843138, g: 0.46666667, b: 0.7411765, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 26
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 83
+    Nome: Alvo da perseguição
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 7e19da160a8f622459cb8e9cb67d35d2, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.8352941, g: 0, b: 0, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 18
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 27
+    Nome: Golpista (QG)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: 27f5cab4c5d439f40972a7b387249dda, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.41568628, g: 0.24705882, b: 0.78431374, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  - Categoria: 15
+    Nome: FerraFogos 24h (loja)
+    Ligado: 1
+    Desenho: {fileID: 21300000, guid: b1279bc435ad9334697f29464ecedd22, type: 2}
+    Fundo: 1
+    CorDoFundo: {r: 0.76862746, g: 0.08627451, b: 0.10980392, a: 1}
+    CorDoDesenho: {r: 1, g: 1, b: 1, a: 1}
+    Tamanho: 22
+    NoMinimapa: 1
+    NoMapaGrande: 1
+    PresoNaBorda: 1
+    Girar: 0
+    Piscar: 0
+    CorDoPiscar: {r: 0.08235294, g: 0.39607844, b: 0.7529412, a: 1}
+    ApagarFechado: 0
+  m_Fundo: {fileID: 21300000, guid: ade89ac9e464dca479698c8174fd49ee, type: 2}
+  m_SetaDaBorda: {fileID: 21300000, guid: abb77c9ac0c7f6845b0a89f4d2d562ee, type: 2}
+  m_EscalaNoMapaGrande: 1.6
+  m_ProporcaoDoDesenho: 0.72
+  m_NoMinimapa: 1
+  m_NoMapaGrande: 1

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3327999cc26beb66255a58ab483754fb, type: 3}
+  m_Name: SkinsDaViatura
+  m_EditorClassIdentifier:
+  Skins:
+  - Id: original
+    Nome: PM TRÂNSITO
+    Textura: {fileID: 2800000, guid: 266102bddbfcd2a4498e6e3981a25e20, type: 3}
+  - Id: forca-tatica
+    Nome: FORÇA TÁTICA
+    Textura: {fileID: 2800000, guid: 4c91b8d857925904a858022bfd590953, type: 3}
+  - Id: rota
+    Nome: ROTA
+    Textura: {fileID: 2800000, guid: 67d5f45ae21a52843a1bd0ffb4d5fda1, type: 3}
+  - Id: pm-minas
+    Nome: PM MINAS
+    Textura: {fileID: 2800000, guid: c6df1b49a50105343b79966c0765c896, type: 3}

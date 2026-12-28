@@ -1,0 +1,431 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 210e4b1f7438dd9d8842edff018c8ef5, type: 3}
+  m_Name: BibliotecaDeSons
+  m_EditorClassIdentifier:
+  m_Entradas:
+  - Chave: porta.carro.abrir
+    Clipes:
+    - {fileID: 8300000, guid: 6ef7b61464bf70446b439a17e8716d3b, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.04
+  - Chave: porta.carro.fechar
+    Clipes:
+    - {fileID: 8300000, guid: d6beafe3efa7577459b0bc74cdc00094, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.04
+  - Chave: mala.abrir
+    Clipes:
+    - {fileID: 8300000, guid: c51061a0ec5c4f74491ba51ed2160137, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0.05
+  - Chave: mala.fechar
+    Clipes:
+    - {fileID: 8300000, guid: d6beafe3efa7577459b0bc74cdc00094, type: 3}
+    - {fileID: 8300000, guid: a9e4f4df4b66a494b9127905af64bb8c, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.05
+  - Chave: carro.ligar
+    Clipes:
+    - {fileID: 8300000, guid: e41061cbdf7434f43a8505f58da9e10c, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.02
+  - Chave: passo.asfalto
+    Clipes:
+    - {fileID: 8300000, guid: deaba54b4057a8c44a9e1b11cc633ec4, type: 3}
+    - {fileID: 8300000, guid: bf8326937201acc42a72174e67bd262e, type: 3}
+    - {fileID: 8300000, guid: 03c54ce1fec39df47a5826b12740e935, type: 3}
+    - {fileID: 8300000, guid: da0ddf134fc0a95458d9db09fc1bd4e4, type: 3}
+    Volume: 0.55
+    VariacaoDeTom: 0.06
+  - Chave: passo.asfalto.correr
+    Clipes:
+    - {fileID: 8300000, guid: b4877f96c5b55384286a76227ff0f7ce, type: 3}
+    - {fileID: 8300000, guid: 2dd90fe75be4f92488ed13bec46e4ae6, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.06
+  - Chave: passo.terra
+    Clipes:
+    - {fileID: 8300000, guid: feb7c89aba68a2b43b7eed5cfa01efa8, type: 3}
+    - {fileID: 8300000, guid: d72e782f319ffc849be6f2124efda21f, type: 3}
+    - {fileID: 8300000, guid: 9a9939cda74b4dc4fbe355e54d47cdaf, type: 3}
+    - {fileID: 8300000, guid: d4760dc495c7a2043903c3e55720727f, type: 3}
+    Volume: 0.55
+    VariacaoDeTom: 0.06
+  - Chave: passo.terra.correr
+    Clipes:
+    - {fileID: 8300000, guid: 669be92aa098e874e9bdef4e16b1dbfb, type: 3}
+    - {fileID: 8300000, guid: 7a771195a6c615f479504395179b3d8d, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.06
+  - Chave: passo.grama
+    Clipes:
+    - {fileID: 8300000, guid: a4db7374c04cb5d4db4698e0099ad2f5, type: 3}
+    - {fileID: 8300000, guid: ef42546edfab2724c97981af4f59e7cb, type: 3}
+    Volume: 0.4
+    VariacaoDeTom: 0.08
+  - Chave: passo.madeira
+    Clipes:
+    - {fileID: 8300000, guid: d56b105818f9cef47bf684959c33b8e2, type: 3}
+    - {fileID: 8300000, guid: c9f4bfee202871949aafb36df1e12132, type: 3}
+    - {fileID: 8300000, guid: c8203f54b5413814fbc7c52d6ce8d6a2, type: 3}
+    - {fileID: 8300000, guid: 862a56c1de6495a4bb00c5cfce46a48f, type: 3}
+    - {fileID: 8300000, guid: bc2dbafc34490e44da8ff2ecd6abb05d, type: 3}
+    - {fileID: 8300000, guid: 17460d753ac304944ac5a55a44a9e4e0, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.06
+  - Chave: passo.metal
+    Clipes:
+    - {fileID: 8300000, guid: f3034b36eda060c44a968512e768c940, type: 3}
+    - {fileID: 8300000, guid: 3f614d115f2fd2c4d91d22c1938ddf65, type: 3}
+    - {fileID: 8300000, guid: 841413ecd2fbd94438e32b25ed62ea56, type: 3}
+    - {fileID: 8300000, guid: 2975d13aefd42a94d9d217f88c23c601, type: 3}
+    - {fileID: 8300000, guid: aa891ba3ab978654181343eb096d7c87, type: 3}
+    - {fileID: 8300000, guid: 3a4b7fb01ec9e954abb9544940534ff0, type: 3}
+    Volume: 0.45
+    VariacaoDeTom: 0.06
+  - Chave: machado.golpe
+    Clipes:
+    - {fileID: 8300000, guid: e22e508e2f7d70841826f8ac08678bad, type: 3}
+    - {fileID: 8300000, guid: e0cc6488f3f7145479ae26ce5cba6bad, type: 3}
+    - {fileID: 8300000, guid: b647871f068a69c40a3dd33a9d0aaa4c, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.08
+  - Chave: arvore.rachar
+    Clipes:
+    - {fileID: 8300000, guid: 24171dd8f15a49541b899484d6b6bb74, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.05
+  - Chave: arvore.estalo
+    Clipes:
+    - {fileID: 8300000, guid: 48566011496b5d149bf0fa8808bcaeee, type: 3}
+    - {fileID: 8300000, guid: f19aced27c113c847b80139e7cf8a28f, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.05
+  - Chave: arvore.cair
+    Clipes:
+    - {fileID: 8300000, guid: 76bde019af11bb449975369e99aeb714, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.03
+  - Chave: machado.puxar
+    Clipes:
+    - {fileID: 8300000, guid: c9489419b451832478a4525209db7784, type: 3}
+    - {fileID: 8300000, guid: 4773ec481e37e5944ac7de3589b128ab, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0.08
+  - Chave: machado.guardar
+    Clipes:
+    - {fileID: 8300000, guid: 7e40ffab1bf00c74783d5ad8c8ac6818, type: 3}
+    - {fileID: 8300000, guid: c53035f612e05034e93f93f24bf18dae, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0.08
+  - Chave: madeira.pegar
+    Clipes:
+    - {fileID: 8300000, guid: fadb1110a21976d4ca12705badb75e1d, type: 3}
+    - {fileID: 8300000, guid: f34aaa15415ab6d4ca145e4f9c33b2a5, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.08
+  - Chave: madeira.soltar
+    Clipes:
+    - {fileID: 8300000, guid: 3ff0bc166b46404438fedaf7f21114ff, type: 3}
+    - {fileID: 8300000, guid: 07637d1a232a511458cecc845fae572d, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.07
+  - Chave: caixa.pegar
+    Clipes:
+    - {fileID: 8300000, guid: 42a1593aef26eb549af20077848e6900, type: 3}
+    - {fileID: 8300000, guid: 9820548fa5a77eb43845f213af7405f4, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0.08
+  - Chave: caixa.soltar
+    Clipes:
+    - {fileID: 8300000, guid: 752dcaf7f6cdc384a847a4df0facd09e, type: 3}
+    - {fileID: 8300000, guid: 6499783455098b2418a659864e363dbf, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.08
+  - Chave: caixote.pegar
+    Clipes:
+    - {fileID: 8300000, guid: 728f9b63d985f7342849413e1e9851e1, type: 3}
+    - {fileID: 8300000, guid: 42a1593aef26eb549af20077848e6900, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0.08
+  - Chave: caixote.soltar
+    Clipes:
+    - {fileID: 8300000, guid: 4b310e273c5397d4b8d683b5ff3df05c, type: 3}
+    - {fileID: 8300000, guid: 86c7718fae3c44549b7da9ae5ddb5bf8, type: 3}
+    - {fileID: 8300000, guid: a927dd33349acfc4a92fe048667690c5, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.07
+  - Chave: escada.pegar
+    Clipes:
+    - {fileID: 8300000, guid: e5eb97c9821c56c40aef63632e0228c0, type: 3}
+    - {fileID: 8300000, guid: 41fb0719ab950c84b85158da8d26bb7c, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.06
+  - Chave: escada.colocar
+    Clipes:
+    - {fileID: 8300000, guid: 8450455b6c3fee049be2a82fdb1a2f66, type: 3}
+    - {fileID: 8300000, guid: e9b359aeb402aac4f9a446658ca0a738, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.05
+  - Chave: escada.degrau
+    Clipes:
+    - {fileID: 8300000, guid: 07283b5ecee9d754f929550e7ed30413, type: 3}
+    - {fileID: 8300000, guid: 3db7fe7c01e3d4546a7a888a454222dc, type: 3}
+    - {fileID: 8300000, guid: 60554b1886a25054885ea227ef3c213c, type: 3}
+    - {fileID: 8300000, guid: 25a0f714ccc471f4e861eaee7239e5d1, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.08
+  - Chave: fio.encaixar
+    Clipes:
+    - {fileID: 8300000, guid: 929851671b66f604784760586d12f1df, type: 3}
+    - {fileID: 8300000, guid: d8b4ff13dc459b2448c6ff4fdffdaf13, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.05
+  - Chave: interruptor
+    Clipes:
+    - {fileID: 8300000, guid: 52d7538291b780649b5cdf3c45a29651, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.03
+  - Chave: eletrico.faisca
+    Clipes:
+    - {fileID: 8300000, guid: d8b4ff13dc459b2448c6ff4fdffdaf13, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.05
+  - Chave: engate.engatar
+    Clipes:
+    - {fileID: 8300000, guid: 5654ce2028110d44aa65f5339bf0b564, type: 3}
+    - {fileID: 8300000, guid: d05cb51fba645384db6e47388c81ac06, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.04
+  - Chave: engate.soltar
+    Clipes:
+    - {fileID: 8300000, guid: b36efb6dc62481f48a1ffcb4b24ea790, type: 3}
+    - {fileID: 8300000, guid: 8428b179fa97bc14ca83f778da560013, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0.04
+  - Chave: porta.carretinha.abrir
+    Clipes:
+    - {fileID: 8300000, guid: c51061a0ec5c4f74491ba51ed2160137, type: 3}
+    Volume: 0.85
+    VariacaoDeTom: 0.05
+  - Chave: porta.carretinha.fechar
+    Clipes:
+    - {fileID: 8300000, guid: edf30235b05d7b449930da007a81b3fc, type: 3}
+    - {fileID: 8300000, guid: 00e0014d56c5f8242b7833e44bd1c987, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.05
+  - Chave: ui.clique
+    Clipes:
+    - {fileID: 8300000, guid: 96e5253a3cbf3e74f847facc78e67044, type: 3}
+    - {fileID: 8300000, guid: 249f07b52d59e6446baee323c7d1adb4, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0.03
+  - Chave: ui.voltar
+    Clipes:
+    - {fileID: 8300000, guid: 30199411c9f3eb745bc779232913e3db, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.02
+  - Chave: ui.toque
+    Clipes:
+    - {fileID: 8300000, guid: f92a01cc75cd94b41be6a98360f86913, type: 3}
+    - {fileID: 8300000, guid: 098edb0d6d540d346bf69e662990dc99, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.04
+  - Chave: ui.notificacao
+    Clipes:
+    - {fileID: 8300000, guid: a31380a40c1a6b74ea803eb4c7a2b8e3, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0
+  - Chave: ui.dinheiro
+    Clipes:
+    - {fileID: 8300000, guid: 3b5c5bc422175174fb36a065ead8a426, type: 3}
+    Volume: 0.8
+    VariacaoDeTom: 0
+  - Chave: ui.mapa.marcar
+    Clipes:
+    - {fileID: 8300000, guid: 74110fa4bfb5eb94da98e034ab57e14d, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0.02
+  - Chave: ui.erro
+    Clipes:
+    - {fileID: 8300000, guid: 32b7acfae0ba36044932b3ca153cfa25, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.02
+  - Chave: amb.cidade
+    Clipes:
+    - {fileID: 8300000, guid: e3114ef03f45f50438043e63a5df4755, type: 3}
+    Volume: 0.35
+    VariacaoDeTom: 0
+  - Chave: amb.floresta
+    Clipes:
+    - {fileID: 8300000, guid: 4bdbe59f609dafe40907d0b769dfe304, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0
+  - Chave: amb.vento
+    Clipes:
+    - {fileID: 8300000, guid: 8da89af65266ef642b409bf9bf444bb7, type: 3}
+    Volume: 0.45
+    VariacaoDeTom: 0
+  - Chave: amb.tunel
+    Clipes:
+    - {fileID: 8300000, guid: 6a7c14adb2ddc5845b0a929f49db964e, type: 3}
+    Volume: 0.55
+    VariacaoDeTom: 0
+  - Chave: amb.carro.passando
+    Clipes:
+    - {fileID: 8300000, guid: 4b0da78c48a5faf409bfbf85127d86ec, type: 3}
+    - {fileID: 8300000, guid: dd2ba8aedd6633644961d7c936ded051, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0.08
+  - Chave: amb.buzina
+    Clipes:
+    - {fileID: 8300000, guid: f819041e22f9a594cb290e9992f55038, type: 3}
+    - {fileID: 8300000, guid: 5519ae7f68c46ec4f9e858d3b38eaf95, type: 3}
+    Volume: 0.5
+    VariacaoDeTom: 0.1
+  - Chave: amb.pombo
+    Clipes:
+    - {fileID: 8300000, guid: 4f50b4933a2f47347b7244151cf833f5, type: 3}
+    - {fileID: 8300000, guid: 1f31f6ea6878f4f4bb8c34c522a9e58c, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.1
+  - Chave: amb.passaro
+    Clipes:
+    - {fileID: 8300000, guid: c498132bc6767e24ba79a211f1dfcfa6, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0.12
+  - Chave: amb.grilo
+    Clipes:
+    - {fileID: 8300000, guid: b8f5c09e8ca4aab4d85c55a7cf06e40b, type: 3}
+    - {fileID: 8300000, guid: 13beb7a2b2f68f84684e7ddd7e489a5d, type: 3}
+    - {fileID: 8300000, guid: ab8c043035e17ce4b95fcc8664ab5314, type: 3}
+    - {fileID: 8300000, guid: 4ff9dc81b3c9f634fad69c5557b2931f, type: 3}
+    - {fileID: 8300000, guid: 020c1428ba9809e45988eb8d9bb91d7e, type: 3}
+    - {fileID: 8300000, guid: 40e6107c0ef4ef4429ac1f1475d1d414, type: 3}
+    Volume: 0.35
+    VariacaoDeTom: 0.1
+  - Chave: trafego.motor.lento
+    Clipes:
+    - {fileID: 8300000, guid: fdfbd3f71ee9bed4fa3097502ab89612, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0
+  - Chave: trafego.motor.medio
+    Clipes:
+    - {fileID: 8300000, guid: ac63b835d895b4843bca63dca3305134, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0
+  - Chave: trafego.motor.alto
+    Clipes:
+    - {fileID: 8300000, guid: 21e8ab9bdfedede46b0f56cf57b1b01d, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0
+  - Chave: trafego.motor.marcha.lenta
+    Clipes:
+    - {fileID: 8300000, guid: d12f4596abd906b4783a96cec8879f70, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0
+  - Chave: trafego.caminhao
+    Clipes:
+    - {fileID: 8300000, guid: 7616db66d43c31644b1a43b1ff990ee8, type: 3}
+    Volume: 1
+    VariacaoDeTom: 0
+  - Chave: carro.buzina
+    Clipes:
+    - {fileID: 8300000, guid: ec770cf7d8030b540ac4b42adc039545, type: 3}
+    - {fileID: 8300000, guid: 7268d6a099e8f74439c987b70aa48b1c, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0
+  - Chave: queda
+    Clipes:
+    - {fileID: 8300000, guid: f22e4d3831fa70448ad7168a621f3d13, type: 3}
+    - {fileID: 8300000, guid: 8cbb06bc1f4ecdc4fb7ea4c801fe7fed, type: 3}
+    - {fileID: 8300000, guid: 61c08c2de2dec8e4c9a57ff160252c58, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.06
+  - Chave: soco.acerto
+    Clipes:
+    - {fileID: 8300000, guid: ec2b49640d85ed743a67e389bfb72f19, type: 3}
+    - {fileID: 8300000, guid: b5911917a1cd1b249ab13c97e6589bea, type: 3}
+    - {fileID: 8300000, guid: 851505888f1aaf743b9279f0e9c5973d, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.08
+  - Chave: amb.aviao
+    Clipes:
+    - {fileID: 8300000, guid: add668ac03c12a24c938613841edf286, type: 3}
+    - {fileID: 8300000, guid: 8158a4abcb289824faa123e4f260365f, type: 3}
+    Volume: 0.16
+    VariacaoDeTom: 0.05
+  - Chave: amb.helicoptero
+    Clipes:
+    - {fileID: 8300000, guid: 94a41a59485b9da459c2f8312cc2e78c, type: 3}
+    Volume: 0.28
+    VariacaoDeTom: 0.04
+  - Chave: passo.molhado
+    Clipes:
+    - {fileID: 8300000, guid: ba18117675f7ae94d9755721be0c92b7, type: 3}
+    - {fileID: 8300000, guid: b3229f45c89de294f83a23574c606574, type: 3}
+    - {fileID: 8300000, guid: 4e1f0c1df276d2c49b6806f0243a517a, type: 3}
+    - {fileID: 8300000, guid: abac512119e41c941b566825ae389beb, type: 3}
+    - {fileID: 8300000, guid: dc7c8594eba53e64e9abf7aa968611d0, type: 3}
+    Volume: 0.3
+    VariacaoDeTom: 0.07
+  - Chave: passo.molhado.correr
+    Clipes:
+    - {fileID: 8300000, guid: ba18117675f7ae94d9755721be0c92b7, type: 3}
+    - {fileID: 8300000, guid: b3229f45c89de294f83a23574c606574, type: 3}
+    - {fileID: 8300000, guid: 4e1f0c1df276d2c49b6806f0243a517a, type: 3}
+    - {fileID: 8300000, guid: abac512119e41c941b566825ae389beb, type: 3}
+    - {fileID: 8300000, guid: dc7c8594eba53e64e9abf7aa968611d0, type: 3}
+    Volume: 0.4
+    VariacaoDeTom: 0.07
+  - Chave: queda.molhada
+    Clipes:
+    - {fileID: 8300000, guid: 5e3ef3a462ecc104191e6b464449bb54, type: 3}
+    Volume: 0.9
+    VariacaoDeTom: 0.06
+  - Chave: passo.poca
+    Clipes:
+    - {fileID: 8300000, guid: 7fff5f1fcb69954468b059e8eba73ef0, type: 3}
+    - {fileID: 8300000, guid: 60f98c8e10f76764ba235496c3656756, type: 3}
+    - {fileID: 8300000, guid: a257ff0eafb21fe4885a413a0e969df4, type: 3}
+    - {fileID: 8300000, guid: 41d23f102ced8914391f487b621327a1, type: 3}
+    - {fileID: 8300000, guid: 30dffe02f98746a4fa08b81f417b81ee, type: 3}
+    Volume: 0.5
+    VariacaoDeTom: 0.08
+  - Chave: passo.poca.correr
+    Clipes:
+    - {fileID: 8300000, guid: 7fff5f1fcb69954468b059e8eba73ef0, type: 3}
+    - {fileID: 8300000, guid: 60f98c8e10f76764ba235496c3656756, type: 3}
+    - {fileID: 8300000, guid: a257ff0eafb21fe4885a413a0e969df4, type: 3}
+    - {fileID: 8300000, guid: 41d23f102ced8914391f487b621327a1, type: 3}
+    - {fileID: 8300000, guid: 30dffe02f98746a4fa08b81f417b81ee, type: 3}
+    Volume: 0.7
+    VariacaoDeTom: 0.08
+  - Chave: queda.poca
+    Clipes:
+    - {fileID: 8300000, guid: 51da862e6e670d646a5a16f4d7c4b745, type: 3}
+    - {fileID: 8300000, guid: d3973d08109bf734a870bba94bc903e4, type: 3}
+    Volume: 0.85
+    VariacaoDeTom: 0.06
+  - Chave: moto.queda
+    Clipes:
+    - {fileID: 8300000, guid: 1a7161901288af543b9212a57056950c, type: 3}
+    - {fileID: 8300000, guid: 667adbb748944784fb23986dbfad6347, type: 3}
+    - {fileID: 8300000, guid: 073a16525a5b04e478c750adc5aa39f5, type: 3}
+    Volume: 0.85
+    VariacaoDeTom: 0.07
+  - Chave: moto.arrasta
+    Clipes:
+    - {fileID: 8300000, guid: ffd90a332a01f41408ccd2940845c582, type: 3}
+    Volume: 0.6
+    VariacaoDeTom: 0.05

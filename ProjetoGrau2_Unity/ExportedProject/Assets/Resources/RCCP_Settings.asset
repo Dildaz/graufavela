@@ -1,0 +1,572 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c19dee5137c3132275df859672b9e2d, type: 3}
+  m_Name: RCCP_Settings
+  m_EditorClassIdentifier:
+  multithreading: 0
+  deformationBudgetEnabled: 1
+  deformationBudgetMs: 10
+  deformationBuildBudget: 4
+  deformationMemoryCapMB: 96
+  behaviorSelectedIndex: 2
+  overrideFPS: 0
+  overrideFixedTimeStep: 0
+  fixedTimeStep: 0.02
+  maxAngularVelocity: 6
+  applyMaxAngularVelocity: 0
+  maxFPS: 300
+  defaultSteeringCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: -0.013448844
+      outSlope: -0.013448844
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.28316683
+    - serializedVersion: 3
+      time: 24.610384
+      value: 0.69429415
+      inSlope: -0.009862026
+      outSlope: -0.009862026
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.37494415
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 73.73267
+      value: 0.37022007
+      inSlope: -0.0043291184
+      outSlope: -0.0043291184
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 260
+      value: 0.1
+      inSlope: 3.352419E-05
+      outSlope: 3.352419E-05
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.09392903
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  verboseLog: 0
+  overrideBehavior: 1
+  behaviorTypes:
+  - behaviorName: Balanced
+    ABS: 1
+    ESP: 1
+    TCS: 1
+    steeringHelper: 1
+    tractionHelper: 1
+    angularDragHelper: 1
+    driftMode: 0
+    driftAngleLimiter: 0
+    driftAngleLimit: 30
+    driftAngleCorrectionFactor: 3
+    driftYawTorqueMultiplier: 0.7
+    driftForwardForceMultiplier: 2000
+    driftSidewaysForceMultiplier: 1500
+    driftMinSpeed: 20
+    driftFullForceSpeed: 80
+    driftThrottleYawFactor: 0.3
+    driftRearSidewaysStiffnessMin: 0.45
+    driftRearForwardStiffnessMin: 0.8
+    driftFrontSidewaysStiffnessMin: 0.9
+    driftFrictionResponseSpeed: 8
+    driftFrictionRecoverySpeed: 4
+    driftMaxAngularVelocity: 120
+    driftCounterSteerRecoveryBoost: 2
+    driftMomentumMaintenanceForce: 800
+    driftForceSmoothing: 8
+    steeringCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -0.014675421
+        outSlope: -0.014675421
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.03251122
+      - serializedVersion: 3
+        time: 61.902683
+        value: 0.372998
+        inSlope: -0.004611339
+        outSlope: -0.004611339
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.09890028
+      - serializedVersion: 3
+        time: 200
+        value: 0.15
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 0
+    steeringSensitivity: 0.5
+    counterSteering: 1
+    limitSteering: 1
+    differentialType: 0
+    counterSteeringMinimum: 0.5
+    counterSteeringMaximum: 1
+    steeringSpeedMinimum: 0.5
+    steeringSpeedMaximum: 1
+    steeringHelperStrengthMinimum: 0.025
+    steeringHelperStrengthMaximum: 0.15
+    tractionHelperStrengthMinimum: 0.025
+    tractionHelperStrengthMaximum: 0.15
+    angularDrag: 0.35
+    angularDragHelperMinimum: 0.025
+    angularDragHelperMaximum: 0.15
+    applyInertiaScale: 1
+    inertiaScale: {x: 1, y: 1, z: 1}
+    suspensionSpringMultiplier: 1
+    suspensionDamperMultiplier: 1
+    wheelSubstepProfile: 0
+    antiRollMinimum: 500
+    gearShiftingThreshold: 0.7
+    gearShiftingDelayMinimum: 0.1
+    gearShiftingDelayMaximum: 0.8
+    forwardExtremumSlip_F: 0.375
+    forwardExtremumValue_F: 1
+    forwardAsymptoteSlip_F: 0.8
+    forwardAsymptoteValue_F: 0.8
+    forwardExtremumSlip_R: 0.325
+    forwardExtremumValue_R: 1
+    forwardAsymptoteSlip_R: 0.8
+    forwardAsymptoteValue_R: 0.75
+    sidewaysExtremumSlip_F: 0.375
+    sidewaysExtremumValue_F: 1
+    sidewaysAsymptoteSlip_F: 0.5
+    sidewaysAsymptoteValue_F: 0.8
+    sidewaysExtremumSlip_R: 0.325
+    sidewaysExtremumValue_R: 1.05
+    sidewaysAsymptoteSlip_R: 0.5
+    sidewaysAsymptoteValue_R: 0.85
+  - behaviorName: Drift
+    ABS: 0
+    ESP: 0
+    TCS: 0
+    steeringHelper: 1
+    tractionHelper: 1
+    angularDragHelper: 1
+    driftMode: 1
+    driftAngleLimiter: 1
+    driftAngleLimit: 35
+    driftAngleCorrectionFactor: 3.5
+    driftYawTorqueMultiplier: 0.5
+    driftForwardForceMultiplier: 1000
+    driftSidewaysForceMultiplier: 2250
+    driftMinSpeed: 15
+    driftFullForceSpeed: 80
+    driftThrottleYawFactor: 0.8
+    driftRearSidewaysStiffnessMin: 0.5
+    driftRearForwardStiffnessMin: 0.95
+    driftFrontSidewaysStiffnessMin: 0.55
+    driftFrictionResponseSpeed: 12
+    driftFrictionRecoverySpeed: 12
+    driftMaxAngularVelocity: 65
+    driftCounterSteerRecoveryBoost: 3
+    driftMomentumMaintenanceForce: 3000
+    driftForceSmoothing: 17
+    steeringCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -0.007541003
+        outSlope: -0.007541003
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.037625417
+      - serializedVersion: 3
+        time: 160
+        value: 0.35
+        inSlope: -0.0016231054
+        outSlope: -0.0016231054
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.07943144
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 0
+    steeringSensitivity: 1.5
+    counterSteering: 1
+    limitSteering: 0
+    differentialType: 2
+    counterSteeringMinimum: 0.5
+    counterSteeringMaximum: 1
+    steeringSpeedMinimum: 2
+    steeringSpeedMaximum: 2
+    steeringHelperStrengthMinimum: 0.025
+    steeringHelperStrengthMaximum: 0.025
+    tractionHelperStrengthMinimum: 0.05
+    tractionHelperStrengthMaximum: 0.05
+    angularDrag: 0.35
+    angularDragHelperMinimum: 0.35
+    angularDragHelperMaximum: 0.35
+    applyInertiaScale: 1
+    inertiaScale: {x: 0.85, y: 1.05, z: 1.15}
+    suspensionSpringMultiplier: 1
+    suspensionDamperMultiplier: 1
+    wheelSubstepProfile: 0
+    antiRollMinimum: 600
+    gearShiftingThreshold: 0.8
+    gearShiftingDelayMinimum: 0.15
+    gearShiftingDelayMaximum: 0.2
+    forwardExtremumSlip_F: 0.4
+    forwardExtremumValue_F: 1
+    forwardAsymptoteSlip_F: 1
+    forwardAsymptoteValue_F: 1
+    forwardExtremumSlip_R: 0.4
+    forwardExtremumValue_R: 1
+    forwardAsymptoteSlip_R: 1
+    forwardAsymptoteValue_R: 1
+    sidewaysExtremumSlip_F: 0.375
+    sidewaysExtremumValue_F: 1
+    sidewaysAsymptoteSlip_F: 1
+    sidewaysAsymptoteValue_F: 1
+    sidewaysExtremumSlip_R: 0.375
+    sidewaysExtremumValue_R: 1
+    sidewaysAsymptoteSlip_R: 1
+    sidewaysAsymptoteValue_R: 1
+  - behaviorName: Race
+    ABS: 1
+    ESP: 1
+    TCS: 1
+    steeringHelper: 1
+    tractionHelper: 1
+    angularDragHelper: 1
+    driftMode: 0
+    driftAngleLimiter: 0
+    driftAngleLimit: 30
+    driftAngleCorrectionFactor: 3
+    driftYawTorqueMultiplier: 0.7
+    driftForwardForceMultiplier: 2000
+    driftSidewaysForceMultiplier: 1500
+    driftMinSpeed: 20
+    driftFullForceSpeed: 80
+    driftThrottleYawFactor: 0.3
+    driftRearSidewaysStiffnessMin: 0.45
+    driftRearForwardStiffnessMin: 0.8
+    driftFrontSidewaysStiffnessMin: 0.9
+    driftFrictionResponseSpeed: 8
+    driftFrictionRecoverySpeed: 4
+    driftMaxAngularVelocity: 120
+    driftCounterSteerRecoveryBoost: 2
+    driftMomentumMaintenanceForce: 800
+    driftForceSmoothing: 8
+    steeringCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -0.009103924
+        outSlope: -0.009103924
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.033444818
+      - serializedVersion: 3
+        time: 88.40638
+        value: 0.42144436
+        inSlope: -0.0042812373
+        outSlope: -0.0042812373
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 260
+        value: 0.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 0
+    steeringSensitivity: 1
+    counterSteering: 1
+    limitSteering: 1
+    differentialType: 1
+    counterSteeringMinimum: 0.5
+    counterSteeringMaximum: 1
+    steeringSpeedMinimum: 1.5
+    steeringSpeedMaximum: 1.5
+    steeringHelperStrengthMinimum: 0.2
+    steeringHelperStrengthMaximum: 1
+    tractionHelperStrengthMinimum: 0.2
+    tractionHelperStrengthMaximum: 1
+    angularDrag: 0.2
+    angularDragHelperMinimum: 0.15
+    angularDragHelperMaximum: 0.5
+    applyInertiaScale: 1
+    inertiaScale: {x: 0.85, y: 1.15, z: 0.85}
+    suspensionSpringMultiplier: 1.4
+    suspensionDamperMultiplier: 1.3
+    wheelSubstepProfile: 3
+    antiRollMinimum: 2000
+    gearShiftingThreshold: 0.85
+    gearShiftingDelayMinimum: 0.15
+    gearShiftingDelayMaximum: 0.4
+    forwardExtremumSlip_F: 0.275
+    forwardExtremumValue_F: 1
+    forwardAsymptoteSlip_F: 0.8
+    forwardAsymptoteValue_F: 0.7
+    forwardExtremumSlip_R: 0.275
+    forwardExtremumValue_R: 1
+    forwardAsymptoteSlip_R: 0.8
+    forwardAsymptoteValue_R: 0.6
+    sidewaysExtremumSlip_F: 0.275
+    sidewaysExtremumValue_F: 1.2
+    sidewaysAsymptoteSlip_F: 0.5
+    sidewaysAsymptoteValue_F: 0.9
+    sidewaysExtremumSlip_R: 0.25
+    sidewaysExtremumValue_R: 1.5
+    sidewaysAsymptoteSlip_R: 0.5
+    sidewaysAsymptoteValue_R: 1.1
+  - behaviorName: Arcade
+    ABS: 1
+    ESP: 1
+    TCS: 1
+    steeringHelper: 1
+    tractionHelper: 1
+    angularDragHelper: 1
+    driftMode: 0
+    driftAngleLimiter: 0
+    driftAngleLimit: 30
+    driftAngleCorrectionFactor: 3
+    driftYawTorqueMultiplier: 0.7
+    driftForwardForceMultiplier: 2000
+    driftSidewaysForceMultiplier: 1500
+    driftMinSpeed: 20
+    driftFullForceSpeed: 80
+    driftThrottleYawFactor: 0.3
+    driftRearSidewaysStiffnessMin: 0.45
+    driftRearForwardStiffnessMin: 0.8
+    driftFrontSidewaysStiffnessMin: 0.9
+    driftFrictionResponseSpeed: 8
+    driftFrictionRecoverySpeed: 4
+    driftMaxAngularVelocity: 120
+    driftCounterSteerRecoveryBoost: 2
+    driftMomentumMaintenanceForce: 800
+    driftForceSmoothing: 8
+    steeringCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -0.009103924
+        outSlope: -0.009103924
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.033444818
+      - serializedVersion: 3
+        time: 88.40638
+        value: 0.42144436
+        inSlope: -0.0042812373
+        outSlope: -0.0042812373
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 260
+        value: 0.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 0
+    steeringSensitivity: 1
+    counterSteering: 1
+    limitSteering: 1
+    differentialType: 3
+    counterSteeringMinimum: 0.5
+    counterSteeringMaximum: 1
+    steeringSpeedMinimum: 2
+    steeringSpeedMaximum: 2
+    steeringHelperStrengthMinimum: 0.5
+    steeringHelperStrengthMaximum: 1
+    tractionHelperStrengthMinimum: 0.5
+    tractionHelperStrengthMaximum: 1
+    angularDrag: 0.25
+    angularDragHelperMinimum: 0.2
+    angularDragHelperMaximum: 1
+    applyInertiaScale: 1
+    inertiaScale: {x: 0.75, y: 0.75, z: 0.75}
+    suspensionSpringMultiplier: 1.05
+    suspensionDamperMultiplier: 1.1
+    wheelSubstepProfile: 3
+    antiRollMinimum: 5000
+    gearShiftingThreshold: 0.85
+    gearShiftingDelayMinimum: 0
+    gearShiftingDelayMaximum: 0
+    forwardExtremumSlip_F: 0.25
+    forwardExtremumValue_F: 2.5
+    forwardAsymptoteSlip_F: 1
+    forwardAsymptoteValue_F: 2.5
+    forwardExtremumSlip_R: 0.225
+    forwardExtremumValue_R: 2
+    forwardAsymptoteSlip_R: 1
+    forwardAsymptoteValue_R: 2
+    sidewaysExtremumSlip_F: 0.25
+    sidewaysExtremumValue_F: 2
+    sidewaysAsymptoteSlip_F: 1
+    sidewaysAsymptoteValue_F: 2
+    sidewaysExtremumSlip_R: 0.225
+    sidewaysExtremumValue_R: 2.5
+    sidewaysAsymptoteSlip_R: 1
+    sidewaysAsymptoteValue_R: 2.5
+  useFixedWheelColliders: 1
+  autoReset: 1
+  useTelemetry: 0
+  useInputDebugger: 0
+  useMPH: 0
+  autoSaveLoadInputRebind: 1
+  mobileController: 0
+  mobileControllerEnabled: 0
+  gyroSensitivity: 2.5
+  setLayers: 1
+  RCCPLayer: RCCP_Vehicle
+  RCCPWheelColliderLayer: RCCP_WheelCollider
+  RCCPDetachablePartLayer: RCCP_DetachablePart
+  RCCPPropLayer: RCCP_Prop
+  RCCPObstacleLayer: RCCP_Obstacle
+  useHeadLightsAsVertexLights: 0
+  useBrakeLightsAsVertexLights: 1
+  useReverseLightsAsVertexLights: 1
+  useIndicatorLightsAsVertexLights: 1
+  useOtherLightsAsVertexLights: 1
+  lightsSetupData:
+    defaultIntensityForHeadlights: 2.5
+    defaultIntensityForBrakeLights: 1
+    defaultIntensityForReverseLights: 1
+    defaultIntensityForIndicatorLights: 1
+    headlightColor: {r: 1, g: 1, b: 0.9, a: 1}
+    brakelightColor: {r: 1, g: 0.1, b: 0.05, a: 1}
+    taillightColor: {r: 1, g: 0.05, b: 0.05, a: 1}
+    reverselightColor: {r: 0.9, g: 1, b: 1, a: 1}
+    indicatorColor: {r: 1, g: 0.5, b: 0, a: 1}
+    useLensFlares: 1
+    lensFlareSRP: {fileID: 11400000, guid: 3a26729654932684eaf2b873d9590920, type: 2}
+    flare: {fileID: 12100000, guid: 91bee1e171c9af54ba0ee4265608f64c, type: 2}
+  lightBox: {fileID: 1709254077376921, guid: a1857ea02a21c3a4cade577c438bc06d, type: 2}
+  RCCPMainCamera: {fileID: 114703437598541787, guid: c787004609f4e8945bc22344f1e490f0, type: 2}
+  RCCPHoodCamera: {fileID: 1709254077376921, guid: 08d9714f659ffd64b9b0b9b4d1fcae10, type: 2}
+  RCCPWheelCamera: {fileID: 1709254077376921, guid: 29ce5aebe3677db49a39ee6d7acf3c2f, type: 2}
+  RCCPCinematicCamera: {fileID: 1709254077376921, guid: 278d657a2793e5749b45d6ce126481fc, type: 2}
+  RCCPFixedCamera: {fileID: 1709254077376921, guid: 52fa747a59188ef48b21cbfb280a5237, type: 2}
+  RCCPCanvas: {fileID: 1709254077376921, guid: 12acb1d2d87f90e41ba0fe9e4d33e3a0, type: 2}
+  RCCPTelemetry: {fileID: 1709254077376921, guid: 21084a7e6cef70c49a0fda83bbbdfcae, type: 2}
+  audioMixer: {fileID: 24300000, guid: 68a6f59795b016b4aa695c6778227f9e, type: 2}
+  engineLowClipOn: {fileID: 8300000, guid: d6dc0b5a411d9b34ba6b1ef7c13a5447, type: 3}
+  engineLowClipOff: {fileID: 8300000, guid: ebc995ab8dc57b049a7d23b009b25a12, type: 3}
+  engineMedClipOn: {fileID: 8300000, guid: 5ed0e14501d6b2545b178287046a3305, type: 3}
+  engineMedClipOff: {fileID: 8300000, guid: 57fcc7f71a4f4184792822c790073f5f, type: 3}
+  engineHighClipOn: {fileID: 8300000, guid: f97d8426fb0c490488cc23bfffb52c7e, type: 3}
+  engineHighClipOff: {fileID: 8300000, guid: ef79a455bd86a014fb2dd27557646e7e, type: 3}
+  engineIdleClipOn: {fileID: 8300000, guid: b9d9d00deb35eb3418dfbb54d842da05, type: 3}
+  engineIdleClipOff: {fileID: 8300000, guid: b9d9d00deb35eb3418dfbb54d842da05, type: 3}
+  engineStartClip: {fileID: 8300000, guid: c5b62650330bbde47abfecc4897bba22, type: 3}
+  reversingClip: {fileID: 8300000, guid: 3773f218f990f2d47bf298d1f1f1b71a, type: 3}
+  windClip: {fileID: 8300000, guid: e21cbe8ae11bf3e409d0016200dcf13c, type: 3}
+  brakeClip: {fileID: 8300000, guid: 2042e984bbb18fc408604b80ac823c74, type: 3}
+  wheelDeflateClip: {fileID: 8300000, guid: c5a6e87f8ed763c4ca3cab5e016e6f2e, type: 3}
+  wheelInflateClip: {fileID: 8300000, guid: 273d96cc240948c48886932260031c7e, type: 3}
+  wheelFlatClip: {fileID: 8300000, guid: b3fb05da5953c674b9e085b74056075b, type: 3}
+  indicatorClip: {fileID: 8300000, guid: 828abff19fb2eed4f865229191106530, type: 3}
+  bumpClip: {fileID: 8300000, guid: 3121e0536a8938a4692383384c054ccd, type: 3}
+  NOSClip: {fileID: 8300000, guid: 7246d426d8e4ba7458027cbb1ffbeaa9, type: 3}
+  turboClip: {fileID: 8300000, guid: 1ac0737abc7c62345b23940f9934cfc6, type: 3}
+  gearClips:
+  - {fileID: 8300000, guid: e647e29ac8d16b64593a5cd5e8d4ed05, type: 3}
+  - {fileID: 8300000, guid: eb164dbdece2cbe418cd16600ad16814, type: 3}
+  - {fileID: 8300000, guid: f888835252222394c9bebe13d92b5f0e, type: 3}
+  - {fileID: 8300000, guid: b786597eda6e2b54fa3bc5f3fe84158a, type: 3}
+  - {fileID: 8300000, guid: f6b388e4d949e954996496a899dc5f95, type: 3}
+  crashClips:
+  - {fileID: 8300000, guid: 1010e689188fb2f48883c36d89f84eff, type: 3}
+  - {fileID: 8300000, guid: 54af57d5a934d614c878eba90efdda83, type: 3}
+  - {fileID: 8300000, guid: 5af69e7e50d7de047945364531c685b3, type: 3}
+  - {fileID: 8300000, guid: a1bbd15448971de4bbd48a4c9747d048, type: 3}
+  blowoutClip:
+  - {fileID: 8300000, guid: 117cc3fdd84d0ae40a42000093c73560, type: 3}
+  - {fileID: 8300000, guid: a055ae64b3bf34c47a87bd1e99c30951, type: 3}
+  exhaustFlameClips:
+  - {fileID: 8300000, guid: 5cc0c7cf7e2ce8c439f3394abad107f5, type: 3}
+  - {fileID: 8300000, guid: 11ca9208c6aa4eb42812208298d6ffb6, type: 3}
+  - {fileID: 8300000, guid: ecb9e56812b0f5c4dbd9baee1113594b, type: 3}
+  - {fileID: 8300000, guid: 3431467c389d0824c8bad0dc7adc3695, type: 3}
+  contactParticles: {fileID: 1709254077376921, guid: fdc587278d870304eb92d898c5b8c33e, type: 2}
+  scratchParticles: {fileID: 1709254077376921, guid: 6481c0afff318194b8a5ab6624fc0fc8, type: 2}
+  wheelSparkleParticles: {fileID: 1709254077376921, guid: 88e2ed0110a67a84dac64fe7362697ae, type: 2}
+  damageSmokeParticles: {fileID: 1709254077376921, guid: 2c29647225f7f3a45a41d28fc3e95e81, type: 2}
+  damageFireParticles: {fileID: 1709254077376921, guid: 7c96e8a6ce2525a4dbbf9418be20cccc, type: 2}
+  blowoutParticles: {fileID: 1709254077376921, guid: fc0588ec04cd1b24d99718c6b0847ff0, type: 2}
+  detachDebrisParticles: {fileID: 1709254077376921, guid: cbb56f66ad7de244ca5c913742f37c30, type: 2}
+  glassShardParticles: {fileID: 1709254077376921, guid: 9eef7bb4bfaa2c649a6d6b494d95be0c, type: 2}
+  exhaustGas: {fileID: 1709254077376921, guid: 62710d3510ce7b14fbda6c67aea6fa35, type: 2}
+  skidmarksManager: {fileID: 114724804207875695, guid: d9966a250f8e05c4d96e58b4f75ab5b9, type: 2}
+  wheelBlur: {fileID: 1709254077376921, guid: e16537ee83a1a1646917e0b1e385634e, type: 2}
+  lensFlareData: {fileID: 11400000, guid: 3a26729654932684eaf2b873d9590920, type: 2}
+  flare: {fileID: 12100000, guid: 91bee1e171c9af54ba0ee4265608f64c, type: 2}
+  flarePrefab: {fileID: 1709254077376921, guid: bb04277b206e13444a9208ddd5d51851, type: 2}
+  hdrpVolumeProfilePrefab: {fileID: 0}
+  defaultDecalMaterial: {fileID: 2100000, guid: a411a37e120ed7442bfa34720719d967, type: 2}
+  defaultNeonMaterial: {fileID: 2100000, guid: 95edb84e23614f44d9dcb33152aecd08, type: 2}
+  vehicleColliderMaterial: {fileID: 13400000, guid: 9938e9d4414313449b07f4f2ddf169f0, type: 2}
+  foldGeneralSettings: 1
+  foldBehaviorSettings: 1
+  foldControllerSettings: 1
+  foldUISettings: 1
+  foldWheelPhysics: 1
+  foldOptimization: 1
+  foldTagsAndLayers: 1
+  foldExtensions: 1
+  foldResourcesSettings: 1
+  foldResourcesLightPrefabs: 0
+  foldResourcesCameraPrefabs: 0
+  foldResourcesUIPrefabs: 0
+  foldResourcesParticles: 0
+  foldResourcesSoundFX: 0
+  foldResourcesOtherPrefabs: 0
+  foldResourcesRendering: 0

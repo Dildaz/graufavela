@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21c83acdec1652e7aa26fd51d704012e, type: 3}
+  m_Name: MaosNaMotoPorPersonagem
+  m_EditorClassIdentifier:
+  Ajustes:
+  - Personagem: base
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: MotocaLoko
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Drake
+    ParaTras: 6
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: eletricista
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: FazendeiroEntregador
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: skinframengo
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: LenhadorFinal
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Mandraka
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Entregador
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Policial do recolhimento
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Policial do Rolo
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: motocaloko
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Motoca Loko (fugindo na motona)
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0
+  - Personagem: Policial colega
+    ParaTras: 0
+    ParaCima: 0
+    ParaFora: 0

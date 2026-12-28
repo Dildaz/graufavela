@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57dd48f60515a80215a3857d005e9194, type: 3}
+  m_Name: monsterb
+  m_EditorClassIdentifier:
+  Material: {fileID: 2100000, guid: 815a5bca2166ddd4598b6eeee06ba74f, type: 2}
+  Pecas:
+  - Pai:
+    Malha: {fileID: 4300000, guid: d039649cdb5bb6547870f029d4bd55db, type: 2}
+    Lampadas: 1029
+  - Pai: monsterb_modelo/chassis_dummy/boot_dummy
+    Malha: {fileID: 4300000, guid: 878595e45e293924e817a47f11919c4a, type: 2}
+    Lampadas: 90
+  - Pai: monsterb_modelo/chassis_dummy/door_lf_dummy
+    Malha: {fileID: 4300000, guid: 3e42377bee0ceca4f8135621cba8f69e, type: 2}
+    Lampadas: 98
+  - Pai: monsterb_modelo/chassis_dummy/door_rf_dummy
+    Malha: {fileID: 4300000, guid: c9a51b62d36feb34895fa0ef02b61002, type: 2}
+    Lampadas: 101
+  Lampadas: 1318

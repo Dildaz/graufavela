@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57dd48f60515a80215a3857d005e9194, type: 3}
+  m_Name: SW4PG
+  m_EditorClassIdentifier:
+  Material: {fileID: 2100000, guid: 815a5bca2166ddd4598b6eeee06ba74f, type: 2}
+  Pecas:
+  - Pai:
+    Malha: {fileID: 4300000, guid: 4163e1ec1cfe63d4c948092ca3b2af84, type: 2}
+    Lampadas: 1080
+  - Pai: SW4PG_modelo/door_lf_dummy
+    Malha: {fileID: 4300000, guid: 97a1c08616b36904aa513627f0f38fda, type: 2}
+    Lampadas: 91
+  - Pai: SW4PG_modelo/door_rf_dummy
+    Malha: {fileID: 4300000, guid: d5abbf597420ffe49ac13acb6cb98cde, type: 2}
+    Lampadas: 94
+  Lampadas: 1265

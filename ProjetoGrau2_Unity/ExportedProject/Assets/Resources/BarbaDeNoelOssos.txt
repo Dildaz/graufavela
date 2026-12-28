@@ -1,0 +1,10 @@
+# Barba de Papai Noel: dados do gerador (Tools/PapaiNoel/barba.py), na RAIZ do modelo: direita cima frente, em metros
+# J = as juntas da parte pendurada (debaixo do queixo e 3 abaixo); CAPSULA = pescoco e peito no repouso (para conferir);
+# RAIOS = a distancia minima de cada ponto ao eixo pescoco-peito (a barba nao entra no peito)
+J -0.00000 1.66000 0.08600
+J -0.00000 1.60500 0.10854
+J -0.00000 1.55000 0.10642
+J -0.00000 1.49500 0.12605
+CAPSULA -0.00230 1.60441 -0.03436 -0.00117 1.30535 0.00897
+RAIOS 0.1385 0.1285 0.1401
+OMBROS 0.1390 0.1360 0.1690

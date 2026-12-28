@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57dd48f60515a80215a3857d005e9194, type: 3}
+  m_Name: sabre
+  m_EditorClassIdentifier:
+  Material: {fileID: 2100000, guid: 815a5bca2166ddd4598b6eeee06ba74f, type: 2}
+  Pecas:
+  - Pai:
+    Malha: {fileID: 4300000, guid: 91a986eadc2e5e34ca06ea9a6b0cc22d, type: 2}
+    Lampadas: 1062
+  - Pai: sabre_modelo/chassis_dummy/chassis_dexh_1/boot_dummy
+    Malha: {fileID: 4300000, guid: 85bae4bd8d0dc6c469dc33319433e112, type: 2}
+    Lampadas: 89
+  - Pai: sabre_modelo/chassis_dummy/chassis_dexh_1/door_lf_dummy
+    Malha: {fileID: 4300000, guid: 8fb7ef689eb39634481ee67144a04f0a, type: 2}
+    Lampadas: 125
+  - Pai: sabre_modelo/chassis_dummy/chassis_dexh_1/door_rf_dummy
+    Malha: {fileID: 4300000, guid: c62c8c5a0ec19e440856a88fd654b146, type: 2}
+    Lampadas: 128
+  Lampadas: 1404

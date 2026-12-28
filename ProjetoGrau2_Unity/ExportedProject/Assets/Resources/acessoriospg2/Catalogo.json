@@ -1,0 +1,174 @@
+{
+  "itens": [
+    {
+      "id": "colecao_mochila_0",
+      "nome": "Bag Lauste Preta",
+      "modelo": "Mochila"
+    },
+    {
+      "id": "colecao_bolsa_0",
+      "nome": "Bolsa Lauste Verde",
+      "modelo": "Bolsa"
+    },
+    {
+      "id": "colecao_mochila_1",
+      "nome": "Bag Perida Areia",
+      "modelo": "Mochila"
+    },
+    {
+      "id": "colecao_bolsa_1",
+      "nome": "Bolsa Perida Preta",
+      "modelo": "Bolsa"
+    },
+    {
+      "id": "colecao_mochila_2",
+      "nome": "Bag GO Marinho",
+      "modelo": "Mochila"
+    },
+    {
+      "id": "colecao_bolsa_2",
+      "nome": "Bolsa Grau Areia",
+      "modelo": "Bolsa"
+    },
+    {
+      "id": "colecao_mochila_3",
+      "nome": "Bag Rua Bordo",
+      "modelo": "Mochila"
+    },
+    {
+      "id": "colecao_bolsa_3",
+      "nome": "Bolsa GO Grafite",
+      "modelo": "Bolsa"
+    },
+    {
+      "id": "colecao_boneravik_0",
+      "nome": "Bone Ravik Racing / Aba Preta",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_boneravik_1",
+      "nome": "Bone Ravik Racing / Aba Vermelha",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bucketurbano_0",
+      "nome": "Bucket Norva Urbano / Faixa Vermelha",
+      "modelo": "Chapeu"
+    },
+    {
+      "id": "colecao_bucketurbano_1",
+      "nome": "Bucket Norva Urbano / Faixa Azul",
+      "modelo": "Chapeu"
+    },
+    {
+      "id": "colecao_bucketurbano_2",
+      "nome": "Bucket Norva Urbano / Faixa Verde",
+      "modelo": "Chapeu"
+    },
+    {
+      "id": "colecao_bucketurbano_3",
+      "nome": "Bucket Norva Urbano / Faixa Amarela",
+      "modelo": "Chapeu"
+    },
+    {
+      "id": "colecao_bucketurbano_4",
+      "nome": "Bucket Norva Urbano / Faixa Branca",
+      "modelo": "Chapeu"
+    },
+    {
+      "id": "colecao_bonelume_0_0",
+      "nome": "Bone Lume / Aba Contrastante / Branco",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_0_1",
+      "nome": "Bone Lume / Aba Contrastante / Verde Floresta",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_0_2",
+      "nome": "Bone Lume / Aba Contrastante / Vermelho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_0_3",
+      "nome": "Bone Lume / Aba Contrastante / Preto",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_0_4",
+      "nome": "Bone Lume / Aba Contrastante / Azul Marinho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_0_5",
+      "nome": "Bone Lume / Aba Contrastante / Bege",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_0",
+      "nome": "Bone Lume / Bordado Frontal / Branco",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_1",
+      "nome": "Bone Lume / Bordado Frontal / Verde Floresta",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_2",
+      "nome": "Bone Lume / Bordado Frontal / Vermelho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_3",
+      "nome": "Bone Lume / Bordado Frontal / Preto",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_4",
+      "nome": "Bone Lume / Bordado Frontal / Azul Marinho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_1_5",
+      "nome": "Bone Lume / Bordado Frontal / Bege",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_0",
+      "nome": "Bone Lume / Bordado Lateral / Branco",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_1",
+      "nome": "Bone Lume / Bordado Lateral / Verde Floresta",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_2",
+      "nome": "Bone Lume / Bordado Lateral / Vermelho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_3",
+      "nome": "Bone Lume / Bordado Lateral / Preto",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_4",
+      "nome": "Bone Lume / Bordado Lateral / Azul Marinho",
+      "modelo": "Bone"
+    },
+    {
+      "id": "colecao_bonelume_2_5",
+      "nome": "Bone Lume / Bordado Lateral / Bege",
+      "modelo": "Bone"
+    },
+    {
+      "id": "natal_gorro",
+      "nome": "Gorro de Natal",
+      "modelo": "GorroDeNatal"
+    }
+  ]
+}

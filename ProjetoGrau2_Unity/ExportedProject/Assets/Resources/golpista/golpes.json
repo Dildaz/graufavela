@@ -1,0 +1,1163 @@
+{
+ "vitimas": [
+  {
+   "id": "carlota",
+   "nome": "MADAME CARLOTA",
+   "corpo": "",
+   "paciencia": 100,
+   "cor": "F2A7C3",
+   "alo": "Alô? Seja breve, que o meu champanhe tá esquentando.",
+   "desconfia": [
+    "Hum... isso não me cheira a perfume francês.",
+    "Repita, por favor. O meu mordomo também não entendeu."
+   ],
+   "xinga": "Golpista! Vai se lascar, seu brega! Bastião, solta os cachorros!",
+   "aceita": "Ah, coisa de rua. Eu nunca vi uma. Continue.",
+   "barulho": "Que barulho horrível é esse? Parece coisa de pobre!"
+  },
+  {
+   "id": "coronel",
+   "nome": "CORONEL FULGÊNCIO",
+   "corpo": "fazendeiroentregador",
+   "paciencia": 90,
+   "cor": "E3C27A",
+   "alo": "Alô! Fala, que eu tô contando boi e já passei de oito mil!",
+   "desconfia": [
+    "Oxente... essa conversa tá mais torta que cerca velha.",
+    "Eu comprei meio estado, cabra. Bobo eu não sou, não."
+   ],
+   "xinga": "Vá se lascar, cabra safado! Eu compro essa rua e te despejo!",
+   "aceita": "Ah, bom. Se incomodar, eu compro e mando calar. Siga.",
+   "barulho": "Que zoada é essa aí, homi? É gado?"
+  },
+  {
+   "id": "olivia",
+   "nome": "DONA OLÍVIA",
+   "corpo": "",
+   "paciencia": 75,
+   "cor": "C9A2F2",
+   "alo": "Alô. Se for inquilino chorando, o aluguel subiu de novo.",
+   "desconfia": [
+    "Meu anjo, eu tenho quarenta prédios. Ninguém me passa a perna.",
+    "Cuidado com o que fala. Eu cobro multa até de suspiro."
+   ],
+   "xinga": "Te peguei, seu picareta! Vai se lascar! E isso vai virar multa!",
+   "aceita": "Hum. Se fosse prédio meu, já tinha multa. Prossiga.",
+   "barulho": "Que barulho foi esse? Passou das dez, é multa!"
+  },
+  {
+   "id": "barreto",
+   "nome": "DOUTOR BARRETO",
+   "corpo": "MotocaLoko",
+   "paciencia": 70,
+   "cor": "F5B56B",
+   "alo": "Barreto falando. Se for sobre a obra, ela atrasou e ficou mais cara.",
+   "desconfia": [
+    "Tem rachadura nessa história aí, meu amigo.",
+    "Opa. De enrolar os outros eu entendo. Explica direito."
+   ],
+   "xinga": "Vai se lascar, malandro! Golpe aqui, só o meu!",
+   "aceita": "Ah, tá. Aqui é igual, só que eu cobro pelo barulho. Segue.",
+   "barulho": "Que estrondo foi esse aí? Caiu obra minha?"
+  },
+  {
+   "id": "leonor",
+   "nome": "DOUTORA LEONOR",
+   "corpo": "",
+   "paciencia": 60,
+   "cor": "A7E3D0",
+   "alo": "Leonor, dona do Banco Unha de Fome. Essa ligação tem tarifa.",
+   "desconfia": [
+    "Meu bem, eu cobro tarifa até de bom dia. Reconheço enrolação.",
+    "Essa resposta vai render juros. Tente de novo."
+   ],
+   "xinga": "Crédito negado! Vá se lascar, rapaz, com juros e correção!",
+   "aceita": "Compreendo. Aqui eu cobraria tarifa de ruído. Prossiga.",
+   "barulho": "Que algazarra é essa no fundo, rapaz? São devedores?"
+  },
+  {
+   "id": "theo",
+   "nome": "THÉO HERDEIRO",
+   "corpo": "Drake",
+   "paciencia": 80,
+   "cor": "8FD3F4",
+   "alo": "Fala rápido, que eu tô exausto. Acordei quase agora, às três da tarde.",
+   "desconfia": [
+    "Ih, mano... quem pensa por mim é o meu pai, mas isso tá estranho.",
+    "Tá gaguejando por quê? Eu, hein. Isso é coisa de quem trabalha."
+   ],
+   "xinga": "Vai se lascar, golpista! Eu vou contar tudo pro meu pai!",
+   "aceita": "Tranquilo. Lá na minha lancha também tem muito barulho. Segue.",
+   "barulho": "Que barulho é esse, mano? É balada?"
+  },
+  {
+   "id": "scarlett",
+   "nome": "SCARLETT LUXO",
+   "corpo": "Mandraka",
+   "paciencia": 65,
+   "cor": "FF9EC7",
+   "alo": "Oi, oi! Fala logo, que o meu closet tá em reforma e eu tô abalada.",
+   "desconfia": [
+    "Amor, isso aí tá com cara de bolsa falsa.",
+    "Hum. Eu tenho vinte milhões de seguidores. Um deles te acha, tá?"
+   ],
+   "xinga": "Vai se lascar, querido! Tá bloqueado e cancelado!",
+   "aceita": "Ai, que susto! Quase derrubei o meu suco de ouro. Continua.",
+   "barulho": "Amor, que barulho é esse? São os meus fãs?"
+  },
+  {
+   "id": "onofre",
+   "nome": "SEU ONOFRE DO OURO",
+   "corpo": "lenhadorfinal",
+   "paciencia": 95,
+   "cor": "F0D060",
+   "alo": "Alô! Fala, uai, que eu tô polindo a minha torneira de ouro.",
+   "desconfia": [
+    "Uai... isso brilha, mas não é ouro, não.",
+    "Fala de novo, que essa pepita aí é falsa."
+   ],
+   "xinga": "Vai se lascar, trem ruim! Cê não leva nem o pó do meu ouro!",
+   "aceita": "Ah, bão. Achei que era a minha mina desabando. Continua, sô.",
+   "barulho": "Que trem é esse fazendo barulho aí, sô?"
+  },
+  {
+   "id": "juninho",
+   "nome": "JUNINHO DIAMANTE",
+   "corpo": "skinframengo",
+   "paciencia": 85,
+   "cor": "F28B82",
+   "alo": "Alô! Craque falando! Hoje eu treino só amanhã.",
+   "desconfia": [
+    "Impedimento, irmão! Essa aí tá impedida.",
+    "Vou chamar o VAR pra essa conversa, hein."
+   ],
+   "xinga": "Cartão vermelho! Vai se lascar, golpista!",
+   "aceita": "Ah, suave. Bola em jogo, irmão, continua.",
+   "barulho": "Que barulho é esse? É a torcida gritando o meu nome?"
+  }
+ ],
+ "golpes": [
+  {
+   "id": "adv_poodle",
+   "tipo": "ADVOGADO",
+   "nome": "O POODLE HUMILHADO",
+   "vitima": "carlota",
+   "paga": 5,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o hotel PLUMA DOURADA",
+    "Serviram ÁGUA DA TORNEIRA pro poodle",
+    "Ganhou uma SUÍTE vitalícia pro poodle",
+    "O GOLPE: ela paga a taxa e você SOME"
+   ],
+   "abre": "Madame Carlota? Doutor Pedrosa, do escritório Enrola e Associados. A senhora ganhou o processo!",
+   "roubo": "taxa",
+   "itens": [
+    "TAXA DA CAMA DO POODLE"
+   ],
+   "isca": "Só falta a taxa da caminha de seda, madame. Pagou, a suíte é do Príncipe!",
+   "cai": "Taxinha de cama? Ai, eu gasto isso em guardanapo! Bastião, paga o moço!",
+   "percebe": "Doutor? Alô? Bastião, que suíte é essa que não existe? Cadê o meu dinheiro?",
+   "deboche": "Avisa o Príncipe que hoje é água da torneira!",
+   "furia": "Fui roubada! Era a mesada do Príncipe! Chamem a polícia, o exército e o meu joalheiro!",
+   "rodadas": [
+    {
+     "vitima": "Ganhei? Que delícia! Mas eu processo alguém toda semana, doutor. Esse é contra quem?",
+     "certa": "Contra o hotel Pluma Dourada, aquele de seis estrelas.",
+     "rCerta": "O Pluma Dourada! Eu tirei uma estrela deles no grito!",
+     "morna": "Contra uma empresa muito grande.",
+     "rMorna": "Grande pra você, querido. Foi o hotel Pluma Dourada!",
+     "vacilo": "Contra o seu mordomo.",
+     "rVacilo": "O Bastião? Jamais! Eu processei foi o hotel Pluma Dourada!"
+    },
+    {
+     "vitima": "E o senhor contou ao juiz a barbaridade que fizeram com o meu poodle?",
+     "certa": "Contei. Serviram água da torneira pra ele. O juiz passou mal.",
+     "rCerta": "Da torneira! O Príncipe só bebe água de geleira, doutor!",
+     "morna": "Contei que trataram ele mal.",
+     "rMorna": "Mal é pouco! Deram água da torneira pro meu Príncipe!",
+     "vacilo": "Contei. O poodle mordeu o gerente.",
+     "rVacilo": "Mordeu com toda razão! Deram água da torneira pra ele!"
+    },
+    {
+     "vitima": "E qual foi a punição? Espero que seja algo à altura do Príncipe.",
+     "certa": "Uma suíte vitalícia pro poodle, com vista pro mar.",
+     "rCerta": "Suíte vitalícia! Ouviu, Príncipe? Ele abanou o rabinho de diamante!",
+     "morna": "Um presente bem caro.",
+     "rMorna": "Caro eu mesma compro! Eu exigi a suíte vitalícia do Príncipe!",
+     "vacilo": "Um saco de ração.",
+     "rVacilo": "Ração? O Príncipe janta lagosta! Cadê a suíte vitalícia dele?"
+    }
+   ]
+  },
+  {
+   "id": "adv_ilha",
+   "tipo": "ADVOGADO",
+   "nome": "A ILHA DO BARÃO",
+   "vitima": "coronel",
+   "paga": 6,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Quem morreu: o tio BARÃO BALTAZAR",
+    "A herança é uma ILHA particular",
+    "Na ilha mora um TOURO chamado MAJESTADE",
+    "O GOLPE: ele paga a taxa e você SOME"
+   ],
+   "abre": "Coronel Fulgêncio? Aqui é o doutor Pedrosa, advogado. Saiu mais uma herança pro senhor!",
+   "roubo": "taxa",
+   "itens": [
+    "TAPETE VERMELHO DO TOURO"
+   ],
+   "isca": "Pra ilha ser do senhor, só falta pagar o tapete vermelho do Majestade!",
+   "cai": "Só isso? Eu gasto mais com gravata de boi! Tome logo, doutor!",
+   "percebe": "Já rodei esse mar todinho de iate e nada de ilha... Oxente! Cadê o meu dinheiro?",
+   "deboche": "A ilha afundou, coronel! De tanto dinheiro em cima!",
+   "furia": "Ladrão! Levou o dinheiro da piscina dos meus bois! Eu te acho nem que eu compre o país!",
+   "rodadas": [
+    {
+     "vitima": "Outra? Já é a quinta esse ano! Quem foi que bateu as botas agora?",
+     "certa": "O seu tio, o Barão Baltazar. Engasgou com uma moeda de ouro.",
+     "rCerta": "Tio Baltazar! Eu dizia: tio, morda o ouro, mas não engula!",
+     "morna": "Um parente rico do senhor.",
+     "rMorna": "Rico lá em casa é todo mundo! Só pode ser o tio, o Barão Baltazar!",
+     "vacilo": "Um boi do senhor.",
+     "rVacilo": "Boi não deixa herança, homi! Foi o Barão Baltazar, que tava doente!"
+    },
+    {
+     "vitima": "E o que foi que o Barão me deixou? Se for fazenda, eu não tenho mais onde botar!",
+     "certa": "Uma ilha particular, coronel. Com praia só do senhor.",
+     "rCerta": "Uma ilha! Agora eu crio boi até dentro do mar!",
+     "morna": "Um pedaço de terra.",
+     "rMorna": "Terra eu tenho até enjoar! Ah, já sei: é a ilha particular dele!",
+     "vacilo": "A conta do hospital.",
+     "rVacilo": "Conta, nada! Ele me prometeu a ilha particular, na frente do padre!"
+    },
+    {
+     "vitima": "Só que naquela ilha mora um bicho que não deixa ninguém descer do barco. O doutor viu ele?",
+     "certa": "Vi! O touro Majestade. Eu fiz reverência e ele deixou.",
+     "rCerta": "É assim mesmo! Pro Majestade, até eu tiro o chapéu!",
+     "morna": "Vi de longe. Era bem grande.",
+     "rMorna": "De longe todo mundo vê! É o touro Majestade, homi, mais respeito!",
+     "vacilo": "Vi. Uma galinha brava.",
+     "rVacilo": "Galinha? É o touro Majestade! Ele tem até manicure, homi!"
+    }
+   ]
+  },
+  {
+   "id": "adv_peruca",
+   "tipo": "ADVOGADO",
+   "nome": "A PERUCA VOADORA",
+   "vitima": "olivia",
+   "paga": 7,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o vizinho do HELICÓPTERO",
+    "O vento levou a PERUCA FRANCESA dela",
+    "A peruca caiu no CAVIAR do prefeito",
+    "O GOLPE: invadir o CELULAR enquanto ela fala"
+   ],
+   "abre": "Dona Olívia? Doutor Pedrosa, advogado. Ganhamos a causa contra o seu vizinho!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "Me conta da festa, dona Olívia. Convidado por convidado, sem pressa...",
+   "cai": "Ah, foram quatrocentos! Começa pelo duque, que comeu e não elogiou.",
+   "percebe": "Ué, meu celular tá mexendo sozinho! Saiu um PX daqui! Cadê o meu dinheiro?",
+   "deboche": "Voou, dona Olívia! Igualzinho à peruca!",
+   "furia": "Seu ladrão ordinário! Quarenta prédios e eu fui roubada pelo telefone! Eu vou subir o aluguel de todo mundo!",
+   "rodadas": [
+    {
+     "vitima": "Vizinho? Eu processo o andar inteiro, meu anjo. O que foi que esse aí fez?",
+     "certa": "Pousou o helicóptero em cima da sua festa.",
+     "rCerta": "Em cima dos meus canapés! E sem pagar estacionamento!",
+     "morna": "Fez muito barulho.",
+     "rMorna": "Barulho eu já multo! Esse aí pousou o helicóptero na minha festa!",
+     "vacilo": "Pediu açúcar emprestado.",
+     "rVacilo": "Açúcar? Aquele homem pousou um helicóptero na minha festa!"
+    },
+    {
+     "vitima": "E aquela ventania levou embora uma coisa minha, na frente da alta sociedade. Tá no processo?",
+     "certa": "Tá. A sua peruca francesa. Voou com elegância.",
+     "rCerta": "Voou até de lado, a danada! Custou mais que um apartamento!",
+     "morna": "Tá: um acessório de valor.",
+     "rMorna": "Pode falar, meu anjo, todo mundo viu: a minha peruca francesa!",
+     "vacilo": "Tá. A sua dentadura.",
+     "rVacilo": "Os meus dentes são de porcelana e tão aqui! Voou foi a peruca francesa!"
+    },
+    {
+     "vitima": "E onde foi que ela pousou? Quero ver se o senhor leu até o fim.",
+     "certa": "No caviar do prefeito. Ele achou que era um bicho.",
+     "rCerta": "Ele bateu nela com a colher! O senhor leu tudo, gostei!",
+     "morna": "Em cima da mesa.",
+     "rMorna": "Em cima do caviar do prefeito! Não me tire a melhor parte!",
+     "vacilo": "Na cabeça do piloto. Ficou melhor nele.",
+     "rVacilo": "Que atrevido! Foi no caviar do prefeito! E em mim fica linda!"
+    }
+   ]
+  },
+  {
+   "id": "adv_ponte",
+   "tipo": "ADVOGADO",
+   "nome": "A PONTE PRA LUGAR NENHUM",
+   "vitima": "barreto",
+   "paga": 8,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o jornal GAZETA DO BREJO",
+    "Chamaram a ponte dele de TOBOGÃ",
+    "Cobrou a ponte TRÊS VEZES",
+    "O GOLPE: invadir o CELULAR enquanto ele fala"
+   ],
+   "abre": "Doutor Barreto? Doutor Pedrosa, advogado. Ganhamos a causa da sua ponte!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "Me ensina, doutor Barreto: como se cobra a mesma ponte três vezes? Com calma...",
+   "cai": "Ah, isso é arte! Uma vez pela ida, uma pela volta e uma pela vista!",
+   "percebe": "Pera, o banco apitou. Saldo zero? Ué! Quem foi que passou na minha frente?",
+   "deboche": "Desceu pelo tobogã, doutor Barreto! Direto pro meu bolso!",
+   "furia": "Ladrão! Esse dinheiro eu desviei com tanto carinho! Isso é concorrência desleal!",
+   "rodadas": [
+    {
+     "vitima": "Aquela que caiu ou aquela que não chega do outro lado? Tanto faz. Quem foi que pagou o pato?",
+     "certa": "O jornal, a Gazeta do Brejo. Vai ter que se desculpar.",
+     "rCerta": "A Gazeta! Só porque eles inventaram de publicar a verdade!",
+     "morna": "Quem falou mal do senhor.",
+     "rMorna": "Aí é a cidade inteira! Mas eu só processei a Gazeta do Brejo!",
+     "vacilo": "O senhor mesmo.",
+     "rVacilo": "Eu? Eu nunca paguei nada na vida! Foi a Gazeta do Brejo!"
+    },
+    {
+     "vitima": "E o doutor lembra do que eles xingaram a minha ponte? Aquilo me doeu no bolso.",
+     "certa": "De tobogã. Só porque ela termina dentro do rio.",
+     "rCerta": "Ela não termina no rio, ela dá um mergulho! É arquitetura moderna!",
+     "morna": "De feia. Uma maldade.",
+     "rMorna": "Feia ela é! Mas eles chamaram de tobogã, com foto e tudo!",
+     "vacilo": "De ponte bem feita.",
+     "rVacilo": "Aí já é ofensa! Bem feita, nada! Chamaram ela de tobogã!"
+    },
+    {
+     "vitima": "E o juiz não reparou naquele detalhezinho da conta da obra, não, né?",
+     "certa": "Que o senhor cobrou três vezes? Falei que era ponte parcelada.",
+     "rCerta": "Ponte parcelada! Doutor, o senhor quer trabalhar comigo?",
+     "morna": "Acho que ele nem abriu a pasta.",
+     "rMorna": "Ainda bem! Porque lá dentro tem a ponte cobrada três vezes!",
+     "vacilo": "Reparou, e eu contei o resto.",
+     "rVacilo": "Contou o quê? Que eu cobrei três vezes? De que lado o senhor tá?"
+    }
+   ]
+  },
+  {
+   "id": "adv_estatua",
+   "tipo": "ADVOGADO",
+   "nome": "O NARIZ DE BRONZE",
+   "vitima": "leonor",
+   "paga": 9,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o escultor da ESTÁTUA dela",
+    "Ele fez o NARIZ grande demais",
+    "Um POMBO fez ninho no nariz",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Doutora Leonor? Doutor Pedrosa, advogado. A senhora ganhou a causa da obra de arte!",
+   "roubo": "compra",
+   "itens": [
+    "ESTÁTUA DO PEDRINHO DE 9 METROS",
+    "CORDÃO GROSSO DOURADO",
+    "TÊNIS VOADOR 12 MOLAS"
+   ],
+   "isca": "Doutora, me explica todas as tarifas do seu banco? Eu fico aqui, só ouvindo...",
+   "cai": "Com prazer! Tem a tarifa de entrar, a de sair e a de respirar na fila!",
+   "percebe": "Um momento. Compra aprovada? Uma estátua de nove metros? Rapaz, cadê o meu dinheiro?",
+   "deboche": "É a tarifa da ligação, doutora! Com juros!",
+   "furia": "Ladrão! Roubar cliente é o meu trabalho! Devolva com juros, multa e tarifa!",
+   "rodadas": [
+    {
+     "vitima": "Obra de arte? Diga exatamente o que é. Eu cobro por palavra errada.",
+     "certa": "A sua estátua, na porta do banco. Quatro metros de elegância.",
+     "rCerta": "Quatro metros e meio. Os clientes se curvam pra entrar.",
+     "morna": "Uma peça muito valiosa.",
+     "rMorna": "Valiosa sou eu. A peça é a minha estátua, na porta do banco!",
+     "vacilo": "Um cofrinho de porquinho.",
+     "rVacilo": "Porquinho? É a minha estátua, rapaz! Quatro metros e meio de mim!"
+    },
+    {
+     "vitima": "E que defeito o escultor me botou? Fale com cuidado.",
+     "certa": "Um nariz grande demais. Um absurdo, o da senhora é perfeito.",
+     "rCerta": "Perfeito e caro, foram três cirurgias! O senhor tem bom gosto.",
+     "morna": "Uma diferença no rosto.",
+     "rMorna": "Diferença? Ele me botou um nariz de tucano! Está nos autos!",
+     "vacilo": "Nenhum. Ficou igualzinha.",
+     "rVacilo": "Igualzinha? Com aquele nariz enorme? Vou cobrar por essa ofensa!"
+    },
+    {
+     "vitima": "E o pior foi o que aconteceu em cima daquele nariz. O senhor soube?",
+     "certa": "Um pombo fez ninho. E morando de graça, sem pagar aluguel.",
+     "rCerta": "De graça! No meu nariz! Já mandei o boleto pro pombo!",
+     "morna": "Caiu uma chuva nele.",
+     "rMorna": "Chuva não me ofende. Um pombo fez ninho no meu nariz, rapaz!",
+     "vacilo": "Um cliente pendurou o casaco.",
+     "rVacilo": "O casaco ainda pagava tarifa! Foi um pombo, com ninho e tudo!"
+    }
+   ]
+  },
+  {
+   "id": "cartao_patinhos",
+   "tipo": "CARTÃO",
+   "nome": "OS PATINHOS DO HERDEIRO",
+   "vitima": "theo",
+   "paga": 4,
+   "disfarce": "GERENTE PEDRO, DO BANCO TATU",
+   "ficha": [
+    "A compra foi de 5 MIL PATINHOS de borracha",
+    "A lancha dele se chama PAPAI PAGOU",
+    "Entregaram na PISCINA da mansão",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Théo? Gerente Pedro, do Banco Tatu. Apareceu uma compra esquisita no seu cartão infinito.",
+   "roubo": "compra",
+   "itens": [
+    "VIDEOGAME POLYTREM 9",
+    "TEVÊ DE 90 POLEGADAS",
+    "CAIXA DE SOM TREME-LAJE"
+   ],
+   "isca": "Vai contando os patinhos aí, Théo, que eu cuido do seu cartão. Cuido muito bem...",
+   "cai": "Contar? Eu sozinho? Tá... um patinho, dois patinhos... como é depois do dois?",
+   "percebe": "Ué, mais uma compra? Tevê de noventa polegadas? Eu só tenho de duzentas! Cadê o meu dinheiro?",
+   "deboche": "Relaxa, herdeiro! Papai pagou!",
+   "furia": "Tu me roubou, mano! Era a mesada de hoje! Pai! Paiê! Eu vou ter que esperar até amanhã!",
+   "rodadas": [
+    {
+     "vitima": "Esquisita como, mano? Semana passada eu comprei um castelo sem querer.",
+     "certa": "Cinco mil patinhos de borracha, de uma vez só.",
+     "rCerta": "Cinco mil patinhos? Tá, isso é mais esquisito que o castelo!",
+     "morna": "Um monte de brinquedo.",
+     "rMorna": "Brinquedo? Ah, chegou o aviso aqui: cinco mil patinhos de borracha!",
+     "vacilo": "Uma carteira de trabalho.",
+     "rVacilo": "Credo, trabalho não! O aviso aqui fala cinco mil patinhos de borracha!"
+    },
+    {
+     "vitima": "Peraí, tu é do banco mesmo? Então fala: como é o nome da minha lancha?",
+     "certa": "Papai Pagou. Tá pintado bem grande no casco.",
+     "rCerta": "Papai Pagou! E pagou mesmo, eu nem vi o preço!",
+     "morna": "É um nome bem familiar.",
+     "rMorna": "Familiar é, né? Papai Pagou! Ele chorou quando viu a conta.",
+     "vacilo": "Suor do Meu Trabalho.",
+     "rVacilo": "Trabalho? Eu tenho alergia! A lancha é Papai Pagou, mano!"
+    },
+    {
+     "vitima": "E esses patinhos todos foram parar onde? O meu quarto só tem trezentos metros.",
+     "certa": "Na piscina da sua mansão. Não dá nem pra ver a água.",
+     "rCerta": "Então é isso! Eu achei que a piscina tinha ficado amarela de velha!",
+     "morna": "Na sua casa.",
+     "rMorna": "Qual das onze? Ah, tô vendo da janela: a piscina tá cheia de pato!",
+     "vacilo": "No seu escritório.",
+     "rVacilo": "Que escritório, mano? Eu, hein! Eles tão aqui na piscina da mansão!"
+    }
+   ]
+  },
+  {
+   "id": "cartao_bolsas",
+   "tipo": "CARTÃO",
+   "nome": "O CARTÃO CANSADO",
+   "vitima": "scarlett",
+   "paga": 6,
+   "disfarce": "PEDRO, DO CARTÃO DIAMANTE PLIM-PLOM",
+   "ficha": [
+    "O cartão travou de tanto comprar BOLSA",
+    "A rival dela se chama PIETRA",
+    "A última bolsa é de PENA DE PAVÃO",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Scarlett? Aqui é o Pedro, do cartão diamante Plim-Plom. Recebi o seu pedido de socorro!",
+   "roubo": "compra",
+   "itens": [
+    "200 KG DE GLITTER ROSA",
+    "CADEIRA GAMER DE ONCINHA",
+    "PATINETE TURBINADO"
+   ],
+   "isca": "Faz uma pose pra Pietra morrer de inveja, que eu dou um trato no seu cartão...",
+   "cai": "Pose eu tenho de sobra! Olha aqui, Pietra! Beijinho, beijinho e tchau!",
+   "percebe": "Gente! Patinete? Glitter? Isso não é bolsa! Cadê o meu dinheiro?",
+   "deboche": "O cartão acordou, amor! E foi passear com a tropa do 7!",
+   "furia": "Ladrão! Eu fui roubada ao vivo! Seguidores, ataquem! E para de rir, Pietra!",
+   "rodadas": [
+    {
+     "vitima": "Ai, finalmente! O meu cartão travou no meio do shopping! O que ele tem, amor?",
+     "certa": "Cansaço. Foram trezentas bolsas só hoje de manhã.",
+     "rCerta": "Trezentas e duas! Coitadinho, ele tá até quente!",
+     "morna": "Um probleminha técnico.",
+     "rMorna": "Técnico, nada! Foi de tanto comprar bolsa, amor, eu conheço ele!",
+     "vacilo": "Falta de dinheiro.",
+     "rVacilo": "Falta de quê? Não conheço essa palavra! Ele travou de tanto comprar bolsa!"
+    },
+    {
+     "vitima": "E travou bem na frente da minha pior inimiga! Ela tá rindo de mim até agora. Adivinha quem.",
+     "certa": "A Pietra! Aquela lá só compra na promoção.",
+     "rCerta": "Na promoção! Morri! Vou postar isso agora!",
+     "morna": "Uma outra influencer?",
+     "rMorna": "Influencer? Ela só tem dez milhões! É a Pietra, amor!",
+     "vacilo": "A sua mãe.",
+     "rVacilo": "Mamãe tá em Paris, querido! Quem tá rindo é a Pietra!"
+    },
+    {
+     "vitima": "Eu preciso levar aquela última bolsa antes dela! Você sabe qual é, né?",
+     "certa": "A de pena de pavão. Já mandei a vendedora esconder.",
+     "rCerta": "De pavão! Você é um anjo! A Pietra vai ficar depenada!",
+     "morna": "A mais cara da loja.",
+     "rMorna": "Todas são a mais cara, amor! É a de pena de pavão!",
+     "vacilo": "A sacolinha do mercado.",
+     "rVacilo": "Mercado? O que é isso? Eu quero a de pena de pavão, querido!"
+    }
+   ]
+  },
+  {
+   "id": "conta_privada",
+   "tipo": "CONTA",
+   "nome": "A PRIVADA DE OURO",
+   "vitima": "onofre",
+   "paga": 4,
+   "disfarce": "GERENTE PEDRO, DO BANCO TATU",
+   "ficha": [
+    "Quem abriu a conta foi o avô ZACARIAS",
+    "Era pra comprar uma PRIVADA DE OURO",
+    "O avô chamava ele de MÃO DE VACA",
+    "O GOLPE: invadir o CELULAR enquanto ele fala"
+   ],
+   "abre": "Seu Onofre? Gerente Pedro, do Banco Tatu. Achei uma conta esquecida no seu nome!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "Me conta como foi que o senhor ficou tão rico, seu Onofre. Bem devagar...",
+   "cai": "Ah, foi fácil! Eu nunca paguei um cafezinho e nunca dei bom dia de graça!",
+   "percebe": "Uai, o celular apagou e voltou... Saldo zero? Cadê o meu dinheiro, sô?",
+   "deboche": "Desceu pela privada, Mão de Vaca! Pode dar descarga!",
+   "furia": "Ladrão sem-vergonha! Eu economizei esse dinheiro sem dar gorjeta por quarenta anos! Eu te acho!",
+   "rodadas": [
+    {
+     "vitima": "Mais uma? Eu tenho conta até em banco que não existe! Quem foi que abriu essa?",
+     "certa": "O seu avô Zacarias. Pagou tudo em pepita.",
+     "rCerta": "Vô Zacarias! Aquele tinha dente de ouro até no garfo!",
+     "morna": "Alguém da sua família.",
+     "rMorna": "Da família? Então foi o vô Zacarias, que não confiava em ninguém!",
+     "vacilo": "Um tatu.",
+     "rVacilo": "Tatu cava, mas não assina, sô! Isso é coisa do vô Zacarias!"
+    },
+    {
+     "vitima": "E ele tava juntando pra quê? Ouro, a nossa família já tinha até no galinheiro.",
+     "certa": "Pra uma privada de ouro. Tem até o desenho com a medida.",
+     "rCerta": "A privada de ouro! Ele falava que rei tem trono e a gente também!",
+     "morna": "Pra uma coisa pra sua casa.",
+     "rMorna": "Pra casa? Ah, então é a privada de ouro! Ele só falava disso!",
+     "vacilo": "Pra dar aos pobres.",
+     "rVacilo": "Dar? Na minha família? Deus me livre! Era pra privada de ouro!"
+    },
+    {
+     "vitima": "Só acredito se tiver o apelido que ele me deu. Como é que ele me chamava?",
+     "certa": "Mão de Vaca. Tá escrito na capa, com carinho.",
+     "rCerta": "Mão de Vaca! Era o maior elogio dele! Ih, entrou ouro no meu olho...",
+     "morna": "Um apelido bem carinhoso.",
+     "rMorna": "Carinhoso era mesmo: Mão de Vaca! Eu cobrava até o abraço dele!",
+     "vacilo": "Generoso.",
+     "rVacilo": "Generoso? Cê tá me xingando? Era Mão de Vaca, com muito orgulho!"
+    }
+   ]
+  },
+  {
+   "id": "premio_jatinho",
+   "tipo": "PRÊMIO",
+   "nome": "O JATINHO DO CRAQUE",
+   "vitima": "juninho",
+   "paga": 3,
+   "disfarce": "PEDRO, DA PROMOÇÃO PIPOCA DE CAVIAR",
+   "ficha": [
+    "Achou a PÉROLA na pipoca de caviar",
+    "O prêmio é um JATINHO com campo dentro",
+    "Ele FURA todo treino por preguiça",
+    "O GOLPE: ele paga a taxa e você SOME"
+   ],
+   "abre": "Juninho Diamante? Aqui é o Pedro, da promoção Pipoca de Caviar. O craque ganhou!",
+   "roubo": "taxa",
+   "itens": [
+    "TAXA PRA ESTACIONAR O JATINHO"
+   ],
+   "isca": "O jatinho já tá rodando aí em cima! É só pagar a taxa que ele pousa!",
+   "cai": "Taxinha? Irmão, eu ganho isso piscando! Pisquei! Tá pago!",
+   "percebe": "Alô? Caiu a ligação... Ué. Isso aí no céu é um urubu! Cadê o jatinho? Cadê o meu dinheiro?",
+   "deboche": "É gol da tropa do 7! E o craque tava na banheira!",
+   "furia": "Fui roubado! Era o dinheiro do meu cabeleireiro! Juiz! Ladrão! Cadê o VAR?",
+   "rodadas": [
+    {
+     "vitima": "Ganhei? Normal, irmão, eu ganho tudo! Mas essa foi por quê?",
+     "certa": "Você achou a pérola dentro da pipoca!",
+     "rCerta": "A pérola! Eu quase quebrei o meu dente de diamante nela!",
+     "morna": "Porque você é famoso.",
+     "rMorna": "Isso eu sou! Mas não foi pela pérola que eu achei na pipoca?",
+     "vacilo": "Por ser humilde.",
+     "rVacilo": "Humilde? Eu? Tá me estranhando? Foi pela pérola na pipoca, irmão!"
+    },
+    {
+     "vitima": "Boa! E o prêmio é o quê? Se for carro, eu já tenho um pra cada dia do ano.",
+     "certa": "Um jatinho com campo de futebol dentro!",
+     "rCerta": "Com campo dentro! Agora eu faço gol até nas nuvens!",
+     "morna": "Uma coisa que voa.",
+     "rMorna": "Pipa? Ah, já sei! É o jatinho com campo dentro, da propaganda!",
+     "vacilo": "Uma passagem de ônibus.",
+     "rVacilo": "Ônibus? É aquele carro grandão? Na propaganda era um jatinho, irmão!"
+    },
+    {
+     "vitima": "Fechou! Mas a entrega tem que ser na hora do treino. Tu sabe por quê, né?",
+     "certa": "Porque nessa hora você tá em casa. Você fura todo treino!",
+     "rCerta": "Todo! O técnico só me conhece por figurinha!",
+     "morna": "Porque é um horário bom.",
+     "rMorna": "É ótimo, porque eu furo o treino e fico na banheira!",
+     "vacilo": "Porque você treina muito.",
+     "rVacilo": "Eu? Treinar? Quem te contou essa mentira? Eu furo todo dia!"
+    }
+   ]
+  },
+  {
+   "id": "adv_filtro",
+   "tipo": "ADVOGADO",
+   "nome": "O FILTRO TRAIDOR",
+   "vitima": "scarlett",
+   "paga": 7,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o aplicativo CARA DE ANJO",
+    "O filtro botou um BIGODE nela ao vivo",
+    "Ela perdeu TRÊS seguidores",
+    "O GOLPE: ela paga a taxa e você SOME"
+   ],
+   "abre": "Scarlett Luxo? Doutor Pedrosa, advogado das estrelas. A senhorita ganhou o processo!",
+   "roubo": "taxa",
+   "itens": [
+    "TAXA DE DEPILAÇÃO DO BIGODE"
+   ],
+   "isca": "Pra apagar o vídeo do mundo inteiro, só falta a taxa do bigode, Scarlett!",
+   "cai": "Apaga, apaga tudo! Isso é o preço do meu batom! Pago até sorrindo!",
+   "percebe": "Doutor? Ué, o vídeo tá em primeiro lugar no mundo! Cadê o meu dinheiro?",
+   "deboche": "Ficou linda de bigode, Scarlett! Já compartilhei com a tropa do 7!",
+   "furia": "Me roubaram e me bigodaram! Ladrão! Eu vou fazer doze vídeos chorando!",
+   "rodadas": [
+    {
+     "vitima": "Ai, justiça pra gente linda! Mas eu tô processando tanta gente, amor. Quem perdeu?",
+     "certa": "O aplicativo Cara de Anjo. Perdeu bonito.",
+     "rCerta": "O Cara de Anjo! De anjo não tem nada, aquele monstro!",
+     "morna": "Uma empresa de internet.",
+     "rMorna": "Fala o nome, amor, sem medo! É o aplicativo Cara de Anjo!",
+     "vacilo": "O espelho da sua casa.",
+     "rVacilo": "O meu espelho me ama! Eu processei o aplicativo Cara de Anjo!"
+    },
+    {
+     "vitima": "E o juiz viu o vídeo? Viu o que aquele filtro botou na minha cara, ao vivo?",
+     "certa": "Viu. Um bigode enorme, com as pontinhas viradas.",
+     "rCerta": "Um bigode, doutor! E o pior é que combinou com a minha bolsa!",
+     "morna": "Viu. Ficou bem diferente.",
+     "rMorna": "Diferente? Eu fiquei de bigode, amor! Eu parecia o meu tio!",
+     "vacilo": "Viu a sua cara de verdade.",
+     "rVacilo": "Abusado! A minha cara é perfeita! O filtro é que botou um bigode!"
+    },
+    {
+     "vitima": "Foi a maior tragédia da minha vida! Ele sabe quantos seguidores eu perdi naquele dia?",
+     "certa": "Três. O juiz fez um minuto de silêncio.",
+     "rCerta": "Três! Eu sei o nome de cada um! Vai ter até missa!",
+     "morna": "Muitos, com certeza.",
+     "rMorna": "Foram três, amor! Três! Eu fiquei uma semana de óculos escuros!",
+     "vacilo": "Nenhum. Até ganhou.",
+     "rVacilo": "Ganhei? Eu perdi três seguidores! Três! Você não sente a minha dor?"
+    }
+   ]
+  },
+  {
+   "id": "adv_castelo",
+   "tipo": "ADVOGADO",
+   "nome": "O CASTELO DA BISAVÓ",
+   "vitima": "theo",
+   "paga": 8,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Quem deixou foi a bisavó ERMENGARDA",
+    "A herança é um CASTELO com fantasma",
+    "A regra: ele tem que ARRUMAR A CAMA",
+    "O GOLPE: invadir o CELULAR enquanto ele fala"
+   ],
+   "abre": "Théo Herdeiro? Doutor Pedrosa, advogado. Você herdou mais uma coisa, meu jovem!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "Então vai lá arrumar a cama, Théo. Vai narrando, que eu tô de testemunha...",
+   "cai": "Tá... peguei o lençol... mano, isso tem elástico! Quem inventou isso? Tô suando!",
+   "percebe": "Arrumei! Olha aí! Ué... saiu um PX do meu celular? Cadê o meu dinheiro, mano?",
+   "deboche": "O fantasma passou aí e levou tudo, herdeiro! Bom descanso!",
+   "furia": "Ladrão! Eu arrumei a cama de graça! Isso foi trabalho, mano! Eu trabalhei!",
+   "rodadas": [
+    {
+     "vitima": "Herdei? Que canseira, mano... Vou ter que assinar. Quem foi que deixou?",
+     "certa": "A sua bisavó Ermengarda, aquela do retrato bravo.",
+     "rCerta": "A bisa Ermengarda! O retrato dela me mandava acordar cedo!",
+     "morna": "Uma senhora da família.",
+     "rMorna": "Só pode ser a bisa Ermengarda. As outras gastaram tudo.",
+     "vacilo": "O seu motorista.",
+     "rVacilo": "Meu motorista? Ele nem me dá bom dia! Foi a bisavó Ermengarda!"
+    },
+    {
+     "vitima": "E ela me deixou o quê? Se for ilha, eu passo. Areia cansa.",
+     "certa": "Um castelo com fantasma. O fantasma já vem incluso.",
+     "rCerta": "Um castelo com fantasma! Finalmente alguém pra jogar comigo!",
+     "morna": "Um imóvel bem antigo.",
+     "rMorna": "Antigo? Ah, é o castelo com fantasma! Ele joga melhor que eu!",
+     "vacilo": "Um despertador.",
+     "rVacilo": "Despertador? Que maldade! A bisa me prometeu o castelo com fantasma!"
+    },
+    {
+     "vitima": "Tá fácil demais, mano. A bisa sempre botava uma pegadinha. O que eu tenho que fazer?",
+     "certa": "Arrumar a sua própria cama. Uma vez na vida.",
+     "rCerta": "Arrumar a cama? Eu? Que velha cruel! Isso é a cara dela!",
+     "morna": "Uma tarefinha de casa.",
+     "rMorna": "Tarefa? Já sei, arrumar a cama! Ela me perseguia com isso!",
+     "vacilo": "Nada. É só dormir.",
+     "rVacilo": "Dormir eu já faço! A bisa queria era que eu arrumasse a cama!"
+    }
+   ]
+  },
+  {
+   "id": "adv_tatuagem",
+   "tipo": "ADVOGADO",
+   "nome": "A TATUAGEM ERRADA",
+   "vitima": "juninho",
+   "paga": 5,
+   "disfarce": "DR. PEDROSA, DO ESCRITÓRIO ENROLA E ASSOCIADOS",
+   "ficha": [
+    "Processou o tatuador ZÉ BORRÃO",
+    "Escreveu JUMENTINHO no lugar de Juninho",
+    "A torcida agora joga CENOURA no campo",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Juninho Diamante? Doutor Pedrosa, advogado. Goleamos no tribunal, meu craque!",
+   "roubo": "compra",
+   "itens": [
+    "CELULAR TIJOLÃO PRO",
+    "CORDÃO GROSSO DOURADO",
+    "TÊNIS VOADOR 12 MOLAS"
+   ],
+   "isca": "Descreve essa tatuagem letra por letra, craque. Enquanto isso, eu cuido do resto...",
+   "cai": "Deixa comigo! Começa com jota, aí vem um u... depois tem umas letras que eu não conheço!",
+   "percebe": "Opa, chegou mensagem. Cordão grosso? Tênis voador? Eu não comprei hoje! Cadê o meu dinheiro?",
+   "deboche": "O Zé Borrão acertou o nome, Jumentinho! Tamo junto!",
+   "furia": "Ladrão! Era o dinheiro do meu cordão novo! E tu comprou o teu com ele! Falta! Falta!",
+   "rodadas": [
+    {
+     "vitima": "Golaço! Mas eu tenho processo até com o mascote, irmão. Esse foi contra quem?",
+     "certa": "Contra o Zé Borrão, o seu tatuador.",
+     "rCerta": "O Zé Borrão! Eu devia ter desconfiado do nome, irmão!",
+     "morna": "Contra um artista.",
+     "rMorna": "Artista? Aquilo é o Zé Borrão, o tatuador! Artista sou eu com a bola!",
+     "vacilo": "Contra a bola.",
+     "rVacilo": "A bola me ama, irmão! O processo é contra o tatuador, o Zé Borrão!"
+    },
+    {
+     "vitima": "E tu contou pro juiz o que ele escreveu no meu braço? Era pra ser o meu nome!",
+     "certa": "Contei. Tá escrito Jumentinho. Com letra caprichada.",
+     "rCerta": "Jumentinho, irmão! E eu só vi três meses depois, porque eu não leio!",
+     "morna": "Contei que tinha um errinho.",
+     "rMorna": "Errinho? Tá escrito Jumentinho, irmão! De um ombro até a mão!",
+     "vacilo": "Contei. Tá escrito Campeão.",
+     "rVacilo": "Quem me dera! Tá escrito Jumentinho! Jumentinho, irmão!"
+    },
+    {
+     "vitima": "E o pior é a torcida. Agora, quando eu entro em campo, eles jogam o quê?",
+     "certa": "Cenoura. Já dá pra abrir uma horta no gramado.",
+     "rCerta": "Cenoura! E eu escorreguei numa e perdi o pênalti, irmão!",
+     "morna": "Um monte de coisa.",
+     "rMorna": "É só cenoura, irmão! O roupeiro já tá fazendo bolo!",
+     "vacilo": "Flores.",
+     "rVacilo": "Flor? Eles jogam cenoura, irmão! Uma acertou a minha chuteira de ouro!"
+    }
+   ]
+  },
+  {
+   "id": "cartao_casamento",
+   "tipo": "CARTÃO",
+   "nome": "O CASAMENTO DO POODLE",
+   "vitima": "carlota",
+   "paga": 9,
+   "disfarce": "PEDRO, DO CARTÃO DIAMANTE PLIM-PLOM",
+   "ficha": [
+    "A compra foi um BOLO de SETE ANDARES",
+    "A noiva do poodle é a gata DUQUESA",
+    "Quem vai cantar é um TENOR italiano",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Madame Carlota? Pedro, do cartão diamante Plim-Plom. Tem uma compra grande esperando a senhora!",
+   "roubo": "compra",
+   "itens": [
+    "VIDEOGAME POLYTREM 9",
+    "TEVÊ DE 90 POLEGADAS",
+    "CAIXA DE SOM TREME-LAJE"
+   ],
+   "isca": "Ensaia aí a entrada da noiva, madame, que da festa no cartão cuido eu...",
+   "cai": "Bastião, segura a Duquesa! Tã, tã, tã, tã! Olha a pose do Príncipe, que elegância!",
+   "percebe": "Um momento! Videogame? Caixa de som? Isso não é lista de casamento! Cadê o meu dinheiro?",
+   "deboche": "É o presente dos padrinhos, madame! Viva os noivos!",
+   "furia": "Ladrão de casamento! O tenor foi embora e a noiva comeu o bolo! Isso é uma tragédia!",
+   "rodadas": [
+    {
+     "vitima": "Grande? Querido, eu só compro grande. Diga logo o que é, que eu tô no meio da massagem.",
+     "certa": "Um bolo de sete andares, com elevador.",
+     "rCerta": "O bolo de sete andares! O elevador é pros convidados preguiçosos!",
+     "morna": "Uma compra de confeitaria.",
+     "rMorna": "Confeitaria? Que palavrinha pobre! É o meu bolo de sete andares!",
+     "vacilo": "Um pão com manteiga.",
+     "rVacilo": "Pão com manteiga? Eu desmaio! É um bolo de sete andares, criatura!"
+    },
+    {
+     "vitima": "É a festa do ano! O meu Príncipe vai se casar! O senhor sabe quem é a noiva, naturalmente.",
+     "certa": "A gata Duquesa. Família finíssima.",
+     "rCerta": "A Duquesa! Ela arranhou o noivo três vezes. É amor verdadeiro!",
+     "morna": "Alguém da alta sociedade.",
+     "rMorna": "Altíssima! É a gata Duquesa! Ela só mia em francês!",
+     "vacilo": "Uma vira-lata.",
+     "rVacilo": "Vira-lata? Que horror! É a gata Duquesa! O sangue dela é azul!"
+    },
+    {
+     "vitima": "E a música? Se o senhor é mesmo da Plim-Plom, sabe quem eu mandei trazer de avião.",
+     "certa": "Um tenor italiano. Só ele tem uma poltrona pra cada pulmão.",
+     "rCerta": "O tenor italiano! Ele vai cantar e o Príncipe vai uivar junto!",
+     "morna": "Um cantor muito bom.",
+     "rMorna": "Bom é pouco! É um tenor italiano! Ele quebra taça a dois quilômetros!",
+     "vacilo": "Um carro de som.",
+     "rVacilo": "Carro de som? Na minha mansão? É um tenor italiano, seu bárbaro!"
+    }
+   ]
+  },
+  {
+   "id": "cartao_spa",
+   "tipo": "CARTÃO",
+   "nome": "O SPA DOS BOIS",
+   "vitima": "coronel",
+   "paga": 6,
+   "disfarce": "GERENTE PEDRO, DO BANCO TATU",
+   "ficha": [
+    "A compra foi MASSAGEM pra 800 bois",
+    "A fazenda se chama SÓ ATÉ ONDE DÁ PRA VER",
+    "A vaca preferida dele é a GRAÇA DIVINA",
+    "O GOLPE: fisgar o CARTÃO e comprar no computador"
+   ],
+   "abre": "Coronel Fulgêncio? Gerente Pedro, do Banco Tatu. Caiu uma compra diferente no seu cartão!",
+   "roubo": "compra",
+   "itens": [
+    "200 KG DE GLITTER ROSA",
+    "CADEIRA GAMER DE ONCINHA",
+    "PATINETE TURBINADO"
+   ],
+   "isca": "Bota a Graça Divina no telefone, coronel, que eu cuido do seu cartão...",
+   "cai": "Graça Divina, minha flor, fala com o moço! Muu! Ouviu? Ela mandou um abraço!",
+   "percebe": "Peraí. Patinete? Glitter rosa? Boi meu não anda de patinete! Cadê o meu dinheiro?",
+   "deboche": "Manda um beijo pra Graça Divina, coronel! Ela é mais esperta que o senhor!",
+   "furia": "Ladrão de gado, eu conheço! Ladrão de cartão, eu vou conhecer agora! Selem a Graça Divina!",
+   "rodadas": [
+    {
+     "vitima": "Diferente? Outro dia eu comprei um rio, homi! O que foi dessa vez?",
+     "certa": "Massagem pra oitocentos bois, com pedra quente.",
+     "rCerta": "E eles merecem! Boi estressado não dorme, homi!",
+     "morna": "Um serviço de beleza.",
+     "rMorna": "É a massagem dos meus oitocentos bois! Beleza eles já têm!",
+     "vacilo": "Um churrasco.",
+     "rVacilo": "Fale baixo, que eles escutam! Foi massagem pra oitocentos bois!"
+    },
+    {
+     "vitima": "Ah, bom! Mas gerente de verdade sabe pra qual fazenda foi. Como é o nome dela?",
+     "certa": "Só Até Onde Dá Pra Ver. E depois do morro também é sua.",
+     "rCerta": "É essa mesma! Eu ia lá no fundo, mas é outro fuso horário!",
+     "morna": "Aquela bem grande.",
+     "rMorna": "Todas são, homi! Essa é a Só Até Onde Dá Pra Ver!",
+     "vacilo": "Sítio Pequenininho.",
+     "rVacilo": "Pequenininho? Me respeite! É a fazenda Só Até Onde Dá Pra Ver!"
+    },
+    {
+     "vitima": "Pois me diga: a minha vaca preferida foi atendida primeiro? Eu dei ordem! Com o nome dela!",
+     "certa": "A Graça Divina foi a primeira. Até pepino no olho ela ganhou.",
+     "rCerta": "E comeu o pepino, aposto! Essa Graça Divina é uma princesa!",
+     "morna": "A vaca foi muito bem tratada.",
+     "rMorna": "A vaca, não! Graça Divina! Ela só atende por nome e sobrenome!",
+     "vacilo": "A Mimosinha?",
+     "rVacilo": "Mimosinha é a do vizinho pobre! A minha é a Graça Divina!"
+    }
+   ]
+  },
+  {
+   "id": "conta_marido",
+   "tipo": "CONTA",
+   "nome": "O QUINTO MARIDO",
+   "vitima": "olivia",
+   "paga": 5,
+   "disfarce": "GERENTE PEDRO, DO BANCO TATU",
+   "ficha": [
+    "A conta é do quinto marido, o GASPAR",
+    "Ele juntava dinheiro pra FUGIR dela",
+    "Escondeu a caderneta no PIANO",
+    "O GOLPE: invadir o CELULAR enquanto ela fala"
+   ],
+   "abre": "Dona Olívia? Gerente Pedro, do Banco Tatu. Achei um dinheiro escondido da sua família!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "E os outros maridos, dona Olívia? Fala de um por um, com todos os defeitos...",
+   "cai": "O primeiro roncava em alemão. O segundo respirava alto. O terceiro, coitado, opinava!",
+   "percebe": "Espera, meu celular apitou. Um PX? Eu não paguei ninguém, eu nunca pago! Cadê o meu dinheiro?",
+   "deboche": "Fugiu com o Gaspar, dona Olívia! E dessa vez passou da portaria!",
+   "furia": "Ladrão! Nem seis maridos juntos me levaram tanto! Fechem a portaria! Fechem a rua!",
+   "rodadas": [
+    {
+     "vitima": "Escondido de mim? Que audácia! Só pode ser coisa de marido. Qual deles?",
+     "certa": "O quinto, dona Olívia. O Gaspar.",
+     "rCerta": "O Gaspar! Aquele me pedia licença até pra espirrar!",
+     "morna": "Um dos últimos.",
+     "rMorna": "Os últimos foram seis, meu anjo! Mas sonso assim, só o quinto, o Gaspar!",
+     "vacilo": "O próximo.",
+     "rVacilo": "O próximo ainda tá na entrevista! Isso é coisa do quinto, o Gaspar!"
+    },
+    {
+     "vitima": "E o Gaspar tava juntando dinheiro pra quê? Comigo ele tinha de tudo. Até horário de banho.",
+     "certa": "Pra fugir da senhora. Tem até um mapa desenhado.",
+     "rCerta": "Fugir! De mim! Ele só chegou até a portaria. Eu cobrei a saída!",
+     "morna": "Pra uma viagem.",
+     "rMorna": "Viagem só de ida, aposto! Ele queria era fugir de mim, o ingrato!",
+     "vacilo": "Pra comprar um presente pra senhora.",
+     "rVacilo": "Presente? O Gaspar? Ele queria era fugir! Eu achei a corda de lençol!"
+    },
+    {
+     "vitima": "Só me falta saber onde o sonso escondeu a caderneta. Eu revirei a cobertura inteira!",
+     "certa": "Dentro do piano. Por isso ele tocava tão mal.",
+     "rCerta": "No piano! E eu multando ele por desafinar! Que cachorro!",
+     "morna": "Num móvel da sala.",
+     "rMorna": "Móvel da sala? O piano! Ele chorava abraçado naquele piano!",
+     "vacilo": "Na sua bolsa.",
+     "rVacilo": "Na minha bolsa ninguém põe a mão! Foi no piano, eu sabia!"
+    }
+   ]
+  },
+  {
+   "id": "conta_rouxinol",
+   "tipo": "CONTA",
+   "nome": "A CONTA SECRETA DA BANQUEIRA",
+   "vitima": "leonor",
+   "paga": 10,
+   "disfarce": "GERENTE PEDRO, DO BANCO TATU",
+   "ficha": [
+    "O codinome dela na conta é ROUXINOL",
+    "Guarda aqui pois NÃO CONFIA no próprio banco",
+    "No cofre tem a PRIMEIRA MOEDA que ela cobrou",
+    "O GOLPE: ela paga a taxa e você SOME"
+   ],
+   "abre": "Doutora Leonor? Fala baixo. Gerente Pedro, do Banco Tatu. É sobre a sua conta secreta...",
+   "roubo": "taxa",
+   "itens": [
+    "TARIFA PRA POLIR A MOEDINHA"
+   ],
+   "isca": "A sua moedinha tá perdendo o brilho, Rouxinol. Tem uma tarifa pra polir...",
+   "cai": "Tarifa? Eu sou contra pagar tarifa! Mas pela minha moedinha... Pago. Com dor.",
+   "percebe": "Rapaz? Ele desligou. O Banco Tatu diz que não tem gerente Pedro... Cadê o meu dinheiro?",
+   "deboche": "Cobrei tarifa da rainha da tarifa! Voa, Rouxinol!",
+   "furia": "Eu fui cobrada! Eu! É assim que os meus clientes se sentem? Que coisa horrível! Ladrão!",
+   "rodadas": [
+    {
+     "vitima": "Conta secreta? Não sei do que o senhor fala. A não ser que saiba o meu codinome.",
+     "certa": "Rouxinol. O nosso porteiro até assobia quando a senhora chega.",
+     "rCerta": "Rouxinol na linha. Prossiga, e assobie mais baixo.",
+     "morna": "É um nome de passarinho.",
+     "rMorna": "Passarinho tem muitos, rapaz. O meu é Rouxinol. Anote e engula o papel.",
+     "vacilo": "Urubu.",
+     "rVacilo": "Urubu é como os clientes me chamam! O codinome é Rouxinol!"
+    },
+    {
+     "vitima": "Muito bem. E o senhor entende por que eu guardo aí, e não no meu próprio banco?",
+     "certa": "Porque a senhora não confia no seu próprio banco.",
+     "rCerta": "Claro que não! Já viu as tarifas de lá? É um assalto!",
+     "morna": "Porque aqui é mais discreto.",
+     "rMorna": "Discreto, sim. Mas a verdade é que eu não confio no meu banco!",
+     "vacilo": "Porque o seu banco faliu.",
+     "rVacilo": "Faliu? Nunca! Eu só não confio nele. Fui eu que fiz o contrato!"
+    },
+    {
+     "vitima": "Última pergunta. Dentro do meu cofre tem uma relíquia. Eu choro quando penso nela. O que é?",
+     "certa": "A primeira moeda que a senhora cobrou de tarifa.",
+     "rCerta": "A minha primeira moedinha! Foi da minha avó. Ela só tinha pedido um copo d'água!",
+     "morna": "Uma lembrança de família.",
+     "rMorna": "De família, sim: a primeira moeda que eu cobrei. Foi da minha avó.",
+     "vacilo": "Uma foto dos seus netos.",
+     "rVacilo": "Foto de neto não rende juros! É a primeira moeda que eu cobrei!"
+    }
+   ]
+  },
+  {
+   "id": "premio_atraso",
+   "tipo": "PRÊMIO",
+   "nome": "O REI DO ATRASO",
+   "vitima": "barreto",
+   "paga": 4,
+   "disfarce": "PEDRO, DO PRÊMIO TIJOLO DE OURO",
+   "ficha": [
+    "Prêmio de obra MAIS ATRASADA do mundo",
+    "A obra é uma ESCADA ROLANTE na praia",
+    "A desculpa dele foi que CHOVEU em 1998",
+    "O GOLPE: ele paga a taxa e você SOME"
+   ],
+   "abre": "Doutor Barreto? Aqui é o Pedro, do prêmio Tijolo de Ouro. O senhor é o grande vencedor!",
+   "roubo": "taxa",
+   "itens": [
+    "TAXA DO GUINDASTE DO TROFÉU"
+   ],
+   "isca": "O troféu pesa duas toneladas, doutor! Só falta o senhor pagar o guindaste!",
+   "cai": "Guindaste? Pago agora e boto na conta da prefeitura três vezes! Pronto, foi!",
+   "percebe": "Alô? Cadê o guindaste? Tá atrasado... Pera. Atraso é golpe meu! Cadê o meu dinheiro?",
+   "deboche": "O troféu vai atrasar uns vinte e seis anos, doutor! Choveu!",
+   "furia": "Me passaram a perna! Em mim, o rei da enrolação! Ladrão! Devolve, que isso eu já tinha desviado!",
+   "rodadas": [
+    {
+     "vitima": "Vencedor, eu? Já não era sem tempo! Ganhei em qual categoria?",
+     "certa": "Obra mais atrasada do mundo. Vinte e seis anos!",
+     "rCerta": "Do mundo! Mãe, eu consegui! E ainda dá pra atrasar mais!",
+     "morna": "Uma categoria de engenharia.",
+     "rMorna": "Engenharia? Ah, já sei: obra mais atrasada do mundo! Eu treinei pra isso!",
+     "vacilo": "Obra entregue no prazo.",
+     "rVacilo": "No prazo? Tá me ofendendo? Eu sou o mais atrasado do mundo!"
+    },
+    {
+     "vitima": "Que emoção! Mas eu tenho tanta obra atrasada, meu amigo... Foi por qual delas?",
+     "certa": "A escada rolante da praia. Ela só desce, e pro mar.",
+     "rCerta": "A escada rolante! Já engoliu dois guarda-sóis e um vereador!",
+     "morna": "Aquela perto da água.",
+     "rMorna": "Perto da água? É a minha escada rolante na praia! Uma joia!",
+     "vacilo": "A casinha do seu cachorro.",
+     "rVacilo": "Essa eu terminei, era minha! O prêmio é da escada rolante na praia!"
+    },
+    {
+     "vitima": "E o júri aceitou a minha desculpa? Eu uso a mesma até hoje. Fala qual é.",
+     "certa": "Que choveu em mil novecentos e noventa e oito. Aplaudiram de pé.",
+     "rCerta": "Choveu mesmo! Foram dez minutos! O cimento nunca se recuperou!",
+     "morna": "Problema com o tempo.",
+     "rMorna": "O tempo, isso! Choveu em noventa e oito e eu parei por luto!",
+     "vacilo": "Que o dinheiro sumiu.",
+     "rVacilo": "Shhh! Isso a gente não fala! A desculpa é que choveu em noventa e oito!"
+    }
+   ]
+  },
+  {
+   "id": "premio_paoduro",
+   "tipo": "PRÊMIO",
+   "nome": "O RICO MAIS PÃO-DURO",
+   "vitima": "onofre",
+   "paga": 6,
+   "disfarce": "PEDRO, DO LIVRO MUNDIAL DOS EXAGEROS",
+   "ficha": [
+    "Usa a mesma MEIA há TRINTA anos",
+    "Venceu o primo EUSTÁQUIO na final",
+    "Deu de presente à esposa um PALITO USADO",
+    "O GOLPE: invadir o CELULAR enquanto ele fala"
+   ],
+   "abre": "Seu Onofre? Pedro, do Livro Mundial dos Exageros. O senhor bateu o recorde de pão-duro!",
+   "roubo": "pix",
+   "itens": [],
+   "isca": "Ensina o mundo a economizar, seu Onofre. Fala as suas dicas, sem pressa...",
+   "cai": "Dica um: visita, só na hora que o vizinho tá almoçando! Dica dois: apague até a lua!",
+   "percebe": "Uai, o celular tremeu. Saiu um PX? Meu? Eu nunca fiz um na vida! Cadê o meu dinheiro?",
+   "deboche": "Parabéns, seu Onofre! Recorde novo: o primeiro PX da sua vida!",
+   "furia": "Ai, meu coração! Ai, minha meia! Ladrão! Trinta anos sem comprar meia pra isso!",
+   "rodadas": [
+    {
+     "vitima": "Recorde? Se não tiver que pagar, eu aceito. Mas foi por causa de quê?",
+     "certa": "Pela mesma meia há trinta anos. Ela já anda sozinha.",
+     "rCerta": "E tá novinha, uai! Só tem o cano, mas tá novinha!",
+     "morna": "Por economizar na roupa.",
+     "rMorna": "Na roupa, não, na meia! A mesma há trinta anos, sô!",
+     "vacilo": "Por ajudar os outros.",
+     "rVacilo": "Deus me livre! Foi pela minha meia de trinta anos! Ajudar custa caro!"
+    },
+    {
+     "vitima": "Trem bão demais! E eu ganhei de quem na final? Quero rir da cara dele. De graça.",
+     "certa": "Do seu primo Eustáquio. Ele comprou um sorvete e perdeu.",
+     "rCerta": "O Eustáquio comprou sorvete? Que gastador! Que vergonha pra família!",
+     "morna": "De um parente seu.",
+     "rMorna": "Parente pão-duro é tudo! Mas na final só podia tá o primo Eustáquio!",
+     "vacilo": "De ninguém. Só tinha o senhor.",
+     "rVacilo": "Como não? E o primo Eustáquio? Ele reaproveita até bocejo!"
+    },
+    {
+     "vitima": "Agora prova que cê é do livro. O que foi que eu dei pra minha esposa nas bodas de ouro?",
+     "certa": "Um palito usado. Com lacinho emprestado.",
+     "rCerta": "E ela chorou de emoção! Um dia e uma noite inteira, sô!",
+     "morna": "Uma coisa de madeira.",
+     "rMorna": "De madeira, isso! Um palito usado! Mas só de um lado!",
+     "vacilo": "Um colar de ouro.",
+     "rVacilo": "Colar? Cê quer me matar? Foi um palito usado, e tava ótimo!"
+    }
+   ]
+  }
+ ],
+ "imprevistos": [
+  {
+   "id": "cachorro",
+   "aviso": "O CACHORRO DO VIZINHO COMEÇOU A LATIR!",
+   "certa": "É o cachorro do vizinho. Ele também quer falar com o cliente.",
+   "morna": "Barulho? Não ouvi barulho nenhum.",
+   "vacilo": "É o meu chefe. Ele fala assim mesmo."
+  },
+  {
+   "id": "buzina",
+   "aviso": "PASSOU UM CAMINHÃO BUZINANDO NA RUA!",
+   "certa": "Foi um caminhão na rua. Essa avenida não perdoa.",
+   "morna": "Deve ser a sua linha, viu?",
+   "vacilo": "Foi a minha barriga, desculpa."
+  },
+  {
+   "id": "telefones",
+   "aviso": "OS OUTROS CELULARES TOCARAM TODOS JUNTOS!",
+   "certa": "São os outros ramais. Hoje o atendimento tá uma loucura.",
+   "morna": "É... é o rádio.",
+   "vacilo": "É que eu tenho uns vinte celulares na mesa."
+  }
+ ],
+ "chega": [
+  "Bora trabalhar. O QG tá montado.",
+  "Deixa eu ver a ficha do próximo."
+ ],
+ "enrola": [
+  "Só um minutinho, tá? O sistema tá lento.",
+  "É... alô? A ligação tá cortando."
+ ],
+ "perdeu": [
+  "Ih, desligou na minha cara! Vacilei feio.",
+  "Caraca, que esculacho! Na próxima eu leio a ficha direito."
+ ],
+ "dentroPix": [
+  "Tô dentro do celular! Agora fica quietinho...",
+  "Entrei! Olha o tamanho desse saldo!"
+ ],
+ "dentroCompra": [
+  "Peguei o cartão! Bora fazer umas comprinhas.",
+  "Fisguei! Agora é encher o carrinho."
+ ],
+ "caiu": [
+  "Caiu tudo! Limpei a conta, moleque!",
+  "O dinheiro é nosso! Já era!"
+ ],
+ "grito": [
+  "É a tropa do 7, vambora!",
+  "Uhuuul! Deu certo! É a tropa do 7, vambora, vambora!",
+  "Caraca, moleque! É a tropa do 7, vambora!"
+ ],
+ "festa": [
+  "Ninguém segura nóis, hein! Vambora!",
+  "Meu coração tá a mil! Hoje tem churrasco na laje!",
+  "Ai, ai, ai! Eu não acredito! Que adrenalina, família!"
+ ],
+ "valores": [
+  "Uhuuul! Vambora, 2K pra rua!",
+  "Uhuuul! Vambora, 3K pra rua!",
+  "Uhuuul! Vambora, 4K pra rua!",
+  "Uhuuul! Vambora, 5K pra rua!",
+  "Uhuuul! Vambora, 6K pra rua!",
+  "Uhuuul! Vambora, 7K pra rua!",
+  "Uhuuul! Vambora, 8K pra rua!",
+  "Uhuuul! Vambora, 9K pra rua!",
+  "Uhuuul! Vambora, 10K pra rua!"
+ ]
+}

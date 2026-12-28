@@ -1,0 +1,822 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b717a446e59d4f57e446e2ea47edadab, type: 3}
+  m_Name: CatalogoDeManobras
+  m_EditorClassIdentifier:
+  Ativo: 1
+  FracaoDeEntrada: 0.75
+  FracaoDeSaida: 0.55
+  MargemAntesDaQueda: 18
+  TempoNoGrauParaComecar: 0.6
+  VelocidadeMinima: 12
+  Intervalo: 0.8
+  SaidaDeEmergencia: 0.2
+  Logar: 1
+  PesoNaCurva: 0.12
+  InclinacaoNaCurva: 12
+  TempoDaCurva: 0.25
+  Balanco: 1
+  ShaderDaPoeira: {fileID: 4800000, guid: 8d79127841df0af4b843183110d22b9d, type: 3}
+  Manobras:
+  - Nome: Mao solta
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: -1
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 1
+      Arminha: 1
+      Trajetoria: 0
+      Direcao: {x: -0.55, y: 0.8, z: 0.15}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0.1
+      Frequencia: 2.2
+      EixoDoMovimento: {x: -1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 4
+    TroncoDeLado: 3
+    GiroDoTronco: 0
+    CabecaParaCima: 4
+    Entrada: 0.45
+    Saida: 0.3
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Sem as maos
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 1
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: -1
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: -0.9, y: 0.5, z: 0.05}
+      Alcance: 0.92
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0.9, y: 0.5, z: 0.05}
+      Alcance: 0.92
+      Atraso: 0.15
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 12
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 8
+    Entrada: 0.55
+    Saida: 0.3
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Mao no asfalto
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: 0.15
+    MargemAntesDaQuedaPropria: 4
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 2
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 24
+    TroncoDeLado: -48
+    GiroDoTronco: -35
+    CabecaParaCima: 2
+    Entrada: 1.25
+    Saida: 2
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 70
+    MaoNoChaoFaixa: 22
+    PreparoNaRaspada: 5
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.45
+    BundaAntesDoFimDoBancoNaRaspada: 0.06
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -20
+    DirecaoMaximaNaRaspada: 0
+    DirecaoNoGrauAltoNaRaspada: -45
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 65
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.13
+    InclinacaoMaximaNaRaspada: 84
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Pes no banco
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: -1
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 3
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: -0.067, y: 0.959, z: -0.954}
+      OffsetNoBanco: {x: -0.075, y: -0.07, z: -0.68}
+    PeDireito:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 3
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0.067, y: 0.959, z: -0.954}
+      OffsetNoBanco: {x: 0.075, y: -0.07, z: -0.68}
+    TroncoParaTras: -40
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 4
+    Entrada: 0.9
+    Saida: 0.55
+    PernaEsticada: 0.88
+    BracoEsticado: 0.97
+    DobraNoQuadril: 50
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 55
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Chute no vento
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: 0.2
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 1
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 4
+      Direcao: {x: 0.8, y: -0.85, z: 1}
+      Alcance: 0.95
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 0
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 0
+    Entrada: 0.35
+    Saida: 0.3
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Dedinho e chute
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: 0.2
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 1
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 1
+      Arminha: 1
+      Trajetoria: 0
+      Direcao: {x: -0.75, y: 0.3, z: 0.2}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0.1
+      Frequencia: 2.2
+      EixoDoMovimento: {x: -1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 4
+      Direcao: {x: 0.8, y: -0.85, z: 1}
+      Alcance: 0.95
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 0
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 0
+    Entrada: 0.35
+    Saida: 0.3
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Abrir o tanque
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: 0.3
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 1
+    MaoEsquerda:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 0
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 0
+    Entrada: 0.2
+    Saida: 0.2
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  - Nome: Cruzar a perna
+    Ligada: 1
+    SomenteDepoisDoEquilibrio: 0
+    MargemDepoisDoEquilibrio: 1
+    TempoNoGrauProprio: 0.3
+    MargemAntesDaQuedaPropria: -1
+    SomenteAndando: 0
+    GrauMaximoAndando: 5
+    AbrirOTanque: 0
+    MaoEsquerda:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    MaoDireita:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeEsquerdo:
+      Solto: 1
+      Arminha: 0
+      Trajetoria: 1
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    PeDireito:
+      Solto: 0
+      Arminha: 0
+      Trajetoria: 0
+      Direcao: {x: 0, y: 1, z: 0}
+      Alcance: 0.9
+      Atraso: 0
+      Amplitude: 0
+      Frequencia: 2
+      EixoDoMovimento: {x: 1, y: 0, z: 0}
+      SolaNaMoto: {x: 0, y: 0, z: 0}
+      OffsetNoBanco: {x: 0, y: 0, z: 0}
+    TroncoParaTras: 0
+    TroncoDeLado: 0
+    GiroDoTronco: 0
+    CabecaParaCima: 0
+    Entrada: 1.35
+    Saida: 1.15
+    PernaEsticada: 0.97
+    BracoEsticado: 0.92
+    DobraNoQuadril: 45
+    InclinacaoDosPes: 8
+    PontaDoPe: 40
+    EncaixeDoQuadril: 25
+    QuadrilNaCurva: 0.18
+    OmbrosNaCurva: 0.35
+    RasparPeAcimaDe: 84
+    RasparPeFaixa: 6
+    RasparTrocaDeLado: 0.25
+    RasparPeAtras: 0.18
+    RasparPeFora: 0.12
+    RasparDescidaMaxima: 0.45
+    PoeiraNoPe: 1
+    MaoNoChaoAcimaDe: 68
+    MaoNoChaoFaixa: 6
+    PreparoNaRaspada: 10
+    CotoveloNoChao: 1
+    DeslizarParaTrasNaRaspada: 0.75
+    BundaAntesDoFimDoBancoNaRaspada: 0.15
+    QuadrilAcimaDoChaoNaRaspada: 0.3
+    DirecaoDaQuedaNaRaspada: -10
+    DirecaoMaximaNaRaspada: 25
+    DirecaoNoGrauAltoNaRaspada: -35
+    GrauAltoNaRaspada: 100
+    FracaoDaPelveNaRaspada: 0.35
+    GiroDoTroncoNaRaspada: -10
+    InclinacaoPreferidaNaRaspada: 40
+    InclinacaoNoGrauAltoNaRaspada: 55
+    PernaNoEstriboNaRaspada: 0.97
+    FolgaDaPernaNaRaspada: 0.02
+    InclinacaoMaximaNaRaspada: 100
+    GuidaoMaximoNaRaspada: 60
+    MaoParaForaNaRaspada: 0.12
+    PoeiraNaMao: 1
+  VersaoDosPadroes: 17
