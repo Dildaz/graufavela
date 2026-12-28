@@ -1,0 +1,51 @@
+# Secrets & Signing Keys (NEVER commit)
+*.p8
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+*.keystore
+*.jks
+.env
+.env.*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Original APKs, temporary work, and uncompiled reference dumps
+graubrazilgame/
+work/
+ProjetoGrau2_Unity/AuxiliaryFiles/
+ProjetoGrau2_Unity/ExportedProject/Assets/ReferenceScripts~/
+ProjetoGrau2_Unity/ExportedProject/Assets/ReferencePlugins~/
+ProjetoGrau2_Unity/ExportedProject/Assets/ReferenceShaders~/
+AppStoreScreenshots/
+AppStoreScreenshots_PT-BR/
+
+# Unity generated folders
+ProjetoGrau2_Unity/ExportedProject/[Ll]ibrary/
+ProjetoGrau2_Unity/ExportedProject/[Tt]emp/
+ProjetoGrau2_Unity/ExportedProject/[Oo]bj/
+ProjetoGrau2_Unity/ExportedProject/[Bb]uild/
+ProjetoGrau2_Unity/ExportedProject/[Bb]uilds/
+ProjetoGrau2_Unity/ExportedProject/[Ll]ogs/
+ProjetoGrau2_Unity/ExportedProject/[Uu]ser[Ss]ettings/
+ProjetoGrau2_Unity/ExportedProject/[Mm]emory[Cc]aptures/
+ProjetoGrau2_Unity/ExportedProject/[Rr]ecordings/
+ProjetoGrau2_Unity/ExportedProject/Assets/AssetStoreTools*
+*.apk
+*.aab
+*.ipa
+*.unitypackage

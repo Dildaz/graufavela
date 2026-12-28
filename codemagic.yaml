@@ -1,0 +1,95 @@
+workflows:
+  unity-ios-release:
+    name: Projeto Grau 2 - Favela (iOS App Store)
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: grau.favela
+      groups:
+        # In Codemagic Team/App Environment Variables, create group "unity" with:
+        # UNITY_SERIAL, UNITY_EMAIL, UNITY_PASSWORD
+        - unity
+      vars:
+        UNITY_PROJECT_PATH: "ProjetoGrau2_Unity/ExportedProject"
+        IOS_BUILD_PATH: "build/ios"
+        IOS_BUNDLE_ID: "grau.favela"
+        ADMOB_IOS_APP_ID: "ca-app-pub-6687779687898901~4614195981"
+        APP_VERSION: "1.0.0"
+        XCODE_SCHEME: "Unity-iPhone"
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Locate Unity Editor
+        script: |
+          set -e
+          UNITY_BIN=$(ls -d /Applications/Unity/Hub/Editor/6000.*/Unity.app/Contents/MacOS/Unity 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$UNITY_BIN" ]; then
+            UNITY_BIN="$UNITY_HOME/Contents/MacOS/Unity"
+          fi
+          echo "UNITY_BIN=$UNITY_BIN" >> $CM_ENV
+          echo "Using Unity binary: $UNITY_BIN"
+
+      - name: Activate Unity License
+        script: |
+          set -e
+          "$UNITY_BIN" -batchmode -quit -nographics \
+            -serial "$UNITY_SERIAL" \
+            -username "$UNITY_EMAIL" \
+            -password "$UNITY_PASSWORD" \
+            -logFile -
+
+      - name: Build Unity iOS Xcode Project
+        script: |
+          set -e
+          "$UNITY_BIN" -batchmode -quit -nographics \
+            -buildTarget iOS \
+            -projectPath "$CM_BUILD_DIR/$UNITY_PROJECT_PATH" \
+            -executeMethod GrauGame.Editor.iOSBuildScript.BuildiOS \
+            -logFile -
+
+      - name: Install iOS CocoaPods (Google-Mobile-Ads-SDK + UMP)
+        script: |
+          set -e
+          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
+          if [ -f "Podfile" ]; then
+            pod install --repo-update
+          fi
+
+      - name: Configure Xcode Code Signing
+        script: |
+          set -e
+          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
+          xcode-project use-profiles
+
+      - name: Build iOS IPA
+        script: |
+          set -e
+          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
+          if [ -d "Unity-iPhone.xcworkspace" ]; then
+            xcode-project build-ipa \
+              --workspace "Unity-iPhone.xcworkspace" \
+              --scheme "$XCODE_SCHEME"
+          else
+            xcode-project build-ipa \
+              --project "Unity-iPhone.xcodeproj" \
+              --scheme "$XCODE_SCHEME"
+          fi
+
+    artifacts:
+      - $UNITY_PROJECT_PATH/$IOS_BUILD_PATH/build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+      - $HOME/Library/Developer/Xcode/DerivedData/**/Build/**/*.dSYM
+
+    publishing:
+      scripts:
+        - name: Return Unity License
+          script: |
+            "$UNITY_BIN" -batchmode -quit -nographics -returnlicense -logFile - || true
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
