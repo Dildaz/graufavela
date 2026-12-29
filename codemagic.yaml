@@ -28,7 +28,8 @@ workflows:
         script: |
           set -e
           unset CERTIFICATE_PRIVATE_KEY
-          rm -f "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision
+          rm -f "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision \
+            "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"/*.mobileprovision
 
           CERT_ID=$(python3 - << 'PYEOF'
           import json, subprocess
@@ -67,14 +68,15 @@ workflows:
             --name "$PROFILE_NAME" \
             --save || true
 
-          if ! ls "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision >/dev/null 2>&1; then
+          if ! ls "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"/*.mobileprovision \
+            "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision >/dev/null 2>&1; then
             app-store-connect profiles create KV34HWC6V6 \
               --certificate-ids "$CERT_ID" \
               --type IOS_APP_STORE \
               --name "$PROFILE_NAME" \
               --save
           fi
-          ls -la "$HOME/Library/MobileDevice/Provisioning Profiles/"
+          ls -la "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles/" "$HOME/Library/MobileDevice/Provisioning Profiles/" 2>/dev/null || true
 
       - name: Extract Pre-built Unity iOS Xcode Project
         script: |
