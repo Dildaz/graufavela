@@ -3,13 +3,16 @@ workflows:
     name: Projeto Grau 2 - Favela (iOS App Store)
     max_build_duration: 120
     instance_type: mac_mini_m2
+
+    integrations:
+      app_store_connect: Sheru Bhai Game Real Life Sim
+
     environment:
-      groups:
-        # Already uploaded via Codemagic API on graufavela (6b32a70d093b6bc76da73b2f):
-        # - app_store_credentials: APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_KEY_IDENTIFIER, APP_STORE_CONNECT_PRIVATE_KEY
-        - app_store_credentials
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: grau.favela
       vars:
-        IOS_BUILD_PATH: "build/ios"
+        IOS_BUILD_PATH: "builds/ios_grau"
         IOS_BUNDLE_ID: "grau.favela"
         ADMOB_IOS_APP_ID: "ca-app-pub-6687779687898901~4614195981"
         APP_VERSION: "1.0.0"
@@ -23,6 +26,9 @@ workflows:
           rm -rf "$CM_BUILD_DIR/$IOS_BUILD_PATH"
           mkdir -p "$CM_BUILD_DIR/$IOS_BUILD_PATH"
           LC_ALL=C cat "$CM_BUILD_DIR"/ios_export/ios-xcode.tar.xz.part.* | tar -xJf - -C "$CM_BUILD_DIR/$IOS_BUILD_PATH"
+          chmod +x "$CM_BUILD_DIR/$IOS_BUILD_PATH/process_symbols.sh" \
+            "$CM_BUILD_DIR/$IOS_BUILD_PATH/process_symbols_il2cpp.sh" \
+            "$CM_BUILD_DIR/$IOS_BUILD_PATH/validate-tbd.sh" 2>/dev/null || true
           ls -la "$CM_BUILD_DIR/$IOS_BUILD_PATH"
 
       - name: Set iOS Build Version & Number
@@ -42,39 +48,29 @@ workflows:
             pod install --repo-update
           fi
 
-      - name: Fetch iOS Distribution Certificate & Provisioning Profile
-        script: |
-          set -e
-          keychain initialize
-          app-store-connect fetch-signing-files "$IOS_BUNDLE_ID" \
-            --type IOS_APP_STORE \
-            --create
-          keychain add-certificates
-
       - name: Configure Xcode Code Signing & Build iOS IPA
         script: |
           set -e
-          cd "$CM_BUILD_DIR/$IOS_BUILD_PATH"
-          xcode-project use-profiles
-          if [ -d "Unity-iPhone.xcworkspace" ]; then
+          xcode-project use-profiles --project "$CM_BUILD_DIR/$IOS_BUILD_PATH/Unity-iPhone.xcodeproj"
+          if [ -d "$CM_BUILD_DIR/$IOS_BUILD_PATH/Unity-iPhone.xcworkspace" ]; then
             xcode-project build-ipa \
-              --workspace "Unity-iPhone.xcworkspace" \
-              --scheme "$XCODE_SCHEME"
+              --workspace "$CM_BUILD_DIR/$IOS_BUILD_PATH/Unity-iPhone.xcworkspace" \
+              --scheme "$XCODE_SCHEME" \
+              --archive-flags="-destination 'generic/platform=iOS'"
           else
             xcode-project build-ipa \
-              --project "Unity-iPhone.xcodeproj" \
-              --scheme "$XCODE_SCHEME"
+              --project "$CM_BUILD_DIR/$IOS_BUILD_PATH/Unity-iPhone.xcodeproj" \
+              --scheme "$XCODE_SCHEME" \
+              --archive-flags="-destination 'generic/platform=iOS'"
           fi
 
     artifacts:
-      - $IOS_BUILD_PATH/build/ios/ipa/*.ipa
+      - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
       - $HOME/Library/Developer/Xcode/DerivedData/**/Build/**/*.dSYM
 
     publishing:
       app_store_connect:
-        api_key: $APP_STORE_CONNECT_PRIVATE_KEY
-        key_id: $APP_STORE_CONNECT_KEY_IDENTIFIER
-        issuer_id: $APP_STORE_CONNECT_ISSUER_ID
+        auth: integration
         submit_to_testflight: true
         submit_to_app_store: false
