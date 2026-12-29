@@ -148,3 +148,32 @@ workflows:
         auth: integration
         submit_to_testflight: true
         submit_to_app_store: false
+
+  ship-to-lambdatest:
+    name: Ship Built IPA to LambdaTest (Cloud-to-Cloud)
+    max_build_duration: 20
+    instance_type: mac_mini_m2
+    environment:
+      groups:
+        - lambdatest_ship
+      vars:
+        IPA_ARTIFACT_URL: "https://api.codemagic.io/artifacts/3192a085-9aa8-41c1-b2ac-2454a2381906/309dc0d5-c9e5-4976-b57a-b03e5e84610f/ProjetoGrau2-Favela.ipa"
+        LT_USER: "mouadchichiii@gmail.com"
+        APP_NAME: "ProjetoGrau2-Favela"
+    scripts:
+      - name: Download IPA from Codemagic & Upload Directly to LambdaTest
+        script: |
+          set -e
+          echo "Downloading IPA from Codemagic cloud..."
+          curl -fL -H "x-auth-token: $CM_API_TOKEN" "$IPA_ARTIFACT_URL" -o "/tmp/${APP_NAME}.ipa"
+          ls -lh "/tmp/${APP_NAME}.ipa"
+          file "/tmp/${APP_NAME}.ipa"
+
+          echo "Uploading IPA directly to LambdaTest Real Device..."
+          curl -fS -u "$LT_USER:$LT_ACCESS_KEY" \
+            -X POST "https://manual-api.lambdatest.com/app/upload/realDevice" \
+            -F "appFile=@/tmp/${APP_NAME}.ipa" \
+            -F "name=$APP_NAME" \
+            -F "custom_id=$APP_NAME"
+          echo ""
+          echo "LAMBDA_UPLOAD_DONE"
