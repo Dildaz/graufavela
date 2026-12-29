@@ -27,6 +27,7 @@ workflows:
       - name: Create & Install App Store Provisioning Profile for grau.favela
         script: |
           set -e
+          unset CERTIFICATE_PRIVATE_KEY
           rm -f "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision
 
           CERT_ID=$(python3 - << 'PYEOF'
@@ -45,7 +46,7 @@ workflows:
               local_serials.add(out.split("=", 1)[1].strip().lstrip("0").upper())
 
           certs_out = subprocess.check_output(
-              ["app-store-connect", "certificates", "list", "--type", "DISTRIBUTION", "--type", "IOS_DISTRIBUTION", "--json"],
+              ["app-store-connect", "certificates", "list", "--type", "DISTRIBUTION", "--json"],
               text=True,
           )
           certs = json.loads(certs_out[certs_out.find("["):])
