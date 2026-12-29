@@ -11,6 +11,8 @@ workflows:
       groups:
         - app_store_credentials
       ios_signing:
+        provisioning_profiles:
+          - richman_profile
         certificates:
           - richman
       vars:
@@ -134,9 +136,12 @@ workflows:
               profile_content = created["attributes"]["profileContent"]
               print(f"Created new App Store profile: {profile_name} ({created['id']})", flush=True)
 
-          # 6. Install provisioning profile for xcode-project use-profiles
+          # 6. Replace placeholder profile with grau.favela App Store profile for xcode-project use-profiles
           prof_dir = os.path.expanduser("~/Library/MobileDevice/Provisioning Profiles")
           os.makedirs(prof_dir, exist_ok=True)
+          for old in os.listdir(prof_dir):
+              if old.endswith(".mobileprovision"):
+                  os.remove(os.path.join(prof_dir, old))
           out_path = os.path.join(prof_dir, f"{profile_name}.mobileprovision")
           with open(out_path, "wb") as f:
               f.write(base64.b64decode(profile_content))
