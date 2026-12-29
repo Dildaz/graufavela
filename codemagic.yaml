@@ -68,8 +68,9 @@ workflows:
             --name "$PROFILE_NAME" \
             --save || true
 
-          if ! ls "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"/*.mobileprovision \
-            "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision >/dev/null 2>&1; then
+          if ! find "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles" \
+            "$HOME/Library/MobileDevice/Provisioning Profiles" \
+            -name "*.mobileprovision" 2>/dev/null | grep -q .; then
             app-store-connect profiles create KV34HWC6V6 \
               --certificate-ids "$CERT_ID" \
               --type IOS_APP_STORE \
