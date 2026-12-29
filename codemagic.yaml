@@ -10,6 +10,7 @@ workflows:
     environment:
       groups:
         - app_store_credentials
+        - lambdatest_ship
       ios_signing:
         provisioning_profiles:
           - richman_profile
@@ -21,6 +22,8 @@ workflows:
         ADMOB_IOS_APP_ID: "ca-app-pub-6687779687898901~4614195981"
         APP_VERSION: "1.0.0"
         XCODE_SCHEME: "Unity-iPhone"
+        LT_USER: "mouadchichiii@gmail.com"
+        APP_NAME: "ProjetoGrau2-Favela"
       xcode: latest
       cocoapods: default
     scripts:
@@ -90,6 +93,64 @@ workflows:
             "$CM_BUILD_DIR/$IOS_BUILD_PATH/validate-tbd.sh" 2>/dev/null || true
           ls -la "$CM_BUILD_DIR/$IOS_BUILD_PATH"
 
+      - name: Inject iOS App Tracking Transparency (ATT) Prompt
+        script: |
+          set -e
+          python3 - "$CM_BUILD_DIR/$IOS_BUILD_PATH" << 'PYEOF'
+          import os, sys
+
+          ios_dir = sys.argv[1]
+
+          # 1. Link AppTrackingTransparency.framework weakly in UnityFramework target
+          pbx_path = os.path.join(ios_dir, "Unity-iPhone.xcodeproj", "project.pbxproj")
+          pbx = open(pbx_path, "r", encoding="utf-8").read()
+          if "AppTrackingTransparency" not in pbx:
+              needle = '"-weak_framework",\n\t\t\t\t\tCoreMotion,'
+              repl = '"-weak_framework",\n\t\t\t\t\tCoreMotion,\n\t\t\t\t\t"-weak_framework",\n\t\t\t\t\tAppTrackingTransparency,'
+              assert needle in pbx, "Could not find CoreMotion weak_framework block in project.pbxproj"
+              pbx = pbx.replace(needle, repl)
+              open(pbx_path, "w", encoding="utf-8").write(pbx)
+              print("Linked -weak_framework AppTrackingTransparency in project.pbxproj")
+
+          # 2. Request ATT authorization in UnityAppController.mm applicationDidBecomeActive:
+          uac_path = os.path.join(ios_dir, "Classes", "UnityAppController.mm")
+          uac = open(uac_path, "r", encoding="utf-8").read()
+          if "requestTrackingAuthorizationWithCompletionHandler" not in uac:
+              imp_needle = "#import <GameController/GameController.h>"
+              imp_repl = imp_needle + "\n#import <AppTrackingTransparency/AppTrackingTransparency.h>"
+              assert imp_needle in uac, "Could not find import anchor in UnityAppController.mm"
+              uac = uac.replace(imp_needle, imp_repl, 1)
+
+              act_needle = "    _didResignActive = false;\n}"
+              att_snippet = """    if (@available(iOS 14.5, *))
+          {
+              static BOOL sAttPromptInFlight = NO;
+              if (!sAttPromptInFlight && [ATTrackingManager trackingAuthorizationStatus] == ATTrackingManagerAuthorizationStatusNotDetermined)
+              {
+                  sAttPromptInFlight = YES;
+                  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(1.5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+                      if ([ATTrackingManager trackingAuthorizationStatus] == ATTrackingManagerAuthorizationStatusNotDetermined)
+                      {
+                          [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler:^(ATTrackingManagerAuthorizationStatus status) {
+                              ::printf("[ATT] Tracking authorization status: %lu\\n", (unsigned long)status);
+                              sAttPromptInFlight = NO;
+                          }];
+                      }
+                      else
+                      {
+                          sAttPromptInFlight = NO;
+                      }
+                  });
+              }
+          }
+
+          """
+              assert act_needle in uac, "Could not find _didResignActive anchor in UnityAppController.mm"
+              uac = uac.replace(act_needle, att_snippet + act_needle, 1)
+              open(uac_path, "w", encoding="utf-8").write(uac)
+              print("Injected ATTrackingManager.requestTrackingAuthorization in UnityAppController.mm")
+          PYEOF
+
       - name: Set iOS Build Version & Number
         script: |
           set -e
@@ -136,6 +197,19 @@ workflows:
               --project "$CM_BUILD_DIR/$IOS_BUILD_PATH/Unity-iPhone.xcodeproj" \
               --scheme "$XCODE_SCHEME" \
               --archive-flags="-destination 'generic/platform=iOS'"
+          fi
+
+      - name: Upload Built IPA to LambdaTest Real Devices
+        script: |
+          IPA_FILE=$(ls -1 build/ios/ipa/*.ipa | head -n 1)
+          if [ -f "$IPA_FILE" ] && [ -n "${LT_ACCESS_KEY:-}" ]; then
+            echo "Uploading $IPA_FILE directly to LambdaTest Real Device..."
+            curl -fS -u "$LT_USER:$LT_ACCESS_KEY" \
+              -X POST "https://manual-api.lambdatest.com/app/upload/realDevice" \
+              -F "appFile=@$IPA_FILE" \
+              -F "name=${APP_NAME}-ATT" \
+              -F "custom_id=${APP_NAME}" || true
+            echo ""
           fi
 
     artifacts:

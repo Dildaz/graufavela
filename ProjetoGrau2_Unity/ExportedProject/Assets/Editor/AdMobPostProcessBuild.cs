@@ -85,7 +85,65 @@ namespace GrauGame.Editor
                 : "This identifier will be used to deliver personalized ads to you.";
 
             PatchInfoPlist(buildPath, iosAppId, trackingDesc);
+            LinkAttFrameworkAndPatchController(buildPath);
             EnsurePodfile(buildPath);
+        }
+
+        private static void LinkAttFrameworkAndPatchController(string buildPath)
+        {
+            string pbxPath = PBXProject.GetPBXProjectPath(buildPath);
+            if (File.Exists(pbxPath))
+            {
+                var pbx = new PBXProject();
+                pbx.ReadFromFile(pbxPath);
+                string frameworkTarget = pbx.GetUnityFrameworkTargetGuid();
+                pbx.AddFrameworkToProject(frameworkTarget, "AppTrackingTransparency.framework", true);
+                pbx.WriteToFile(pbxPath);
+            }
+
+            string uacPath = Path.Combine(buildPath, "Classes", "UnityAppController.mm");
+            if (File.Exists(uacPath))
+            {
+                string src = File.ReadAllText(uacPath);
+                if (!src.Contains("requestTrackingAuthorizationWithCompletionHandler"))
+                {
+                    const string impAnchor = "#import <GameController/GameController.h>";
+                    if (src.Contains(impAnchor))
+                        src = src.Replace(impAnchor, impAnchor + "\n#import <AppTrackingTransparency/AppTrackingTransparency.h>");
+
+                    const string actAnchor = "    _didResignActive = false;\n}";
+                    const string attBlock =
+@"    if (@available(iOS 14.5, *))
+    {
+        static BOOL sAttPromptInFlight = NO;
+        if (!sAttPromptInFlight && [ATTrackingManager trackingAuthorizationStatus] == ATTrackingManagerAuthorizationStatusNotDetermined)
+        {
+            sAttPromptInFlight = YES;
+            dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(1.5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+                if ([ATTrackingManager trackingAuthorizationStatus] == ATTrackingManagerAuthorizationStatusNotDetermined)
+                {
+                    [ATTrackingManager requestTrackingAuthorizationWithCompletionHandler:^(ATTrackingManagerAuthorizationStatus status) {
+                        ::printf(""[ATT] Tracking authorization status: %lu\n"", (unsigned long)status);
+                        sAttPromptInFlight = NO;
+                    }];
+                }
+                else
+                {
+                    sAttPromptInFlight = NO;
+                }
+            });
+        }
+    }
+
+";
+                    if (src.Contains(actAnchor))
+                    {
+                        src = src.Replace(actAnchor, attBlock + actAnchor);
+                        File.WriteAllText(uacPath, src);
+                        Debug.Log("[AdMobPostProcessBuild] Injected native iOS ATT request into UnityAppController.mm.");
+                    }
+                }
+            }
         }
 
         private static void PatchInfoPlist(string buildPath, string iosAppId, string trackingDesc)
