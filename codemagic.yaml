@@ -8,9 +8,11 @@ workflows:
       app_store_connect: Sheru Bhai Game Real Life Sim
 
     environment:
+      groups:
+        - app_store_credentials
       ios_signing:
-        distribution_type: app_store
-        bundle_identifier: grau.favela
+        certificates:
+          - richman
       vars:
         IOS_BUILD_PATH: "builds/ios_grau"
         IOS_BUNDLE_ID: "grau.favela"
@@ -20,6 +22,127 @@ workflows:
       xcode: latest
       cocoapods: default
     scripts:
+      - name: Create & Install App Store Provisioning Profile for grau.favela
+        script: |
+          set -e
+          CM_PY=$(head -n 1 "$(which app-store-connect)" | sed 's/^#!//')
+          "$CM_PY" - << 'PYEOF'
+          import base64, json, os, subprocess, time, urllib.request, urllib.error
+          import jwt
+
+          issuer_id = os.environ["APP_STORE_CONNECT_ISSUER_ID"].strip()
+          key_id = os.environ["APP_STORE_CONNECT_KEY_IDENTIFIER"].strip()
+          private_key = os.environ["APP_STORE_CONNECT_PRIVATE_KEY"].strip()
+          bundle_ident = os.environ["IOS_BUNDLE_ID"].strip()
+
+          # 1. Read serial number of the Distribution certificate imported by Codemagic ("richman")
+          pems = subprocess.check_output(
+              ["security", "find-certificate", "-a", "-c", "Distribution", "-p"],
+              text=True,
+          )
+          local_serials = set()
+          for block in pems.split("-----END CERTIFICATE-----"):
+              if "-----BEGIN CERTIFICATE-----" not in block:
+                  continue
+              pem = block.strip() + "\n-----END CERTIFICATE-----\n"
+              out = subprocess.check_output(["openssl", "x509", "-serial", "-noout"], input=pem, text=True).strip()
+              serial = out.split("=", 1)[1].strip().lstrip("0").upper()
+              local_serials.add(serial)
+          print("Local Distribution cert serials:", local_serials, flush=True)
+          if not local_serials:
+              raise SystemExit("No Distribution certificate found in keychain!")
+
+          # 2. Authenticate with App Store Connect API
+          now = int(time.time())
+          token = jwt.encode(
+              {"iss": issuer_id, "iat": now - 60, "exp": now + 1140, "aud": "appstoreconnect-v1"},
+              private_key,
+              algorithm="ES256",
+              headers={"kid": key_id, "typ": "JWT"},
+          )
+          if isinstance(token, bytes):
+              token = token.decode("utf-8")
+
+          def asc(method, path, body=None):
+              url = f"https://api.appstoreconnect.apple.com/v1/{path}"
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              req = urllib.request.Request(
+                  url,
+                  data=data,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Content-Type": "application/json",
+                  },
+                  method=method,
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f"ASC {method} {path} failed ({e.code}): {e.read().decode('utf-8', 'replace')}")
+
+          # 3. Match Apple Certificate ID by serial number
+          certs = asc("GET", "certificates?filter[certificateType]=DISTRIBUTION,IOS_DISTRIBUTION&limit=50")["data"]
+          cert_id = None
+          for c in certs:
+              s = (c["attributes"].get("serialNumber") or "").strip().lstrip("0").upper()
+              if s in local_serials:
+                  cert_id = c["id"]
+                  print(f"Matched Apple Distribution cert: {cert_id} (serial={s})", flush=True)
+                  break
+          if not cert_id:
+              raise SystemExit(f"Could not match keychain cert serials {local_serials} against Apple certs {[c['attributes'].get('serialNumber') for c in certs]}")
+
+          # 4. Find Bundle ID resource for grau.favela
+          bundles = asc("GET", f"bundleIds?filter[identifier]={bundle_ident}&limit=50")["data"]
+          bundle_res = next((b for b in bundles if b["attributes"]["identifier"] == bundle_ident), None)
+          if not bundle_res:
+              raise SystemExit(f"Bundle ID {bundle_ident} not found in Apple Developer Portal!")
+          bundle_res_id = bundle_res["id"]
+          print(f"Matched Bundle ID: {bundle_ident} ({bundle_res_id})", flush=True)
+
+          # 5. Reuse active IOS_APP_STORE profile for this bundle + cert, or create one
+          profiles = asc("GET", "profiles?filter[profileType]=IOS_APP_STORE&filter[profileState]=ACTIVE&limit=200")["data"]
+          profile_content = None
+          profile_name = None
+          for p in profiles:
+              b_rel = asc("GET", f"profiles/{p['id']}/bundleId")["data"]
+              if b_rel["id"] != bundle_res_id:
+                  continue
+              c_rels = asc("GET", f"profiles/{p['id']}/certificates")["data"]
+              if any(c["id"] == cert_id for c in c_rels):
+                  profile_content = p["attributes"]["profileContent"]
+                  profile_name = p["attributes"]["name"]
+                  print(f"Reusing existing active App Store profile: {profile_name} ({p['id']})", flush=True)
+                  break
+
+          if not profile_content:
+              profile_name = f"grau_favela_app_store_{cert_id}"
+              created = asc("POST", "profiles", {
+                  "data": {
+                      "type": "profiles",
+                      "attributes": {
+                          "name": profile_name,
+                          "profileType": "IOS_APP_STORE",
+                      },
+                      "relationships": {
+                          "bundleId": {"data": {"type": "bundleIds", "id": bundle_res_id}},
+                          "certificates": {"data": [{"type": "certificates", "id": cert_id}]},
+                      },
+                  }
+              })["data"]
+              profile_content = created["attributes"]["profileContent"]
+              print(f"Created new App Store profile: {profile_name} ({created['id']})", flush=True)
+
+          # 6. Install provisioning profile for xcode-project use-profiles
+          prof_dir = os.path.expanduser("~/Library/MobileDevice/Provisioning Profiles")
+          os.makedirs(prof_dir, exist_ok=True)
+          out_path = os.path.join(prof_dir, f"{profile_name}.mobileprovision")
+          with open(out_path, "wb") as f:
+              f.write(base64.b64decode(profile_content))
+          print(f"Installed provisioning profile to {out_path}", flush=True)
+          PYEOF
+
       - name: Extract Pre-built Unity iOS Xcode Project
         script: |
           set -e
