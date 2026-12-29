@@ -251,3 +251,102 @@ workflows:
             -F "custom_id=$APP_NAME"
           echo ""
           echo "LAMBDA_UPLOAD_DONE"
+
+  set-asc-age-rating:
+    name: Wire App Store Connect Age Rating (grau.favela)
+    max_build_duration: 10
+    instance_type: mac_mini_m2
+    environment:
+      groups:
+        - app_store_credentials
+      vars:
+        IOS_BUNDLE_ID: "grau.favela"
+    scripts:
+      - name: Update Age Rating Declaration in App Store Connect
+        script: |
+          set -e
+          CM_PY=$(head -n 1 "$(which app-store-connect)" | sed 's/^#!//')
+          "$CM_PY" - << 'PYEOF'
+          import json, os
+          from codemagic.tools.app_store_connect.arguments import Types
+          from codemagic.apple.app_store_connect import AppStoreConnectApiClient
+
+          issuer = Types.IssuerIdArgument.from_environment_variable_default().value
+          key_id = Types.KeyIdentifierArgument.from_environment_variable_default().value
+          priv_key = Types.PrivateKeyArgument.from_environment_variable_default().value
+          client = AppStoreConnectApiClient(key_id, issuer, priv_key)
+          bundle_id = os.environ["IOS_BUNDLE_ID"].strip()
+
+          base = "https://api.appstoreconnect.apple.com/v1"
+
+          # 1. Find App ID for grau.favela
+          apps = client.session.get(f"{base}/apps", params={"filter[bundleId]": bundle_id}).json()["data"]
+          if not apps:
+              raise SystemExit(f"App not found in ASC for bundleId={bundle_id}")
+          app_id = apps[0]["id"]
+          print("APP_ID:", app_id, apps[0]["attributes"].get("name"), flush=True)
+
+          # 2. Find editable AppInfo
+          infos = client.session.get(f"{base}/apps/{app_id}/appInfos").json()["data"]
+          editable_states = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED", "WAITING_FOR_REVIEW"}
+          app_info = next((i for i in infos if i["attributes"].get("appStoreState") in editable_states), infos[0])
+          app_info_id = app_info["id"]
+          print("APP_INFO_ID:", app_info_id, "state:", app_info["attributes"].get("appStoreState"), flush=True)
+
+          # 3. Get current AgeRatingDeclaration
+          decl = client.session.get(f"{base}/appInfos/{app_info_id}/ageRatingDeclaration").json()["data"]
+          decl_id = decl["id"]
+          cur_attrs = decl.get("attributes", {})
+          print("CURRENT_DECL_ID:", decl_id, flush=True)
+          print("CURRENT_ATTRS:", json.dumps(cur_attrs, indent=2), flush=True)
+
+          # 4. Build accurate 4+ (with Advertising=true) payload matching Apple's live schema
+          desired = {
+              "advertising": True,
+              "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+              "contests": "NONE",
+              "gambling": False,
+              "gamblingSimulated": "NONE",
+              "gunsOrOtherWeapons": "NONE",
+              "healthOrWellnessTopics": False,
+              "horrorOrFearThemes": "NONE",
+              "kidsAgeBand": None,
+              "lootBox": False,
+              "matureOrSuggestiveThemes": "NONE",
+              "medicalOrTreatmentInformation": "NONE",
+              "messagingAndChat": False,
+              "parentalControls": False,
+              "ageAssurance": False,
+              "profanityOrCrudeHumor": "NONE",
+              "sexualContentGraphicAndNudity": "NONE",
+              "sexualContentOrNudity": "NONE",
+              "unrestrictedWebAccess": False,
+              "userGeneratedContent": False,
+              "violenceCartoonOrFantasy": "NONE",
+              "violenceRealistic": "NONE",
+              "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+              "koreaAgeRatingOverride": "NONE",
+              "ageRatingOverride": "NONE",
+              "ageRatingOverrideV2": "NONE",
+          }
+
+          # Keep only keys present in Apple's live declaration schema
+          attrs = {k: v for k, v in desired.items() if k in cur_attrs}
+          # Avoid sending both ageRatingOverride and ageRatingOverrideV2 if both exist (prefer V2)
+          if "ageRatingOverrideV2" in attrs and "ageRatingOverride" in attrs:
+              attrs.pop("ageRatingOverride", None)
+
+          print("PATCHING_ATTRS:", json.dumps(attrs, indent=2), flush=True)
+          payload = {
+              "data": {
+                  "type": "ageRatingDeclarations",
+                  "id": decl_id,
+                  "attributes": attrs,
+              }
+          }
+          resp = client.session.patch(f"{base}/ageRatingDeclarations/{decl_id}", json=payload)
+          print("PATCH_STATUS:", resp.status_code, flush=True)
+          print("PATCH_RESPONSE:", resp.text, flush=True)
+          resp.raise_for_status()
+          print("AGE_RATING_WIRED_OK", flush=True)
+          PYEOF
