@@ -8,10 +8,7 @@ workflows:
         # Already uploaded via Codemagic API on graufavela (6b32a70d093b6bc76da73b2f):
         # - app_store_credentials: APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_KEY_IDENTIFIER, APP_STORE_CONNECT_PRIVATE_KEY
         - app_store_credentials
-        # In Codemagic, ensure group "unity" has: UNITY_SERIAL, UNITY_EMAIL, UNITY_PASSWORD
-        - unity
       vars:
-        UNITY_PROJECT_PATH: "ProjetoGrau2_Unity/ExportedProject"
         IOS_BUILD_PATH: "build/ios"
         IOS_BUNDLE_ID: "grau.favela"
         ADMOB_IOS_APP_ID: "ca-app-pub-6687779687898901~4614195981"
@@ -20,38 +17,27 @@ workflows:
       xcode: latest
       cocoapods: default
     scripts:
-      - name: Locate Unity Editor
+      - name: Extract Pre-built Unity iOS Xcode Project
         script: |
           set -e
-          UNITY_BIN=$(ls -d /Applications/Unity/Hub/Editor/6000.*/Unity.app/Contents/MacOS/Unity 2>/dev/null | sort -V | tail -n 1)
-          if [ -z "$UNITY_BIN" ]; then
-            UNITY_BIN="$UNITY_HOME/Contents/MacOS/Unity"
-          fi
-          echo "UNITY_BIN=$UNITY_BIN" >> $CM_ENV
-          echo "Using Unity binary: $UNITY_BIN"
+          rm -rf "$CM_BUILD_DIR/$IOS_BUILD_PATH"
+          mkdir -p "$CM_BUILD_DIR/$IOS_BUILD_PATH"
+          LC_ALL=C cat "$CM_BUILD_DIR"/ios_export/ios-xcode.tar.xz.part.* | tar -xJf - -C "$CM_BUILD_DIR/$IOS_BUILD_PATH"
+          ls -la "$CM_BUILD_DIR/$IOS_BUILD_PATH"
 
-      - name: Activate Unity License
+      - name: Set iOS Build Version & Number
         script: |
           set -e
-          "$UNITY_BIN" -batchmode -quit -nographics \
-            -serial "$UNITY_SERIAL" \
-            -username "$UNITY_EMAIL" \
-            -password "$UNITY_PASSWORD" \
-            -logFile -
-
-      - name: Build Unity iOS Xcode Project
-        script: |
-          set -e
-          "$UNITY_BIN" -batchmode -quit -nographics \
-            -buildTarget iOS \
-            -projectPath "$CM_BUILD_DIR/$UNITY_PROJECT_PATH" \
-            -executeMethod GrauGame.Editor.iOSBuildScript.BuildiOS \
-            -logFile -
+          cd "$CM_BUILD_DIR/$IOS_BUILD_PATH"
+          BUILD_NUM="${PROJECT_BUILD_NUMBER:-1}"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $APP_VERSION" Info.plist
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUM" Info.plist
+          echo "Configured CFBundleShortVersionString=$APP_VERSION, CFBundleVersion=$BUILD_NUM"
 
       - name: Install iOS CocoaPods (Google-Mobile-Ads-SDK + UMP)
         script: |
           set -e
-          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
+          cd "$CM_BUILD_DIR/$IOS_BUILD_PATH"
           if [ -f "Podfile" ]; then
             pod install --repo-update
           fi
@@ -68,7 +54,7 @@ workflows:
       - name: Configure Xcode Code Signing & Build iOS IPA
         script: |
           set -e
-          cd "$CM_BUILD_DIR/$UNITY_PROJECT_PATH/$IOS_BUILD_PATH"
+          cd "$CM_BUILD_DIR/$IOS_BUILD_PATH"
           xcode-project use-profiles
           if [ -d "Unity-iPhone.xcworkspace" ]; then
             xcode-project build-ipa \
@@ -81,15 +67,11 @@ workflows:
           fi
 
     artifacts:
-      - $UNITY_PROJECT_PATH/$IOS_BUILD_PATH/build/ios/ipa/*.ipa
+      - $IOS_BUILD_PATH/build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
       - $HOME/Library/Developer/Xcode/DerivedData/**/Build/**/*.dSYM
 
     publishing:
-      scripts:
-        - name: Return Unity License
-          script: |
-            "$UNITY_BIN" -batchmode -quit -nographics -returnlicense -logFile - || true
       app_store_connect:
         api_key: $APP_STORE_CONNECT_PRIVATE_KEY
         key_id: $APP_STORE_CONNECT_KEY_IDENTIFIER

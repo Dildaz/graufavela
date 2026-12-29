@@ -49,3 +49,4 @@ ProjetoGrau2_Unity/ExportedProject/Assets/AssetStoreTools*
 *.aab
 *.ipa
 *.unitypackage
+!ios_export/*
